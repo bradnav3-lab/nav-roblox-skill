@@ -1,0 +1,12 @@
+{
+ "_skill": "EXAMPLE copied from Roll Up Animals: copy and change for your own animal.",
+ "_doc": "The Peacock's clips beyond Idle, Idle 2, Walk and Reveal (to_roblox_pet.py): clip -> [loops, priority]. A Meshy animal has no anims.py, so Stuck is named here. Flee is its run from a big ball (a Legendary or rarer Meshy animal has one: meshy_clips.py).",
+ "Stuck": [
+  true,
+  "Idle"
+ ],
+ "Flee": [
+  true,
+  "Movement"
+ ]
+}

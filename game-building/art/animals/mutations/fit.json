@@ -1,0 +1,28 @@
+{
+ "_doc": "An animal's own corrections to what art/animals/mutations/mutkit.py works out (only where its rules get one wrong). hat: it wears something on its head, so nothing stands there (the reference game's designer: no head pieces on hats). seat / crest / crown / cuffs / chest / eaves / ridge / ring: false leaves that out; ring: a height; seat [x, y, radius in U, how far the skin falls away under the rim in U] and chest [x, z] place it; halo [x, y, z, radius]; crowns [[x, y, r in U]]; spots: more places along the back; drop: pieces taken away again {mu, what, box of where they stand}; scale, upright. Studs of the uploaded model, rest pose, x its left, -y its front. halo_over_head: true allows Galaxy's halo above the head, which Roll Up Animals forbade (no halo over the head), so no animal there had it. The two entries below are examples from Roll Up Animals: replace them with your own animals' (an animal with no entry needs none).",
+ "piglet": {
+  "drop": [
+   {
+    "mu": "Frozen",
+    "what": "icicle",
+    "box": [
+     [
+      -9,
+      -9,
+      -9
+     ],
+     [
+      9,
+      9,
+      9
+     ]
+    ]
+   }
+  ],
+  "_why": "its Idle snuffles its belly low, and Frozen's icicles under the belly went 0.17 studs into the ground (check_clips.py, step 10)"
+ },
+ "ember_newt": {
+  "molten": true,
+  "_why": "a Volcano animal is black rock and ember already, so its Lava look runs molten (mutpat.look_lava_molten) to read as its own look (step 15f)"
+ }
+}

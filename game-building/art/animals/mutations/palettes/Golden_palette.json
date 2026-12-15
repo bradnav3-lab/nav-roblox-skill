@@ -1,0 +1,352 @@
+{
+ "_doc": "The Golden look's palette grid (art/animals/mutations/palettes.py). Every colour mutpat.py paints this look with is a strip here; mutpat reads it as PAL[\"Golden\"][index]. Edit a strip's rgb (0 to 1, as written to the look's pictures) and build the looks again: python3 art/animals/mutations/palettes.py redraws the picture.",
+ "look": "Golden",
+ "size": 256,
+ "cell": 32,
+ "cols": 8,
+ "inset": 4,
+ "strips": [
+  {
+   "name": "golden 1",
+   "group": "look",
+   "role": "base = ramp3(tone, col(0.73, 0.42, 0.06), col(0.99, 0.64, 0.11), col(1",
+   "rgb": [
+    0.73,
+    0.42,
+    0.06
+   ],
+   "rect_px": [
+    0,
+    0,
+    32,
+    32
+   ],
+   "index": 0,
+   "hex": "#BA6B0F"
+  },
+  {
+   "name": "golden 2",
+   "group": "look",
+   "role": "base = ramp3(tone, col(0.73, 0.42, 0.06), col(0.99, 0.64, 0.11), col(1",
+   "rgb": [
+    0.99,
+    0.64,
+    0.11
+   ],
+   "rect_px": [
+    32,
+    0,
+    64,
+    32
+   ],
+   "index": 1,
+   "hex": "#FCA31C"
+  },
+  {
+   "name": "golden 3",
+   "group": "look",
+   "role": "base = ramp3(tone, col(0.73, 0.42, 0.06), col(0.99, 0.64, 0.11), col(1",
+   "rgb": [
+    1.0,
+    0.79,
+    0.35
+   ],
+   "rect_px": [
+    64,
+    0,
+    96,
+    32
+   ],
+   "index": 2,
+   "hex": "#FFC959"
+  },
+  {
+   "name": "golden 4",
+   "group": "look",
+   "role": "rose gold",
+   "rgb": [
+    1.0,
+    0.56,
+    0.4
+   ],
+   "rect_px": [
+    96,
+    0,
+    128,
+    32
+   ],
+   "index": 3,
+   "hex": "#FF8F66"
+  },
+  {
+   "name": "golden 5",
+   "group": "look",
+   "role": "yellow gold (a green animal all in green gold was olive)",
+   "rgb": [
+    0.92,
+    0.79,
+    0.24
+   ],
+   "rect_px": [
+    128,
+    0,
+    160,
+    32
+   ],
+   "index": 4,
+   "hex": "#EBC93D"
+  },
+  {
+   "name": "golden 6",
+   "group": "look",
+   "role": "champagne gold (white gold came out stone gray)",
+   "rgb": [
+    0.98,
+    0.88,
+    0.62
+   ],
+   "rect_px": [
+    160,
+    0,
+    192,
+    32
+   ],
+   "index": 5,
+   "hex": "#FAE09E"
+  },
+  {
+   "name": "golden 7",
+   "group": "look",
+   "role": "rgb = mix(rgb, col(1.0, 0.97, 0.82), sp * 0.75)",
+   "rgb": [
+    1.0,
+    0.97,
+    0.82
+   ],
+   "rect_px": [
+    192,
+    0,
+    224,
+    32
+   ],
+   "index": 6,
+   "hex": "#FFF7D1"
+  },
+  {
+   "name": "golden 8",
+   "group": "look",
+   "role": "rgb = _blush(rgb, T, col(1.0, 0.52, 0.40), 0.55)",
+   "rgb": [
+    1.0,
+    0.52,
+    0.4
+   ],
+   "rect_px": [
+    224,
+    0,
+    256,
+    32
+   ],
+   "index": 7,
+   "hex": "#FF8566"
+  },
+  {
+   "name": "golden 9",
+   "group": "look",
+   "role": "rgb[g] = mix(col(0.92, 0.55, 0.08), col(1.0, 0.80, 0.34), T[\"t\"][g])",
+   "rgb": [
+    0.92,
+    0.55,
+    0.08
+   ],
+   "rect_px": [
+    0,
+    32,
+    32,
+    64
+   ],
+   "index": 8,
+   "hex": "#EB8C14"
+  },
+  {
+   "name": "golden 10",
+   "group": "look",
+   "role": "rgb[g] = mix(col(0.92, 0.55, 0.08), col(1.0, 0.80, 0.34), T[\"t\"][g])",
+   "rgb": [
+    1.0,
+    0.8,
+    0.34
+   ],
+   "rect_px": [
+    32,
+    32,
+    64,
+    64
+   ],
+   "index": 9,
+   "hex": "#FFCC57"
+  },
+  {
+   "name": "golden 11",
+   "group": "look",
+   "role": "for m, c in ((GEM_RED, col(0.92, 0.08, 0.2)), (GEM_BLUE, col(0.12, 0.4",
+   "rgb": [
+    0.92,
+    0.08,
+    0.2
+   ],
+   "rect_px": [
+    64,
+    32,
+    96,
+    64
+   ],
+   "index": 10,
+   "hex": "#EB1433"
+  },
+  {
+   "name": "golden 12",
+   "group": "look",
+   "role": "for m, c in ((GEM_RED, col(0.92, 0.08, 0.2)), (GEM_BLUE, col(0.12, 0.4",
+   "rgb": [
+    0.12,
+    0.42,
+    1.0
+   ],
+   "rect_px": [
+    96,
+    32,
+    128,
+    64
+   ],
+   "index": 11,
+   "hex": "#1F6BFF"
+  },
+  {
+   "name": "golden 13",
+   "group": "look",
+   "role": "for m, c in ((GEM_RED, col(0.92, 0.08, 0.2)), (GEM_BLUE, col(0.12, 0.4",
+   "rgb": [
+    0.1,
+    0.85,
+    0.42
+   ],
+   "rect_px": [
+    128,
+    32,
+    160,
+    64
+   ],
+   "index": 12,
+   "hex": "#1AD96B"
+  },
+  {
+   "name": "golden 14",
+   "group": "look",
+   "role": "rgb[s] = mix(c * 0.62, mix(c, col(1, 1, 1), 0.55), fc ** 1.6)",
+   "rgb": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rect_px": [
+    160,
+    32,
+    192,
+    64
+   ],
+   "index": 13,
+   "hex": "#FFFFFF"
+  },
+  {
+   "name": "golden lid light",
+   "group": "swatch",
+   "role": "a Meshy animal's lid light (mutpat.swatch)",
+   "rgb": [
+    1.0,
+    0.86,
+    0.46
+   ],
+   "rect_px": [
+    192,
+    32,
+    224,
+    64
+   ],
+   "index": 14,
+   "hex": "#FFDB75"
+  },
+  {
+   "name": "golden lid middle",
+   "group": "swatch",
+   "role": "a Meshy animal's lid middle (mutpat.swatch)",
+   "rgb": [
+    0.97,
+    0.72,
+    0.19
+   ],
+   "rect_px": [
+    224,
+    32,
+    256,
+    64
+   ],
+   "index": 15,
+   "hex": "#F7B830"
+  },
+  {
+   "name": "golden lid dark",
+   "group": "swatch",
+   "role": "a Meshy animal's lid dark (mutpat.swatch)",
+   "rgb": [
+    0.74,
+    0.49,
+    0.1
+   ],
+   "rect_px": [
+    0,
+    64,
+    32,
+    96
+   ],
+   "index": 16,
+   "hex": "#BD7D1A"
+  },
+  {
+   "name": "golden eye rim",
+   "group": "swatch",
+   "role": "a Meshy animal's eye rim (mutpat.swatch)",
+   "rgb": [
+    0.8,
+    0.55,
+    0.12
+   ],
+   "rect_px": [
+    32,
+    64,
+    64,
+    96
+   ],
+   "index": 17,
+   "hex": "#CC8C1F"
+  },
+  {
+   "name": "golden eye rim inside",
+   "group": "swatch",
+   "role": "a Meshy animal's eye rim inside (mutpat.swatch)",
+   "rgb": [
+    0.52,
+    0.32,
+    0.05
+   ],
+   "rect_px": [
+    64,
+    64,
+    96,
+    96
+   ],
+   "index": 18,
+   "hex": "#85520D"
+  }
+ ]
+}

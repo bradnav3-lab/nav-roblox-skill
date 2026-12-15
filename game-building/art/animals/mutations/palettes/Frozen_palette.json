@@ -1,0 +1,334 @@
+{
+ "_doc": "The Frozen look's palette grid (art/animals/mutations/palettes.py). Every colour mutpat.py paints this look with is a strip here; mutpat reads it as PAL[\"Frozen\"][index]. Edit a strip's rgb (0 to 1, as written to the look's pictures) and build the looks again: python3 art/animals/mutations/palettes.py redraws the picture.",
+ "look": "Frozen",
+ "size": 256,
+ "cell": 32,
+ "cols": 8,
+ "inset": 4,
+ "strips": [
+  {
+   "name": "frozen 1",
+   "group": "look",
+   "role": "base = ramp3(tone, col(0.16, 0.40, 0.80), col(0.40, 0.70, 0.98), col(0",
+   "rgb": [
+    0.16,
+    0.4,
+    0.8
+   ],
+   "rect_px": [
+    0,
+    0,
+    32,
+    32
+   ],
+   "index": 0,
+   "hex": "#2966CC"
+  },
+  {
+   "name": "frozen 2",
+   "group": "look",
+   "role": "base = ramp3(tone, col(0.16, 0.40, 0.80), col(0.40, 0.70, 0.98), col(0",
+   "rgb": [
+    0.4,
+    0.7,
+    0.98
+   ],
+   "rect_px": [
+    32,
+    0,
+    64,
+    32
+   ],
+   "index": 1,
+   "hex": "#66B2FA"
+  },
+  {
+   "name": "frozen 3",
+   "group": "look",
+   "role": "base = ramp3(tone, col(0.16, 0.40, 0.80), col(0.40, 0.70, 0.98), col(0",
+   "rgb": [
+    0.78,
+    0.92,
+    1.0
+   ],
+   "rect_px": [
+    64,
+    0,
+    96,
+    32
+   ],
+   "index": 2,
+   "hex": "#C7EBFF"
+  },
+  {
+   "name": "frozen 4",
+   "group": "look",
+   "role": "lilac, sea green and deep blue ice",
+   "rgb": [
+    0.74,
+    0.62,
+    1.0
+   ],
+   "rect_px": [
+    96,
+    0,
+    128,
+    32
+   ],
+   "index": 3,
+   "hex": "#BD9EFF"
+  },
+  {
+   "name": "frozen 5",
+   "group": "look",
+   "role": "base = mix(base, col(0.42, 0.92, 0.88), green * 0.50)",
+   "rgb": [
+    0.42,
+    0.92,
+    0.88
+   ],
+   "rect_px": [
+    128,
+    0,
+    160,
+    32
+   ],
+   "index": 4,
+   "hex": "#6BEBE0"
+  },
+  {
+   "name": "frozen 6",
+   "group": "look",
+   "role": "base = mix(base, col(0.22, 0.46, 1.0), blue * 0.40)",
+   "rgb": [
+    0.22,
+    0.46,
+    1.0
+   ],
+   "rect_px": [
+    160,
+    0,
+    192,
+    32
+   ],
+   "index": 5,
+   "hex": "#3875FF"
+  },
+  {
+   "name": "frozen 7",
+   "group": "look",
+   "role": "rgb = mix(base, base * col(0.7, 0.82, 0.95), sstep(0.05, 0.5, deep) * ",
+   "rgb": [
+    0.7,
+    0.82,
+    0.95
+   ],
+   "rect_px": [
+    192,
+    0,
+    224,
+    32
+   ],
+   "index": 6,
+   "hex": "#B2D1F2"
+  },
+  {
+   "name": "frozen 8",
+   "group": "look",
+   "role": "rgb = mix(rgb, col(0.95, 0.99, 1.0), frost * 0.85)",
+   "rgb": [
+    0.95,
+    0.99,
+    1.0
+   ],
+   "rect_px": [
+    224,
+    0,
+    256,
+    32
+   ],
+   "index": 7,
+   "hex": "#F2FCFF"
+  },
+  {
+   "name": "frozen 9",
+   "group": "look",
+   "role": "rgb = mix(rgb, col(0.16, 0.36, 0.72), crack * 0.75)",
+   "rgb": [
+    0.16,
+    0.36,
+    0.72
+   ],
+   "rect_px": [
+    0,
+    32,
+    32,
+    64
+   ],
+   "index": 8,
+   "hex": "#295CB8"
+  },
+  {
+   "name": "frozen 10",
+   "group": "look",
+   "role": "rgb = mix(rgb, col(1, 1, 1), sp)",
+   "rgb": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rect_px": [
+    32,
+    32,
+    64,
+    64
+   ],
+   "index": 9,
+   "hex": "#FFFFFF"
+  },
+  {
+   "name": "frozen 11",
+   "group": "look",
+   "role": "rgb = _blush(rgb, T, col(0.98, 0.66, 0.84), 0.6)",
+   "rgb": [
+    0.98,
+    0.66,
+    0.84
+   ],
+   "rect_px": [
+    64,
+    32,
+    96,
+    64
+   ],
+   "index": 10,
+   "hex": "#FAA8D6"
+  },
+  {
+   "name": "frozen 12",
+   "group": "look",
+   "role": "rgb[s] = mix(col(0.42, 0.70, 1.0), col(0.93, 0.99, 1.0), sstep(0.0, 1.",
+   "rgb": [
+    0.42,
+    0.7,
+    1.0
+   ],
+   "rect_px": [
+    96,
+    32,
+    128,
+    64
+   ],
+   "index": 11,
+   "hex": "#6BB2FF"
+  },
+  {
+   "name": "frozen 13",
+   "group": "look",
+   "role": "rgb[s] = mix(col(0.42, 0.70, 1.0), col(0.93, 0.99, 1.0), sstep(0.0, 1.",
+   "rgb": [
+    0.93,
+    0.99,
+    1.0
+   ],
+   "rect_px": [
+    128,
+    32,
+    160,
+    64
+   ],
+   "index": 12,
+   "hex": "#EDFCFF"
+  },
+  {
+   "name": "frozen lid light",
+   "group": "swatch",
+   "role": "a Meshy animal's lid light (mutpat.swatch)",
+   "rgb": [
+    0.86,
+    0.95,
+    1.0
+   ],
+   "rect_px": [
+    160,
+    32,
+    192,
+    64
+   ],
+   "index": 13,
+   "hex": "#DBF2FF"
+  },
+  {
+   "name": "frozen lid middle",
+   "group": "swatch",
+   "role": "a Meshy animal's lid middle (mutpat.swatch)",
+   "rgb": [
+    0.6,
+    0.82,
+    1.0
+   ],
+   "rect_px": [
+    192,
+    32,
+    224,
+    64
+   ],
+   "index": 14,
+   "hex": "#99D1FF"
+  },
+  {
+   "name": "frozen lid dark",
+   "group": "swatch",
+   "role": "a Meshy animal's lid dark (mutpat.swatch)",
+   "rgb": [
+    0.36,
+    0.62,
+    0.94
+   ],
+   "rect_px": [
+    224,
+    32,
+    256,
+    64
+   ],
+   "index": 15,
+   "hex": "#5C9EF0"
+  },
+  {
+   "name": "frozen eye rim",
+   "group": "swatch",
+   "role": "a Meshy animal's eye rim (mutpat.swatch)",
+   "rgb": [
+    0.82,
+    0.93,
+    1.0
+   ],
+   "rect_px": [
+    0,
+    64,
+    32,
+    96
+   ],
+   "index": 16,
+   "hex": "#D1EDFF"
+  },
+  {
+   "name": "frozen eye rim inside",
+   "group": "swatch",
+   "role": "a Meshy animal's eye rim inside (mutpat.swatch)",
+   "rgb": [
+    0.3,
+    0.54,
+    0.88
+   ],
+   "rect_px": [
+    32,
+    64,
+    64,
+    96
+   ],
+   "index": 17,
+   "hex": "#4C8AE0"
+  }
+ ]
+}

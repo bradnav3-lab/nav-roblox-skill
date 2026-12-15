@@ -1,0 +1,113 @@
+{
+ "_skill": "EXAMPLE copied from Roll Up Animals: copy and change for your own animal.",
+ "_doc": "Written by hand from clean_texture.py --survey (round four, 2026-12-14): an electric royal-blue body and head (Meshy's shaded lavender underside goes to the blue), a turquoise chest and eye-spot rings, chestnut-orange wings, an emerald fan (its painted ghost rings and shades flattened), gold and navy eye-spots, grey-pink legs and beak, a rose mouth inside the open beak, and white cheek marks. The pink and lavender on the fan are the hidden backs of the eye-spot discs. Meshy's painted eyeball discs are dropped (modelled eyes replace them).",
+ "smooth": 2,
+ "keep_small": [
+  "white",
+  "navy"
+ ],
+ "colors": [
+  {
+   "name": "green",
+   "to": "#2CC23F",
+   "from": [
+    "#199115",
+    "#067D0D",
+    "#006701",
+    "#004D00",
+    "#168E14",
+    "#06800B"
+   ]
+  },
+  {
+   "name": "blue",
+   "to": "#2F5BFF",
+   "from": [
+    "#0038C9",
+    "#0032AF",
+    "#003DDB",
+    "#0056C4",
+    "#007CD8",
+    "#0067CD",
+    "#4C5DAB",
+    "#6B7AAF",
+    "#6976B0",
+    "#6672AC",
+    "#54459B"
+   ]
+  },
+  {
+   "name": "teal",
+   "to": "#22DDD2",
+   "from": [
+    "#00B1B6",
+    "#008292",
+    "#00A2B9",
+    "#00B5C4",
+    "#008C96",
+    "#0093AE"
+   ]
+  },
+  {
+   "name": "orange",
+   "to": "#FF8C1A",
+   "from": [
+    "#CB5603"
+   ]
+  },
+  {
+   "name": "gold",
+   "to": "#FFC81E",
+   "from": [
+    "#F6B500"
+   ]
+  },
+  {
+   "name": "navy",
+   "to": "#1C2C8C",
+   "from": [
+    "#132059",
+    "#142059",
+    "#0E1F5A"
+   ]
+  },
+  {
+   "name": "pink",
+   "to": "#F2AFAA",
+   "from": [
+    "#AF8D8B",
+    "#A17376",
+    "#B39895",
+    "#AE8F8A",
+    "#B9888A"
+   ]
+  },
+  {
+   "name": "mouth",
+   "to": "#C2475A",
+   "from": [
+    "#9B4E51",
+    "#723236"
+   ],
+   "only": [
+    [
+     -6,
+     -42,
+     44
+    ],
+    [
+     20,
+     -24,
+     62
+    ]
+   ]
+  },
+  {
+   "name": "white",
+   "to": "#FFFFFF",
+   "from": [
+    "#E6E6E8"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "_doc": "The fifth boss (the Swamp). Built the block way (art/pets/crocodile_boss/make_spec.py, anims.py); never Meshy (the user, 2026-12-02). height: studs tall in the game.",
+  "name": "Crocodile",
+  "rarity": "Boss",
+  "height": 12
+}

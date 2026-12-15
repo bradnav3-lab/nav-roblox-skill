@@ -1,0 +1,1321 @@
+{
+ "_doc": "Roll Up Animals' game sounds as a worked example (the reference game's art/sound/game/manifest.json, with its ElevenLabs flow, node, session and generation ids and every Roblox id taken out, and the levels from its level.py folded in, so this file is exactly the format art/sound/game/level.py reads). Every effect was made ONCE with ElevenLabs (eleven_text_to_sound_v3, one take, duration given); every song once (eleven_music_v2_5, instrumental). credits = what the take really cost. The takes themselves are in references/sound/takes/<take or id>.mp3|flac. Copy the entries a new game wants into its own art/sound/game/manifest.json, change pack names and groups to that game's, and copy their takes into art/sound/game/raw/.",
+ "_fields": {
+  "packs": "pack name -> group (the Settings slider it follows: Client/Sfx GROUPS and a 'vol'..group row) and first (preloaded first)",
+  "id": "the name the game plays (Sfx.play(id)); a name ending _1, _2 is a take of its stem",
+  "pack": "which pack file the one-shot is joined into (one upload per pack)",
+  "use": "when it plays",
+  "prompt": "what was sent to ElevenLabs",
+  "duration": "seconds asked for",
+  "db": "the level its loudest 0.4 s is brought to",
+  "v": "its volume in the game (dice_land plays at 3.5: the designer asked for louder dice)",
+  "take": "the raw file's name when it differs from id",
+  "cut": "[from s, to s or null] of the take kept",
+  "join": "pieces of the take joined",
+  "reverse": "played backwards",
+  "gate": "how far into its quiet end it is kept (share of its peak)",
+  "loop": "{fade s, db, flatten [window s, strength] or null}: a seamless loop file of its own",
+  "group": "a loop's slider",
+  "first": "fetched first, before the first minute needs it",
+  "later": "listed, never made",
+  "from": "where a copied take came from",
+  "credits": "what its one take cost"
+ },
+ "model": "eleven_text_to_sound_v3",
+ "music_model": "eleven_music_v2_5",
+ "packs": {
+  "rolling": {
+   "group": "Rolling",
+   "first": true
+  },
+  "bullies": {
+   "group": "Bullies"
+  },
+  "travel": {
+   "group": "Travel",
+   "first": true
+  },
+  "pop": {
+   "group": "Pop",
+   "first": true
+  },
+  "stings": {
+   "group": "Stings"
+  },
+  "alphas": {
+   "group": "Alphas"
+  },
+  "events": {
+   "group": "Events"
+  },
+  "players": {
+   "group": "Players"
+  },
+  "home": {
+   "group": "Home"
+  },
+  "scene": {
+   "group": "Pop",
+   "first": true
+  },
+  "ding": {
+   "group": "Pop",
+   "first": true
+  }
+ },
+ "sounds": [
+  {
+   "id": "pluck",
+   "pack": "rolling",
+   "use": "every stick; pitched up two semitones a stick by code",
+   "prompt": "Single soft round marimba pluck, one warm wooden note, short, close-mic, dry",
+   "duration": 0.6,
+   "credits": 1,
+   "db": -16,
+   "v": 0.55
+  },
+  {
+   "id": "squeak_1",
+   "pack": "rolling",
+   "use": "a chick-sized animal sticks or scatters",
+   "prompt": "Tiny high cartoon critter squeak, one short chirp, cute, close-mic, dry, no music",
+   "duration": 0.6,
+   "credits": 1,
+   "db": -17,
+   "v": 0.45
+  },
+  {
+   "id": "squeak_2",
+   "pack": "rolling",
+   "use": "a piglet-sized animal sticks or scatters",
+   "prompt": "Small cartoon piglet squeal, one short surprised squeak, cute, close-mic, dry, no music",
+   "duration": 0.7,
+   "credits": 1,
+   "db": -17,
+   "v": 0.45
+  },
+  {
+   "id": "squeak_3",
+   "pack": "rolling",
+   "use": "a sheep-sized animal sticks or scatters",
+   "prompt": "Medium cartoon animal yelp, one short bleating squeak, funny, close-mic, dry, no music",
+   "duration": 0.8,
+   "credits": 1,
+   "db": -16,
+   "v": 0.5
+  },
+  {
+   "id": "squeak_4",
+   "pack": "rolling",
+   "use": "a cow-sized or bigger animal sticks or scatters",
+   "prompt": "Big deep cartoon animal honk, one short startled low moo-squeak, funny, close-mic, dry, no music",
+   "duration": 1.0,
+   "credits": 2,
+   "db": -16,
+   "v": 0.5
+  },
+  {
+   "id": "prop_thud",
+   "pack": "rolling",
+   "use": "a hay bale or prop sticks",
+   "prompt": "Soft hay bale thump onto a rubber ball, dull straw rustle, short, close-mic, dry, no music",
+   "duration": 0.6,
+   "credits": 1,
+   "db": -15,
+   "v": 0.6
+  },
+  {
+   "id": "slam",
+   "pack": "rolling",
+   "use": "SLAM: landing a hop, everything near sticks",
+   "prompt": "Heavy cartoon ground slam, deep rubbery whomp with a puff of dust, punchy, close-mic, dry, no music",
+   "duration": 1.0,
+   "credits": 2,
+   "db": -12,
+   "v": 0.9
+  },
+  {
+   "id": "fever",
+   "pack": "rolling",
+   "use": "FEVER starts",
+   "prompt": "Fast rising synth whoosh into a bright sparkling chime burst, energetic game power-up, close-mic, dry",
+   "duration": 1.5,
+   "credits": 2,
+   "db": -12,
+   "v": 0.9
+  },
+  {
+   "id": "size_up",
+   "pack": "rolling",
+   "use": "SIZE UP: the ball grows",
+   "prompt": "Deep cartoon boom with a swelling rubber inflate stretch, big satisfying game level-up thump, close-mic, dry, no music",
+   "duration": 1.6,
+   "credits": 3,
+   "db": -13,
+   "v": 0.85
+  },
+  {
+   "id": "full",
+   "pack": "rolling",
+   "use": "BALL FULL",
+   "prompt": "Two bright bell dings with a squishy rubber stretch, cheerful game alert, close-mic, dry",
+   "duration": 1.0,
+   "credits": 2,
+   "db": -13,
+   "v": 0.85
+  },
+  {
+   "id": "stomp",
+   "pack": "bullies",
+   "use": "a bully stomps before shoving",
+   "prompt": "Heavy cartoon hoof stomp on dirt, one thud, close-mic, dry, no music",
+   "duration": 0.6,
+   "credits": 1,
+   "db": -14,
+   "v": 0.75
+  },
+  {
+   "id": "shove",
+   "pack": "bullies",
+   "use": "a bully shoves the ball",
+   "prompt": "Big rubbery boing bump with a wobble, cartoon, close-mic, dry, no music",
+   "duration": 0.8,
+   "credits": 1,
+   "db": -14,
+   "v": 0.7
+  },
+  {
+   "id": "flee",
+   "pack": "bullies",
+   "use": "bullies run from a bigger ball",
+   "prompt": "Startled cartoon animal yelp then quick scampering feet running away, close-mic, dry, no music",
+   "duration": 1.2,
+   "credits": 2,
+   "db": -16,
+   "v": 0.6
+  },
+  {
+   "id": "cannon_load",
+   "pack": "travel",
+   "use": "stepping into the cannon",
+   "prompt": "Cartoon cannon loading, chunky metal clunk and a short hiss of air, close-mic, dry, no music",
+   "duration": 0.8,
+   "credits": 1,
+   "db": -16,
+   "v": 0.6
+  },
+  {
+   "id": "cannon_boom",
+   "pack": "travel",
+   "use": "the cannon fires",
+   "prompt": "Big cartoon cannon boom with a soft puff of smoke, punchy and round, close-mic, dry, no music",
+   "duration": 1.4,
+   "credits": 2,
+   "db": -11,
+   "v": 0.95
+  },
+  {
+   "id": "cannon_wind",
+   "pack": "travel",
+   "use": "flying through the air from the cannon or a kick",
+   "prompt": "Whistling wind rushing past while flying high, airy whoosh, close-mic, dry, no music",
+   "duration": 3.0,
+   "credits": 5,
+   "db": -18,
+   "v": 0.45,
+   "cut": [
+    0.55,
+    2.0
+   ]
+  },
+  {
+   "id": "cannon_land",
+   "pack": "travel",
+   "use": "landing back on the field",
+   "prompt": "Big squishy rubber ball landing on grass, bouncy thud, close-mic, dry, no music",
+   "duration": 0.8,
+   "credits": 1,
+   "db": -13,
+   "v": 0.8
+  },
+  {
+   "id": "chute_in",
+   "pack": "travel",
+   "use": "the ball drops into its chute",
+   "prompt": "Rubber ball sucked into a plastic tube, hollow rising whoosh, close-mic, dry, no music",
+   "duration": 1.0,
+   "credits": 2,
+   "db": -15,
+   "v": 0.7
+  },
+  {
+   "id": "chute_out",
+   "pack": "travel",
+   "use": "the ball shoots out over the plot",
+   "prompt": "Ball popping out of a plastic tube, hollow pop and airy whoosh, close-mic, dry, no music",
+   "duration": 1.0,
+   "credits": 2,
+   "db": -15,
+   "v": 0.7
+  },
+  {
+   "id": "cannon_strain",
+   "pack": "travel",
+   "use": "(build step 22c) the cannon's middle swells as if about to burst, from the rider dropping in to the boom",
+   "prompt": "Cartoon cannon straining as if about to burst: creaking groaning metal, a sizzling fuse and rising air pressure swelling up in pitch for about one second, stopping dead at its peak with no boom at the end, close-mic, dry, no music",
+   "duration": 1.3,
+   "credits": 2,
+   "db": -15,
+   "v": 0.7,
+   "reverse": true,
+   "gate": 0.004
+  },
+  {
+   "id": "fly_whoosh",
+   "pack": "travel",
+   "use": "(build step 22c) the rider shoots out of the muzzle, under the boom",
+   "from": "Dive Off Cliffs' own take, copied as a file (no credits)",
+   "db": -17,
+   "v": 0.45
+  },
+  {
+   "id": "pop_burst",
+   "pack": "pop",
+   "use": "0.2 s: the ball bursts",
+   "prompt": "Huge rubber balloon pop burst with a bright sparkly shower, satisfying, close-mic, dry, no music",
+   "duration": 1.2,
+   "credits": 2,
+   "db": -11,
+   "v": 1.0
+  },
+  {
+   "id": "coin_fountain",
+   "pack": "pop",
+   "use": "coins spray out of the burst",
+   "prompt": "Shower of small gold coins spilling and jingling, bright, close-mic, dry, no music",
+   "duration": 1.6,
+   "credits": 3,
+   "db": -15,
+   "v": 0.7
+  },
+  {
+   "id": "coin_tick",
+   "pack": "pop",
+   "use": "each line of the count ticks up",
+   "prompt": "Single small coin clink, bright and short, close-mic, dry, no music",
+   "duration": 0.5,
+   "credits": 1,
+   "db": -19,
+   "v": 0.4,
+   "cut": [
+    0.19,
+    0.25
+   ]
+  },
+  {
+   "id": "dice_shake",
+   "pack": "pop",
+   "use": "1.0 s: the dice tumble out",
+   "prompt": "Several plastic dice tumbling and rattling across a wooden table, close-mic, dry, no music",
+   "duration": 1.0,
+   "credits": 2,
+   "db": -17,
+   "v": 0.55
+  },
+  {
+   "id": "dice_land",
+   "pack": "pop",
+   "use": "each die lands",
+   "prompt": "One plastic die landing on wood, single crisp clack, close-mic, dry, no music",
+   "duration": 0.5,
+   "credits": 1,
+   "db": -15,
+   "v": 3.5
+  },
+  {
+   "id": "luck_slam",
+   "pack": "pop",
+   "use": "1.8 s: the dice slam together into LUCK",
+   "prompt": "Heavy impact slam with a bright magical chime ring, game reward hit, close-mic, dry, no music",
+   "duration": 1.4,
+   "credits": 2,
+   "db": -12,
+   "v": 1.1
+  },
+  {
+   "id": "grow_step",
+   "pack": "pop",
+   "use": "2.2 s: the keeper grows a step",
+   "prompt": "Cartoon inflate whoomp, short rising stretch, bouncy, close-mic, dry, no music",
+   "duration": 0.7,
+   "credits": 1,
+   "db": -16,
+   "v": 0.6
+  },
+  {
+   "id": "walk_in",
+   "pack": "pop",
+   "use": "3.8 s: the keeper walks into the pen, +$/s",
+   "prompt": "Cheerful cash register ka-ching with a small coin jingle, close-mic, dry, no music",
+   "duration": 1.0,
+   "credits": 2,
+   "db": -16,
+   "v": 0.6
+  },
+  {
+   "id": "sold",
+   "pack": "pop",
+   "use": "an animal sold",
+   "prompt": "Handful of coins dropped into a cloth pouch, soft jingle, close-mic, dry, no music",
+   "duration": 0.8,
+   "credits": 1,
+   "db": -14,
+   "v": 0.75
+  },
+  {
+   "id": "perfect",
+   "pack": "pop",
+   "use": "PERFECT POP",
+   "prompt": "Bright sparkling major chord sting with a shimmering whoosh, triumphant, short, close-mic, dry",
+   "duration": 1.4,
+   "credits": 2,
+   "db": -12,
+   "v": 0.9
+  },
+  {
+   "id": "mut_golden",
+   "pack": "stings",
+   "use": "Golden",
+   "prompt": "Rich golden shimmer, bright chimes and a coin glint, magical, close-mic, dry, no music",
+   "duration": 1.6,
+   "credits": 3,
+   "db": -14,
+   "v": 0.65
+  },
+  {
+   "id": "mut_frozen",
+   "pack": "stings",
+   "use": "Frozen",
+   "prompt": "Ice crystals forming with a crisp crackle and a cold glassy chime, close-mic, dry, no music",
+   "duration": 1.6,
+   "credits": 3,
+   "db": -14,
+   "v": 0.65
+  },
+  {
+   "id": "mut_lava",
+   "pack": "stings",
+   "use": "Lava",
+   "prompt": "Molten lava bubbling up with a hot whoosh and a sizzle, close-mic, dry, no music",
+   "duration": 1.6,
+   "credits": 3,
+   "db": -14,
+   "v": 0.65
+  },
+  {
+   "id": "mut_storm",
+   "pack": "stings",
+   "use": "Storm",
+   "prompt": "Electric zap crackle with a short thunder rumble, close-mic, dry, no music",
+   "duration": 1.6,
+   "credits": 3,
+   "db": -13,
+   "v": 0.65
+  },
+  {
+   "id": "mut_rainbow",
+   "pack": "stings",
+   "use": "Rainbow",
+   "prompt": "Rising sparkly glissando of bright bells, magical rainbow shimmer, close-mic, dry",
+   "duration": 1.6,
+   "credits": 3,
+   "db": -14,
+   "v": 0.65
+  },
+  {
+   "id": "mut_galaxy",
+   "pack": "stings",
+   "use": "Galaxy",
+   "prompt": "Deep cosmic whoosh with twinkling space shimmer, mysterious, close-mic, dry, no music",
+   "duration": 1.8,
+   "credits": 3,
+   "db": -13,
+   "v": 0.7
+  },
+  {
+   "id": "rar_legendary",
+   "pack": "stings",
+   "use": "a Legendary revealed",
+   "prompt": "Bold short brass fanfare stab with a sparkle, epic game reward, close-mic, dry",
+   "duration": 2.0,
+   "credits": 3,
+   "db": -12,
+   "v": 0.8
+  },
+  {
+   "id": "rar_mythic",
+   "pack": "stings",
+   "use": "a Mythic revealed",
+   "prompt": "Dramatic orchestral hit with choir swell and shimmer, mythical game reward, close-mic, dry",
+   "duration": 2.2,
+   "credits": 4,
+   "db": -11,
+   "v": 0.85
+  },
+  {
+   "id": "rar_secret",
+   "pack": "stings",
+   "use": "a Secret (Ancient) revealed",
+   "prompt": "Deep mysterious boom then an ancient gong and eerie choir shimmer, close-mic, dry",
+   "duration": 2.6,
+   "credits": 4,
+   "db": -11,
+   "v": 0.9
+  },
+  {
+   "id": "rar_divine",
+   "pack": "stings",
+   "use": "the Divine revealed",
+   "prompt": "Heavenly choir chord bursting with bright bells and a huge warm boom, glorious, close-mic, dry",
+   "duration": 3.0,
+   "credits": 5,
+   "db": -11,
+   "v": 0.95
+  },
+  {
+   "id": "wake_bigcluck",
+   "pack": "alphas",
+   "use": "Big Cluck wakes",
+   "prompt": "Huge angry rooster crow, loud and goofy, booming, close-mic, dry, no music",
+   "duration": 1.8,
+   "credits": 3,
+   "db": -12,
+   "v": 0.9
+  },
+  {
+   "id": "wake_bigstomp",
+   "pack": "alphas",
+   "use": "Big Stomp wakes",
+   "prompt": "Huge angry elephant trumpet blast, loud and goofy, close-mic, dry, no music",
+   "duration": 1.8,
+   "credits": 3,
+   "db": -12,
+   "v": 0.9
+  },
+  {
+   "id": "alpha_warn",
+   "pack": "alphas",
+   "use": "an alpha winds up: rears and stomps twice, the ground shakes",
+   "prompt": "Two heavy giant stomps with a deep ground rumble, close-mic, dry, no music",
+   "duration": 1.4,
+   "credits": 2,
+   "db": -14,
+   "v": 0.8
+  },
+  {
+   "id": "alpha_kick",
+   "pack": "alphas",
+   "use": "an alpha kicks a ball",
+   "prompt": "Giant cartoon boot kick, huge rubbery thwack then a rising slide whistle, funny, close-mic, dry, no music",
+   "duration": 1.6,
+   "credits": 3,
+   "db": -12,
+   "v": 0.9
+  },
+  {
+   "id": "alpha_yelp",
+   "pack": "alphas",
+   "use": "the flip: the alpha sees a size-5 ball and runs",
+   "prompt": "Big goofy animal yelp of fright, high pitched, funny, close-mic, dry, no music",
+   "duration": 0.8,
+   "credits": 1,
+   "db": -15,
+   "v": 0.65
+  },
+  {
+   "id": "dodge",
+   "pack": "alphas",
+   "use": "DODGED!",
+   "prompt": "Quick cartoon whoosh past with a cheeky bright ding, close-mic, dry, no music",
+   "duration": 0.7,
+   "credits": 1,
+   "db": -14,
+   "v": 0.8
+  },
+  {
+   "id": "caught",
+   "pack": "alphas",
+   "use": "an alpha is rolled up",
+   "prompt": "Short triumphant brass and drum fanfare hit, victory, close-mic, dry",
+   "duration": 1.8,
+   "credits": 3,
+   "db": -12,
+   "v": 0.9
+  },
+  {
+   "id": "visitor",
+   "pack": "events",
+   "use": "a visitor arrives",
+   "prompt": "Magical arrival chime with a sparkly whoosh, wondrous, close-mic, dry, no music",
+   "duration": 1.8,
+   "credits": 3,
+   "db": -14,
+   "v": 0.8
+  },
+  {
+   "id": "prize_loose",
+   "pack": "events",
+   "use": "a prize is knocked loose",
+   "prompt": "Cartoon pop with a scramble of scurrying feet, close-mic, dry, no music",
+   "duration": 1.0,
+   "credits": 2,
+   "db": -14,
+   "v": 0.75
+  },
+  {
+   "id": "stampede_horn",
+   "pack": "events",
+   "use": "the stampede is coming",
+   "prompt": "Big deep tribal horn call, long and loud, close-mic, dry, no music",
+   "duration": 2.5,
+   "credits": 4,
+   "db": -11,
+   "v": 1.0
+  },
+  {
+   "id": "w_goldrush",
+   "pack": "events",
+   "use": "Gold Rush begins",
+   "prompt": "Rain of golden sparkles and soft coin chimes, magical, close-mic, dry, no music",
+   "duration": 2.4,
+   "credits": 4,
+   "db": -15,
+   "v": 0.7
+  },
+  {
+   "id": "w_snowfall",
+   "pack": "events",
+   "use": "Snowfall begins",
+   "prompt": "Soft winter wind with gentle sleigh-bell sparkle, close-mic, dry, no music",
+   "duration": 2.4,
+   "credits": 4,
+   "db": -16,
+   "v": 0.65
+  },
+  {
+   "id": "w_heatwave",
+   "pack": "events",
+   "use": "Heat Wave begins",
+   "prompt": "Hot shimmering whoosh with a low sizzle and crackle, close-mic, dry, no music",
+   "duration": 2.4,
+   "credits": 4,
+   "db": -16,
+   "v": 0.65
+  },
+  {
+   "id": "w_thunder",
+   "pack": "events",
+   "use": "Thunder begins",
+   "prompt": "Rolling thunder crack and rumble, close-mic, dry, no music",
+   "duration": 2.4,
+   "credits": 4,
+   "db": -13,
+   "v": 0.8
+  },
+  {
+   "id": "w_rainbow",
+   "pack": "events",
+   "use": "Rainbow Skies begins",
+   "prompt": "Bright rising chimes and harp glissando, joyful shimmer, close-mic, dry",
+   "duration": 2.4,
+   "credits": 4,
+   "db": -15,
+   "v": 0.7
+  },
+  {
+   "id": "w_starfall",
+   "pack": "events",
+   "use": "Starfall begins",
+   "prompt": "Twinkling falling stars, soft magical whooshes and chimes, close-mic, dry, no music",
+   "duration": 2.4,
+   "credits": 4,
+   "db": -15,
+   "v": 0.7
+  },
+  {
+   "id": "rolled_up",
+   "pack": "players",
+   "use": "a player is rolled up by a bigger ball",
+   "prompt": "Rubbery squelch grab with a funny boing, cartoon, close-mic, dry, no music",
+   "duration": 0.8,
+   "credits": 1,
+   "db": -13,
+   "v": 0.85
+  },
+  {
+   "id": "flung",
+   "pack": "players",
+   "use": "a player is flung off",
+   "prompt": "Rubber band twang launch with a whoosh, cartoon, close-mic, dry, no music",
+   "duration": 1.0,
+   "credits": 2,
+   "db": -13,
+   "v": 0.8
+  },
+  {
+   "id": "lap",
+   "pack": "home",
+   "use": "a lap of the wheel",
+   "prompt": "Single wooden ratchet click, short, close-mic, dry, no music",
+   "duration": 0.5,
+   "credits": 1,
+   "db": -18,
+   "v": 0.45
+  },
+  {
+   "id": "power_gain",
+   "pack": "home",
+   "use": "Roll Power gained",
+   "prompt": "Soft rising blip pop, short, bright, close-mic, dry, no music",
+   "duration": 0.5,
+   "credits": 1,
+   "db": -18,
+   "v": 0.45
+  },
+  {
+   "id": "bubble",
+   "pack": "home",
+   "use": "the wheel's bubble touched",
+   "prompt": "Soap bubble pop with a light sparkle, close-mic, dry, no music",
+   "duration": 0.6,
+   "credits": 1,
+   "db": -17,
+   "v": 0.5
+  },
+  {
+   "id": "new_size",
+   "pack": "home",
+   "use": "a wall crossed: a new size",
+   "prompt": "Bright triumphant level-up chime arpeggio with a boom, close-mic, dry",
+   "duration": 1.8,
+   "credits": 3,
+   "db": -12,
+   "v": 0.9
+  },
+  {
+   "id": "bought",
+   "pack": "home",
+   "use": "a wheel or ball bought",
+   "prompt": "Cash register purchase ka-ching with a bright sparkle, close-mic, dry, no music",
+   "duration": 1.0,
+   "credits": 2,
+   "db": -13,
+   "v": 0.85
+  },
+  {
+   "id": "rebirth_ready",
+   "pack": "home",
+   "use": "REBIRTH READY",
+   "prompt": "Glowing rising magical chime swell, inviting, close-mic, dry",
+   "duration": 1.8,
+   "credits": 3,
+   "db": -13,
+   "v": 0.85
+  },
+  {
+   "id": "rebirth",
+   "pack": "home",
+   "use": "a rebirth",
+   "prompt": "Huge whoosh rising into a bright magical boom and shimmer, transformation, close-mic, dry, no music",
+   "duration": 2.6,
+   "credits": 4,
+   "db": -11,
+   "v": 1.0
+  },
+  {
+   "id": "hamster_1",
+   "pack": "home",
+   "use": "a hamster squeaks",
+   "prompt": "Tiny hamster squeak, cute, close-mic, dry, no music",
+   "duration": 0.5,
+   "credits": 1,
+   "db": -17,
+   "v": 0.5
+  },
+  {
+   "id": "hamster_2",
+   "pack": "home",
+   "use": "a hamster squeaks",
+   "prompt": "Tiny hamster chitter, two quick squeaks, cute, close-mic, dry, no music",
+   "duration": 0.6,
+   "credits": 1,
+   "db": -17,
+   "v": 0.5
+  },
+  {
+   "id": "night_ball",
+   "pack": "home",
+   "use": "a night ball waits",
+   "prompt": "Soft twinkly night chime, gentle and magical, close-mic, dry, no music",
+   "duration": 1.4,
+   "credits": 2,
+   "db": -15,
+   "v": 0.7
+  },
+  {
+   "id": "gift",
+   "pack": "home",
+   "use": "a gift or the Daily Ball claimed",
+   "prompt": "Gift box popping open with ribbon rustle and a bright chime, close-mic, dry, no music",
+   "duration": 1.2,
+   "credits": 2,
+   "db": -14,
+   "v": 0.8
+  },
+  {
+   "id": "quest",
+   "pack": "home",
+   "use": "a quest finished",
+   "prompt": "Short cheerful quest complete jingle, bright, close-mic, dry",
+   "duration": 1.4,
+   "credits": 2,
+   "db": -14,
+   "v": 0.8
+  },
+  {
+   "id": "tut_step",
+   "pack": "home",
+   "use": "step 14: a tutorial step done",
+   "prompt": "Soft bright two-note success ding, short, close-mic, dry",
+   "duration": 0.7,
+   "credits": 1,
+   "db": -15,
+   "v": 0.7
+  },
+  {
+   "id": "tut_done",
+   "pack": "home",
+   "use": "step 14: the tutorial finished",
+   "prompt": "Short cheerful celebration jingle with sparkle, close-mic, dry",
+   "duration": 1.6,
+   "credits": 3,
+   "db": -13,
+   "v": 0.85
+  },
+  {
+   "id": "dice_in",
+   "pack": "scene",
+   "use": "a luck die hops onto the screen",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "One small plastic die hopping onto a wooden table, a single light bouncy clack, cute, very short, dry, video game sound effect",
+   "db": -17,
+   "v": 1,
+   "cut": [
+    0.13,
+    0.36
+   ]
+  },
+  {
+   "id": "dice_roll",
+   "pack": "scene",
+   "use": "a die tumbles",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A single die tossed up and spinning in the air, a quick fluttering whirr rising in pitch, light and playful, about a third of a second, dry, video game sound effect",
+   "db": -18,
+   "v": 1,
+   "cut": [
+    0.0,
+    0.45
+   ]
+  },
+  {
+   "id": "dice_dud",
+   "pack": "scene",
+   "use": "a die lands on 1 (a dull thud)",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A die landing with a dull flat thud and a short low comedic blip, a little disappointing, short, dry, video game sound effect",
+   "db": -15,
+   "v": 1,
+   "join": [
+    [
+     0.0,
+     0.05
+    ],
+    [
+     0.56,
+     1.0
+    ]
+   ]
+  },
+  {
+   "id": "dice_bonus",
+   "pack": "scene",
+   "use": "a bonus die lands (a golden chime)",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A golden die landing with a rich coin clink and a warm shimmering chime chord, premium and lucky, under one second, video game sound effect",
+   "db": -13,
+   "v": 1.1
+  },
+  {
+   "id": "luck_total",
+   "pack": "scene",
+   "use": "the luck total slams in",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A huge triumphant slam: a fast rising whoosh into a big punchy impact with a bright major chord and sparkles, jackpot feeling, about one second, video game sound effect",
+   "db": -11,
+   "v": 1.0
+  },
+  {
+   "id": "ball_squeeze",
+   "pack": "scene",
+   "use": "the ball of animals squeezes into its egg",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "db": -12,
+   "v": 0.9,
+   "cut": [
+    0.08,
+    0.95
+   ]
+  },
+  {
+   "id": "egg_pop",
+   "pack": "scene",
+   "use": "the egg pops up on the pad",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A bouncy cartoon pop with a springy boing as something round jumps up out of the ground, cute and juicy, short, dry, video game sound effect",
+   "db": -13,
+   "v": 0.8,
+   "cut": [
+    0.03,
+    0.45
+   ]
+  },
+  {
+   "id": "egg_show",
+   "pack": "scene",
+   "use": "the egg shows its colours",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A soft magical reveal chime, two gentle ascending bell notes with a little sparkle, pleasant, under one second, video game sound effect",
+   "db": -15,
+   "v": 0.7
+  },
+  {
+   "id": "egg_grow",
+   "pack": "scene",
+   "use": "the egg swells to its next size, its word with it",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A rubbery stretching inflate that swells up fast in pitch and ends in a deep bouncy thump, something growing bigger, cartoon, about half a second, video game sound effect",
+   "db": -13,
+   "v": 0.85
+  },
+  {
+   "id": "scene_callout",
+   "pack": "scene",
+   "use": "a size word slams in",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A fast whoosh flying in from the side into a hard punchy stamp impact with a short bright brass stab, a hype moment, no voice, about half a second, video game sound effect",
+   "db": -12,
+   "v": 0.9,
+   "cut": [
+    0.0,
+    0.75
+   ]
+  },
+  {
+   "id": "odds_tick",
+   "pack": "scene",
+   "use": "the 1 IN N odds tick up",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A single tiny crisp digital counter tick, bright and clean, extremely short, dry, video game sound effect",
+   "db": -19,
+   "v": 0.4,
+   "cut": [
+    0.0,
+    0.055
+   ]
+  },
+  {
+   "id": "void_in",
+   "pack": "scene",
+   "use": "the dive into a rare egg",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A deep suction whoosh pulling inward, all sound sucked into a vacuum and ending in muffled silence, tense, about one second, video game sound effect",
+   "db": -13,
+   "v": 0.85
+  },
+  {
+   "id": "void_beat",
+   "pack": "scene",
+   "use": "the rare egg's heartbeat",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "One deep slow heartbeat thump, a heavy sub bass double pulse, tense and close, dry, video game sound effect",
+   "db": -12,
+   "v": 0.9,
+   "cut": [
+    0.02,
+    0.85
+   ]
+  },
+  {
+   "id": "hatch_burst",
+   "pack": "scene",
+   "use": "the burst out of the egg",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A bright explosive shatter of an eggshell bursting open with a blast of light, glassy shards flying and a euphoric shimmering chord, about one second, video game sound effect",
+   "db": -11,
+   "v": 1.0
+  },
+  {
+   "id": "name_tick",
+   "pack": "scene",
+   "use": "each letter of the name typed",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A single soft bubbly typewriter blip, rounded and cute, one very short note, dry, video game sound effect",
+   "db": -18,
+   "v": 0.45,
+   "cut": [
+    0.0,
+    0.16
+   ]
+  },
+  {
+   "id": "income_ching",
+   "pack": "scene",
+   "use": "what the animal earns, shown",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A classic cash register cha-ching with a bright bell and a few coins dropping, rich and satisfying, under one second, video game sound effect",
+   "db": -13,
+   "v": 0.85
+  },
+  {
+   "id": "egg_wobble",
+   "pack": "scene",
+   "use": "the egg rocks",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A small egg rocking on a wooden floor with two quick soft hollow knocks from inside the shell, cute, close-mic, dry, very short",
+   "db": -16,
+   "v": 0.6
+  },
+  {
+   "id": "egg_crack_1",
+   "pack": "scene",
+   "use": "the first crack",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A single small eggshell crack: one short crisp thin crackle, sharp, close-mic, dry, very short, no reverb tail",
+   "db": -15,
+   "v": 0.65
+  },
+  {
+   "id": "egg_crack_2",
+   "pack": "scene",
+   "use": "the second crack",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "An eggshell cracking further: a sharp crack then a short crackle of splitting shell, crisp and brittle, close-mic, dry, short",
+   "db": -14,
+   "v": 0.75
+  },
+  {
+   "id": "egg_crack_3",
+   "pack": "scene",
+   "use": "the third crack",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A big eggshell crack: a loud sharp snap and a crunchy crackle as the shell splits wide, tiny bits falling, close-mic, dry, under one second",
+   "db": -13,
+   "v": 0.85
+  },
+  {
+   "id": "egg_open",
+   "pack": "scene",
+   "use": "the egg opens",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "An egg bursting open: a crunchy shell-splitting crack, the top popping off with a bright cartoon pop, small shell pieces scattering and clattering on the ground, satisfying, close-mic, dry, about one second",
+   "db": -12,
+   "v": 0.95
+  },
+  {
+   "id": "crate_tick",
+   "pack": "scene",
+   "use": "a reveal tick",
+   "from": "Unbox An Animal's take, copied as a file into Fight for Animals, then here (its prompt was not kept)",
+   "db": -17,
+   "v": 0.45
+  },
+  {
+   "id": "burst_m",
+   "pack": "scene",
+   "use": "a medium burst",
+   "from": "Unbox An Animal's take, copied as a file into Fight for Animals, then here (its prompt was not kept)",
+   "db": -12,
+   "v": 0.85
+  },
+  {
+   "id": "burst_l",
+   "pack": "scene",
+   "use": "a big burst",
+   "from": "Unbox An Animal's take, copied as a file into Fight for Animals, then here (its prompt was not kept)",
+   "db": -10,
+   "v": 1.0
+  },
+  {
+   "id": "shard",
+   "pack": "scene",
+   "use": "a shell shard falls",
+   "from": "Unbox An Animal's take, copied as a file into Fight for Animals, then here (its prompt was not kept)",
+   "db": -20,
+   "v": 0.25
+  },
+  {
+   "id": "pop_animal",
+   "pack": "scene",
+   "use": "the animal pops out",
+   "from": "Unbox An Animal's take, copied as a file into Fight for Animals, then here (its prompt was not kept)",
+   "db": -15,
+   "v": 0.6
+  },
+  {
+   "id": "reveal_land",
+   "pack": "scene",
+   "use": "the animal lands",
+   "from": "Unbox An Animal's take, copied as a file into Fight for Animals, then here (its prompt was not kept)",
+   "db": -13,
+   "v": 0.75
+  },
+  {
+   "id": "one_in",
+   "pack": "scene",
+   "use": "the 1 IN N stamp",
+   "from": "Unbox An Animal's take, copied as a file into Fight for Animals, then here (its prompt was not kept)",
+   "db": -16,
+   "v": 0.5
+  },
+  {
+   "id": "light_up",
+   "pack": "scene",
+   "use": "the mutation's light-up",
+   "from": "Unbox An Animal's take, copied as a file into Fight for Animals, then here (its prompt was not kept)",
+   "db": -16,
+   "v": 0.55
+  },
+  {
+   "id": "grow",
+   "pack": "scene",
+   "use": "a growth step",
+   "from": "Unbox An Animal's take, copied as a file into Fight for Animals, then here (its prompt was not kept)",
+   "db": -15,
+   "v": 0.6
+  },
+  {
+   "id": "coins",
+   "pack": "scene",
+   "use": "coins",
+   "from": "Unbox An Animal's take, copied as a file into Fight for Animals, then here (its prompt was not kept)",
+   "db": -16,
+   "v": 0.5
+  },
+  {
+   "id": "trap_zap",
+   "pack": "scene",
+   "use": "the mutation's transform zap",
+   "from": "Unbox An Animal's take, copied as a file into Fight for Animals, then here (its prompt was not kept)",
+   "db": -14,
+   "v": 0.65
+  },
+  {
+   "id": "reveal_sparkle",
+   "pack": "scene",
+   "use": "sparkles over a rare reveal",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A shower of magical sparkles: glittering chimes and twinkles raining down and fading away over about one and a half seconds, bright, airy, dry, video game sound effect",
+   "db": -17,
+   "v": 0.6
+  },
+  {
+   "id": "thunder_1",
+   "pack": "scene",
+   "use": "thunder (a Storm look)",
+   "from": "Unbox An Animal's take, copied as a file into Fight for Animals, then here (its prompt was not kept)",
+   "db": -11,
+   "v": 0.75
+  },
+  {
+   "id": "thunder_2",
+   "pack": "scene",
+   "use": "a second thunder",
+   "from": "Unbox An Animal's take, copied as a file into Fight for Animals, then here (its prompt was not kept)",
+   "db": -13,
+   "v": 0.65
+  },
+  {
+   "id": "star_fall",
+   "pack": "scene",
+   "use": "a falling star (a Galaxy look)",
+   "from": "Unbox An Animal's take, copied as a file into Fight for Animals, then here (its prompt was not kept)",
+   "db": -16,
+   "v": 0.5
+  },
+  {
+   "id": "dice_ding",
+   "pack": "ding",
+   "use": "a die lands on 2 or more: a clack and one bright bell ding",
+   "from": "Fight for Animals' cutscene take, copied as a file (no credits here)",
+   "prompt": "A die landing with a crisp clack and one bright rewarding bell ding, sparkly and satisfying, short, dry, video game sound effect",
+   "db": -13,
+   "v": 1.1,
+   "cut": [
+    0.0,
+    0.85
+   ]
+  },
+  {
+   "id": "roll",
+   "use": "the ball rolling over grass, by speed (loop)",
+   "prompt": "Big rubber ball rolling steadily over soft grass, gentle continuous rumble and swish, seamless",
+   "duration": 4.0,
+   "credits": 7,
+   "group": "Rolling",
+   "loop": {
+    "fade": 0.4,
+    "db": -20,
+    "flatten": [
+     0.5,
+     0.5
+    ]
+   },
+   "v": 0.5,
+   "first": true
+  },
+  {
+   "id": "stampede_rumble",
+   "use": "the stampede runs (loop)",
+   "prompt": "Many hooves galloping, continuous thundering rumble of a running herd, seamless",
+   "duration": 5.0,
+   "credits": 8,
+   "group": "Events",
+   "loop": {
+    "fade": 0.5,
+    "db": -19,
+    "flatten": [
+     0.6,
+     0.5
+    ]
+   },
+   "v": 0.6
+  },
+  {
+   "id": "fly_wind",
+   "use": "(build step 22c) a loop of wind while the cannon flies the rider, from the boom to the landing",
+   "from": "Dive Off Cliffs' own take, copied as a file (no credits)",
+   "group": "Travel",
+   "loop": {
+    "fade": 1.0,
+    "db": -20,
+    "flatten": [
+     1.2,
+     0.5
+    ]
+   },
+   "v": 0.45,
+   "first": true
+  },
+  {
+   "id": "drum_roll",
+   "use": "a drum roll under the luck act",
+   "from": "Unbox An Animal's take, copied as a file into Fight for Animals, then here (its prompt was not kept)",
+   "group": "Pop",
+   "loop": {
+    "fade": 0.25,
+    "db": -20,
+    "flatten": [
+     0.5,
+     0.6
+    ]
+   },
+   "v": 0.5,
+   "first": true
+  },
+  {
+   "id": "wake_bigthump",
+   "pack": "alphas",
+   "use": "its alpha wakes",
+   "prompt": "Huge gorilla roar and chest drumming, loud and goofy, close-mic, dry, no music",
+   "duration": 1.8,
+   "later": "listed for a later step and never made"
+  },
+  {
+   "id": "wake_bigtusk",
+   "pack": "alphas",
+   "use": "its alpha wakes",
+   "prompt": "Huge walrus bellow, loud and goofy, close-mic, dry, no music",
+   "duration": 1.8,
+   "later": "listed for a later step and never made"
+  },
+  {
+   "id": "wake_bigpinch",
+   "pack": "alphas",
+   "use": "its alpha wakes",
+   "prompt": "Huge angry scorpion hiss and claw snap, loud and goofy, close-mic, dry, no music",
+   "duration": 1.8,
+   "later": "listed for a later step and never made"
+  },
+  {
+   "id": "wake_bigchomp",
+   "pack": "alphas",
+   "use": "its alpha wakes",
+   "prompt": "Huge goofy dinosaur roar, loud and goofy, close-mic, dry, no music",
+   "duration": 1.8,
+   "later": "listed for a later step and never made"
+  },
+  {
+   "id": "wake_bighuff",
+   "pack": "alphas",
+   "use": "its alpha wakes",
+   "prompt": "Huge wolf howl with a big huffing breath, loud and goofy, close-mic, dry, no music",
+   "duration": 1.8,
+   "later": "listed for a later step and never made"
+  },
+  {
+   "id": "wake_bigrumble",
+   "pack": "alphas",
+   "use": "its alpha wakes",
+   "prompt": "Huge rhino snort and bellow, loud and goofy, close-mic, dry, no music",
+   "duration": 1.8,
+   "later": "listed for a later step and never made"
+  }
+ ],
+ "music": [
+  {
+   "id": "rolling",
+   "use": "made for rolling and home (step 13); since 2026-12-13 it plays only if the licensed lobby song (licensed: lobby) fails to load",
+   "prompt": "Bouncy upbeat cartoon game music, playful marimba and plucked strings over a light bouncy drum groove, cheerful and catchy, steady medium-fast tempo, instrumental, loops evenly with no ending.",
+   "duration": 60,
+   "v": 0.5,
+   "credits": 450
+  },
+  {
+   "id": "fever",
+   "use": "the whole time the player is on a ball (the reference game's designer, 2026-12-13: their \"frenzy music\"), louder in FEVER",
+   "prompt": "High-energy fast cartoon game music, driving drums, bright synth lead and quick marimba runs, intense and exciting, very fast tempo, instrumental, constant energy with no intro or ending.",
+   "duration": 15,
+   "v": 0.5,
+   "credits": 112
+  },
+  {
+   "id": "stampede",
+   "use": "the stampede (90 s)",
+   "prompt": "Thundering energetic tribal game music, big pounding drums and stomping percussion with bold brass hits and fast marimba, exciting and urgent, fast tempo, instrumental, constant energy with no ending.",
+   "duration": 45,
+   "v": 0.5,
+   "credits": 337
+  }
+ ],
+ "licensed": [
+  {
+   "id": "lobby",
+   "asset": 0,
+   "name": "Classic Easter",
+   "v": 0.4,
+   "group": "Music",
+   "use": "at home: the lobby song. A track from the APM Music library that Roblox licenses for every experience, found in the Creator Store (published by Roblox's own APMOfficial account). Put its asset id here only after the user said yes to a licensed track (manual/19-sound-and-music.md); it is never uploaded. If it fails to load, the game's own song plays."
+  }
+ ]
+}

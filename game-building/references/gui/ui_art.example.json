@@ -1,0 +1,239 @@
+{
+ "_what": "A trimmed example of config/ui_art.json from Roll Up Animals. The real file is NOT a prompt list: it is the upload cache that tools/ui_art_pack.py writes and reads, one entry per packed sheet or texture file: its sha1, the Decal id Open Cloud returned, and the image id read from that Decal in Studio. Never edit it by hand. Ids are 0 here: tools/ui_art_pack.py upload fills them for your own game. The 'prompts' part below is not in the real file; it is a sample of the picture descriptions that live in tools/codex_ui_art.py (ICONS, GLYPHS, BANNERS, ITEMS, ANIMALS), copied here so you can see how a good one reads.",
+ "cache_example": {
+  "hud.png": {
+   "sha": "<sha1 of the packed file>",
+   "decal": 0,
+   "image": 0
+  },
+  "items.png": {
+   "sha": "<sha1 of the packed file>",
+   "decal": 0,
+   "image": 0
+  },
+  "icons_1.png": {
+   "sha": "<sha1 of the packed file>",
+   "decal": 0,
+   "image": 0
+  },
+  "animals_1.png": {
+   "sha": "<sha1 of the packed file>",
+   "decal": 0,
+   "image": 0
+  },
+  "silly_1.png": {
+   "sha": "<sha1 of the packed file>",
+   "decal": 0,
+   "image": 0
+  },
+  "biomes_1.png": {
+   "sha": "<sha1 of the packed file>",
+   "decal": 0,
+   "image": 0
+  },
+  "tex_glow.png": {
+   "sha": "<sha1 of the packed file>",
+   "decal": 0,
+   "image": 0
+  },
+  "tex_halftone.png": {
+   "sha": "<sha1 of the packed file>",
+   "decal": 0,
+   "image": 0
+  },
+  "tex_shine.png": {
+   "sha": "<sha1 of the packed file>",
+   "decal": 0,
+   "image": 0
+  },
+  "tex_stud_tile.png": {
+   "sha": "<sha1 of the packed file>",
+   "decal": 0,
+   "image": 0
+  },
+  "tex_sunburst.png": {
+   "sha": "<sha1 of the packed file>",
+   "decal": 0,
+   "image": 0
+  },
+  "mut_Chick_Frozen.png": {
+   "sha": "<sha1 of the packed file>",
+   "decal": 0,
+   "image": 0
+  }
+ },
+ "cache_note": "Roll Up Animals' real cache held 552 entries: hud, items, icons_1..2, animals_1..6, silly_1..6, biomes_1..3, one mut_<Species>_<Look> sheet for each of 56 animals x 6 looks, and the five tex_ textures.",
+ "prompts": {
+  "icons (tier, name, key colour, what it is)": [
+   [
+    1,
+    "icon_cash",
+    "magenta",
+    "cash: a thick banded bundle of bright green banknotes, a cream paper band round the middle, two notes fanned out on top; the notes are blank green with a plain lighter oval in the middle (no symbols)"
+   ],
+   [
+    1,
+    "icon_power",
+    "magenta",
+    "Roll Power: a fat chunky ice-blue cartoon fist, seen from the side, pushing hard against a small round sunny-orange toy ball; the ball is squashed a little flat where the knuckles press it"
+   ],
+   [
+    1,
+    "icon_shop",
+    "magenta",
+    "the shop: a chunky striped market stall awning in red and white over a little wooden counter, a fat green banknote bundle and a small orange toy ball sitting on the counter"
+   ],
+   [
+    1,
+    "icon_index",
+    "green",
+    "the index: a fat closed book, bright sky-blue cover, cream pages, a red ribbon bookmark hanging out of the bottom, a big white paw print stamped on the cover"
+   ],
+   [
+    1,
+    "icon_animals",
+    "magenta",
+    "your animals: a short chunky wooden pen fence, three fat pickets and a cross rail, with a small round yellow block-built chick peeking over the top rail"
+   ],
+   [
+    1,
+    "icon_rebirth",
+    "green",
+    "rebirth: two fat curved arrows chasing each other in a ring, one hot red and one white, around a small gold five-point star in the middle"
+   ],
+   [
+    1,
+    "icon_settings",
+    "magenta",
+    "settings: one fat silver-grey cog wheel with eight stubby teeth and a round hole in the middle"
+   ],
+   [
+    1,
+    "icon_hand",
+    "magenta",
+    "a pointing hand like the classic 'pointing up' emoji: a fat white cartoon glove seen from the palm side and a little from the left, a closed fist with ONLY the INDEX finger pointing straight UP; the index finger rises from the LEFT edge of the fist, right next to the thumb, which is folded across the front of the curled fingers; the middle, ring and little fingers are curled tight into the fist to the right of it, all three clearly folded down and the same height; a small blue cuff at the wrist; thick black outline; the fingertip is at the very top of the picture. It must read as friendly 'tap here', never as any rude gesture"
+   ],
+   [
+    1,
+    "tab_sound",
+    "magenta",
+    "sound: a fat grey speaker cone with three curved blue sound bars coming out of it"
+   ],
+   [
+    5,
+    "pass_Lucky",
+    "magenta",
+    "Lucky Dice: one fat glossy GOLD die with plain round white pips, tumbling, a few small sparkles and a little four-leaf clover beside it"
+   ],
+   [
+    5,
+    "prod_fast_laps_8",
+    "magenta",
+    "fast laps, top level: the same chunky hamster wheel, now gold and purple and glowing, with THREE fat gold lightning bolts around it and blazing orange speed streaks"
+   ],
+   [
+    5,
+    "prod_cash_5",
+    "magenta",
+    "a mountain of cash: a huge heap of green banknote bundles and gold coins spilling out of an open steel vault door, sparkles over it"
+   ],
+   [
+    4,
+    "look_golden",
+    "magenta",
+    "the Golden mutation look: one fat shiny gold nugget, smooth and rounded like a pebble, bright yellow gold with warm orange shading"
+   ],
+   [
+    4,
+    "icon_clock",
+    "magenta",
+    "playtime: one fat round alarm clock, bright red body, a plain cream face with two chunky dark hands and no numbers or marks on it, two silver bells on top and two stubby feet"
+   ]
+  ],
+  "glyphs (tier, name, what it is): white on black, read at 24 px": [
+   [
+    1,
+    "glyph_settings",
+    "a cog wheel with eight teeth and a round hole"
+   ],
+   [
+    1,
+    "glyph_gift",
+    "a gift box with a lid and a bow, as chunky and simple as possible"
+   ],
+   [
+    1,
+    "glyph_backpack",
+    "a chunky school backpack seen straight from the front: a rounded upright body, a short carry loop on top, a front pocket with a rounded flap across its lower half; no straps hanging, no zips drawn, no lines inside the body except the pocket's outline cut through in black, every shape solid and bold"
+   ],
+   [
+    1,
+    "glyph_lock",
+    "a plain padlock seen from the front: a thick round shackle arching over a solid rounded rectangle body, one keyhole cut through the body in black; nothing else"
+   ]
+  ],
+  "items (name, key colour, what it is): always attach a render of the real model": [
+   [
+    "wheel_1",
+    "magenta",
+    "the Rusty wheel"
+   ],
+   [
+    "wheel_2",
+    "magenta",
+    "the Wooden wheel"
+   ],
+   [
+    "ball_1",
+    "magenta",
+    "the Plastic ball"
+   ]
+  ],
+  "banners (zone id, the scene)": [
+   [
+    "SunnyFarm",
+    "a sunny farm: rolling bright green hills, a big red barn with white trim and a round silo, golden hay bales, a wooden fence, a windmill, fat white clouds in a blue sky"
+   ],
+   [
+    "Savanna",
+    "a golden savanna: wide golden grass plains under a warm sky, red sandstone rocks and boulders, flat-topped acacia trees, one fat baobab tree, termite mounds and a blue watering hole"
+   ],
+   [
+    "Jungle",
+    "a deep jungle: giant broad leaves and ferns framing both ends, tall trees hung with vines, a waterfall falling into a turquoise pool, mossy stone ruins, big red and yellow flowers"
+   ]
+  ],
+  "animals (id, key colour, the silly face): the normal portrait is repainted from renders": [
+   [
+    "chick",
+    "green",
+    "eyes crossed toward each other, a tiny wobbly beak grin"
+   ],
+   [
+    "piglet",
+    "green",
+    "cheeks puffed out full of air, eyes squeezed into happy arcs"
+   ],
+   [
+    "sheep",
+    "green",
+    "tongue poking out sideways, one eye winking shut"
+   ],
+   [
+    "cow",
+    "green",
+    "a huge goofy buck-toothed grin and one winking eye"
+   ],
+   [
+    "big_cluck",
+    "green",
+    "dizzy: eyes turned to little spirals, beak hanging open"
+   ],
+   [
+    "meerkat",
+    "green",
+    "eyes wide as saucers and a tiny round 'o' mouth, startled"
+   ]
+  ]
+ }
+}

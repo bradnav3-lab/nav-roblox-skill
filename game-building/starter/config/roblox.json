@@ -1,0 +1,7 @@
+{
+  "_doc": "This game's own Roblox ids. Every one is 0 until the game's universe and place exist: read universe_id and place_id from the connected Studio (game.GameId and game.PlaceId) or the Creator Dashboard, owner_user_id from the owner's profile, and creator_group_id only if a community owns the game (leave it 0 for a user). Tools (tools/opencloud.py, tools/create_products.py) refuse every universe call while an id is 0. Never copy another game's ids here.",
+  "universe_id": 0,
+  "place_id": 0,
+  "owner_user_id": 0,
+  "creator_group_id": 0
+}

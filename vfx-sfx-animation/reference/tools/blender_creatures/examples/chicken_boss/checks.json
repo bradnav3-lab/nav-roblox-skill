@@ -1,0 +1,21 @@
+{
+  "_note": "Boss clips that play once (not loops), and the ones that sit it down on purpose (legs under the floor). art/pets/check_clips.py reads this.",
+  "once": [
+    "Wake",
+    "Peck",
+    "Peck3",
+    "Flap",
+    "Stomp",
+    "Hit",
+    "Defeated",
+    "ShakeOff"
+  ],
+  "sinks": [
+    "Rest",
+    "Wake"
+  ],
+  "lies_on": [
+    "Body",
+    "WingR"
+  ]
+}

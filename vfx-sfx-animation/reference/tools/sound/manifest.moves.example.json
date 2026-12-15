@@ -1,0 +1,391 @@
+{
+ "_doc": "Every ElevenLabs move sound of the avatar game, prompts only (the ids of the takes are left out: they belong to the owner's ElevenLabs account). Copy a row's prompt pattern, never expect its ids. Your own manifest gets node_id, session_id and generation_id filled by tools/eleven_record.py after each take. flow_id is your own flow.",
+ "flow_id": "",
+ "sounds": [
+  {
+   "slot": "flame.m1.swish",
+   "use": "a punch or kick alight, swung",
+   "prompt": "Quick fiery whoosh, a burning torch swung fast past the microphone, close-mic, dry, very short"
+  },
+  {
+   "slot": "flame.m1.flutter",
+   "use": "the flames a strike leaves, dying",
+   "prompt": "Small flames fluttering and crackling for one second then dying out, close-mic, dry"
+  },
+  {
+   "slot": "flame.m1.hit",
+   "use": "fire bursting on a body",
+   "prompt": "Short punchy burst of fire, a sharp fwoomp with a crackle, close-mic, dry, very short"
+  },
+  {
+   "slot": "flame.m1.fin",
+   "use": "the finisher's burst, the lance's far end",
+   "prompt": "Fiery explosion, a deep punchy boom of flame with a roaring burst, close-mic, dry, short"
+  },
+  {
+   "slot": "flame.ignite",
+   "use": "a flame catching in the hands or at the feet",
+   "prompt": "A flame igniting and flaring up fast, a gas burner catching with a rising fwoosh, close-mic, dry, short"
+  },
+  {
+   "slot": "flame.blast",
+   "use": "a short hard blast of flame",
+   "prompt": "Short roaring blast of flame, a hard punch of fire like a flamethrower burst, close-mic, dry, very short"
+  },
+  {
+   "slot": "flame.draw",
+   "use": "fire drawn in before a release",
+   "prompt": "Fire being sucked inward, a rising whoosh of flame building tension, close-mic, dry, short"
+  },
+  {
+   "slot": "flame.throw",
+   "use": "the fireball thrown",
+   "prompt": "A fireball hurled past, a heavy burning whoosh flying by fast, close-mic, dry, short"
+  },
+  {
+   "slot": "flame.flight",
+   "use": "the fireball in flight (loop)",
+   "prompt": "Steady roaring flame of a flying fireball, a continuous burning rush, constant, no start and no end, close-mic, dry"
+  },
+  {
+   "slot": "flame.explode",
+   "use": "the fireball exploding",
+   "prompt": "Fireball explosion, a deep boom with a burst of roaring flames, close-mic, dry"
+  },
+  {
+   "slot": "flame.wall",
+   "use": "the ring of fire bursting outward",
+   "prompt": "A wall of fire bursting outward, a wide roaring fwoosh of flames spreading fast, close-mic, dry, short"
+  },
+  {
+   "slot": "flame.jet",
+   "use": "the jet behind the dash",
+   "prompt": "Flamethrower jet, a hard blast of fire lasting one second, close-mic, dry"
+  },
+  {
+   "slot": "flame.charge",
+   "use": "the pillar's heat building",
+   "prompt": "Fire rumbling and crackling as heat builds, the low growing roar of a furnace rising in intensity, close-mic, dry"
+  },
+  {
+   "slot": "flame.erupt",
+   "use": "the pillar erupting",
+   "prompt": "A huge column of fire erupting upward, a massive roaring blast of flame with a deep boom, close-mic, dry"
+  },
+  {
+   "slot": "flame.roar",
+   "use": "the pillar standing (loop)",
+   "prompt": "Roaring fire, a huge continuous swirling blaze, steady and constant, no start and no end, close-mic, dry"
+  },
+  {
+   "slot": "flame.burn",
+   "use": "the ground left burning",
+   "prompt": "A fire left burning on the ground, gentle crackling flames slowly dying down, close-mic, dry"
+  },
+  {
+   "slot": "tide.m1.swish",
+   "use": "a palm swung with water behind it",
+   "prompt": "Quick slosh of water flung fast through the air, a wet whoosh, close-mic, dry, very short"
+  },
+  {
+   "slot": "tide.m1.drip",
+   "use": "drops landing after a strike",
+   "prompt": "Drops of water spattering down onto the ground for one second, close-mic, dry, short"
+  },
+  {
+   "slot": "tide.m1.hit",
+   "use": "water bursting on a body",
+   "prompt": "Hard wet slap of water bursting against a body, a sharp splash, close-mic, dry, very short"
+  },
+  {
+   "slot": "tide.m1.fin",
+   "use": "the finisher's burst",
+   "prompt": "Heavy burst of water blasting out with a big deep splash, close-mic, dry, short"
+  },
+  {
+   "slot": "tide.gather",
+   "use": "water gathering in the hands or round the feet",
+   "prompt": "Water swirling and sloshing as it gathers, a rising watery swirl, close-mic, dry, short"
+  },
+  {
+   "slot": "tide.whip",
+   "use": "the whip cracking",
+   "prompt": "Sharp wet crack of a whip of water slapping down hard, a snapping splash, close-mic, dry, very short"
+  },
+  {
+   "slot": "tide.jet",
+   "use": "water shot forward",
+   "prompt": "A blast of water shooting forward under pressure with a splash, like a fire hose burst, close-mic, dry, short"
+  },
+  {
+   "slot": "tide.flow",
+   "use": "the bolt in flight (loop)",
+   "prompt": "Rushing water flowing fast, a steady strong stream, constant, no start and no end, close-mic, dry"
+  },
+  {
+   "slot": "tide.burst",
+   "use": "the bolt bursting",
+   "prompt": "A big ball of water bursting into a huge splash, a deep watery impact with spray, close-mic, dry"
+  },
+  {
+   "slot": "tide.pull",
+   "use": "the undertow hauling back",
+   "prompt": "Water being sucked back fast, a rushing churning drain pulling away, close-mic, dry, short"
+  },
+  {
+   "slot": "tide.spout",
+   "use": "a jet out of the ground",
+   "prompt": "A geyser of water gushing up out of the ground, a powerful upward rush with spray, close-mic, dry, short"
+  },
+  {
+   "slot": "tide.fall",
+   "use": "water landing",
+   "prompt": "A big splash of water dumped onto the ground, a heavy slap and wash, close-mic, dry, short"
+  },
+  {
+   "slot": "tide.swell",
+   "use": "the sea rising before the wave",
+   "prompt": "The ocean swelling and rising, a deep growing roar of gathering water, close-mic, dry"
+  },
+  {
+   "slot": "tide.wave",
+   "use": "the wave breaking",
+   "prompt": "A huge ocean wave breaking and crashing down, a massive roaring crash of water, close-mic, dry"
+  },
+  {
+   "slot": "tide.roll",
+   "use": "the wave running (loop)",
+   "prompt": "A heavy wave rolling forward, continuous churning rushing surf, steady, no start and no end, close-mic, dry"
+  },
+  {
+   "slot": "tide.wash",
+   "use": "water washing away after",
+   "prompt": "Foaming water washing back and hissing away over the ground after a big wave, slowly fading, close-mic, dry"
+  },
+  {
+   "slot": "tide.ride",
+   "use": "the surf ride (loop)",
+   "prompt": "Surfing fast on rushing water, a steady spraying wake and hiss, constant, no start and no end, close-mic, dry"
+  },
+  {
+   "slot": "stone.m1.swish",
+   "use": "a rock-clad fist swung",
+   "prompt": "Short heavy whoosh of a big rock swinging past, deep and weighty, close-mic, dry, very short"
+  },
+  {
+   "slot": "stone.m1.grit",
+   "use": "grit falling after a strike",
+   "prompt": "Pebbles and grit pattering down onto hard ground for one second, close-mic, dry, short"
+  },
+  {
+   "slot": "stone.m1.hit",
+   "use": "rock breaking on a body",
+   "prompt": "A rock smashing hard against something, a sharp crack of stone with a thud, close-mic, dry, very short"
+  },
+  {
+   "slot": "stone.m1.fin",
+   "use": "the finisher's break",
+   "prompt": "A big rock smashing and crumbling apart, a heavy crunch and breaking stones, close-mic, dry, short"
+  },
+  {
+   "slot": "stone.crack",
+   "use": "the ground cracking",
+   "prompt": "The ground cracking open, a sharp loud crack of splitting rock, close-mic, dry, very short"
+  },
+  {
+   "slot": "stone.burst",
+   "use": "a spire bursting up",
+   "prompt": "A stone pillar bursting up out of the ground, a grinding upward rush ending in a hard crack, close-mic, dry, short"
+  },
+  {
+   "slot": "stone.settle",
+   "use": "loose rock coming to rest",
+   "prompt": "Loose rocks clattering down and coming to rest, close-mic, dry, short"
+  },
+  {
+   "slot": "stone.rip",
+   "use": "the boulder torn out of the ground",
+   "prompt": "A boulder ripped out of the ground, deep grinding and rumbling of tearing earth and rock, close-mic, dry"
+  },
+  {
+   "slot": "stone.throw",
+   "use": "the boulder thrown",
+   "prompt": "Heavy deep whoosh of a huge boulder flying past, close-mic, dry, short"
+  },
+  {
+   "slot": "stone.smash",
+   "use": "the boulder landing",
+   "prompt": "A huge boulder crashing down and breaking apart, a deep boom and shattering rocks, close-mic, dry"
+  },
+  {
+   "slot": "stone.grind",
+   "use": "the wall rising",
+   "prompt": "Heavy stone slabs grinding and scraping as a wall rises out of the ground, close-mic, dry, short"
+  },
+  {
+   "slot": "stone.slam",
+   "use": "a slab slamming into place",
+   "prompt": "A heavy stone slab slamming into place with a deep thud, close-mic, dry, very short"
+  },
+  {
+   "slot": "stone.rumble",
+   "use": "the barrage's charge",
+   "prompt": "The ground rumbling and shaking in an earthquake, a deep building rumble with rattling stones, close-mic, dry"
+  },
+  {
+   "slot": "stone.quake",
+   "use": "a great pillar erupting",
+   "prompt": "The ground shattering, a deep violent crash of breaking rock erupting upward, close-mic, dry"
+  },
+  {
+   "slot": "stone.rubble",
+   "use": "the pillars coming down",
+   "prompt": "Rocks and rubble tumbling down and settling after a collapse, slowly thinning out, close-mic, dry"
+  },
+  {
+   "slot": "stone.slide",
+   "use": "the rock surf (loop)",
+   "prompt": "A rock slab sliding fast over gravel, steady heavy grinding, constant, no start and no end, close-mic, dry"
+  },
+  {
+   "slot": "gust.m1.swish",
+   "use": "a strike with wind behind it",
+   "prompt": "Fast airy whoosh of wind, a quick swipe of air, close-mic, dry, very short"
+  },
+  {
+   "slot": "gust.m1.trail",
+   "use": "wind blowing off after a strike",
+   "prompt": "A rush of wind blowing past and fading away, close-mic, dry, short"
+  },
+  {
+   "slot": "gust.m1.hit",
+   "use": "air bursting on a body",
+   "prompt": "Punchy thump of compressed air hitting hard, a short air cannon pop, close-mic, dry, very short"
+  },
+  {
+   "slot": "gust.m1.fin",
+   "use": "the finisher's burst",
+   "prompt": "A big blast of air bursting out, a deep punchy gust, close-mic, dry, short"
+  },
+  {
+   "slot": "gust.suck",
+   "use": "wind drawn in before a release",
+   "prompt": "Air being sucked in quickly, a whoosh pulling inward and rising, close-mic, dry, short"
+  },
+  {
+   "slot": "gust.blast",
+   "use": "the palm's blast",
+   "prompt": "Powerful blast of air, a low pounding burst of wind like an air cannon, close-mic, dry, short"
+  },
+  {
+   "slot": "gust.pop",
+   "use": "air bursting outward",
+   "prompt": "A burst of wind exploding outward with a deep whoosh, close-mic, dry, short"
+  },
+  {
+   "slot": "gust.shot",
+   "use": "the shot fired",
+   "prompt": "A sharp blast of air whooshing out fast, a compressed air shot, close-mic, dry, very short"
+  },
+  {
+   "slot": "gust.flight",
+   "use": "the shot in flight (loop)",
+   "prompt": "Steady rushing whoosh of wind, constant airflow, no start and no end, close-mic, dry"
+  },
+  {
+   "slot": "gust.swirl",
+   "use": "the shield turning (loop)",
+   "prompt": "Wind whooshing around and around in a tight swirl, steady whirling air, constant, no start and no end, close-mic, dry"
+  },
+  {
+   "slot": "gust.howl",
+   "use": "the tornado's charge",
+   "prompt": "A swirling wind building up into a howl, rising in pitch and strength, close-mic, dry"
+  },
+  {
+   "slot": "gust.tornado",
+   "use": "the tornado unleashed",
+   "prompt": "A tornado unleashed, a violent roar of wind bursting out, deep and powerful, close-mic, dry"
+  },
+  {
+   "slot": "gust.storm",
+   "use": "the tornado walking (loop)",
+   "prompt": "A roaring twister wind, a deep continuous swirling roar, steady, no start and no end, close-mic, dry"
+  },
+  {
+   "slot": "gust.fade",
+   "use": "the wind dying after",
+   "prompt": "A strong wind blowing out and dying away slowly, leaves rustling as it settles, close-mic, dry"
+  },
+  {
+   "slot": "gust.lift",
+   "use": "the updraft",
+   "prompt": "A big whoosh of wind rushing upward fast, rising in pitch, close-mic, dry, short"
+  },
+  {
+   "slot": "sand.m1.swish",
+   "use": "a strike trailing sand",
+   "prompt": "Fast hissing whoosh of sand swiping through the air, gritty, close-mic, dry, very short"
+  },
+  {
+   "slot": "sand.m1.tail",
+   "use": "sand pouring off after a strike",
+   "prompt": "Sand trickling and pouring down with a soft hiss for one second, close-mic, dry, short"
+  },
+  {
+   "slot": "sand.m1.hit",
+   "use": "sand bursting on a body",
+   "prompt": "A thump of sand hitting a body, a short gritty impact, close-mic, dry, very short"
+  },
+  {
+   "slot": "sand.m1.fin",
+   "use": "the finisher, a geyser of sand",
+   "prompt": "A heavy burst of sand slamming down, a big gritty whomp with spraying grains, close-mic, dry, short"
+  },
+  {
+   "slot": "sand.whip",
+   "use": "the whip lashing",
+   "prompt": "A whip of sand lashing fast with a hissing gritty crack, close-mic, dry, very short"
+  },
+  {
+   "slot": "sand.blast",
+   "use": "the sandblast",
+   "prompt": "A blast of sand spraying out in a hard hissing burst, like a sandblaster, close-mic, dry, short"
+  },
+  {
+   "slot": "sand.pit",
+   "use": "the quicksand turning",
+   "prompt": "Sand sliding and sinking into a pit, a churning swirling hiss, close-mic, dry"
+  },
+  {
+   "slot": "sand.slide",
+   "use": "the burrow's ridge",
+   "prompt": "A heavy mass of sand sliding fast across the ground, gritty rushing, close-mic, dry, short"
+  },
+  {
+   "slot": "sand.storm.charge",
+   "use": "the storm building",
+   "prompt": "Sand hissing and rushing louder and louder as a sandstorm builds, rising wind and grit, close-mic, dry"
+  },
+  {
+   "slot": "sand.storm.wall",
+   "use": "the storm's wall released",
+   "prompt": "A huge roaring rush of blasting sand, a sandstorm wall hitting hard, deep and gritty, close-mic, dry"
+  },
+  {
+   "slot": "sand.storm.loop",
+   "use": "the storm marching (loop)",
+   "prompt": "A howling sandstorm wind full of hissing sand, steady and constant, no start and no end, close-mic, dry"
+  },
+  {
+   "slot": "sand.settle",
+   "use": "sand raining down after",
+   "prompt": "Sand raining down and settling with a long soft hiss, slowly fading, close-mic, dry"
+  },
+  {
+   "slot": "sand.pebbles",
+   "use": "sandstone and gravel falling",
+   "prompt": "Pebbles and gravel rattling and pattering down onto sand, close-mic, dry, short"
+  }
+ ]
+}

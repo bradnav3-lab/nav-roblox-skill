@@ -1,0 +1,6 @@
+{
+  "_doc": "The first boss (the Forest). Built the block way (art/pets/chicken_boss/make_spec.py, anims.py); never Meshy (the user, 2026-12-02). height: studs tall in the game, about three players.",
+  "name": "Chicken",
+  "rarity": "Boss",
+  "height": 16
+}

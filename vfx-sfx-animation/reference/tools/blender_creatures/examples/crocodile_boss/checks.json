@@ -1,0 +1,5 @@
+{
+  "_note": "Boss clips that play once (not loops). art/pets/check_clips.py reads this.",
+  "once": ["Wake", "Chomp", "DeathRoll", "TailSlam", "Geysers", "Hit", "Defeated", "ShakeOff", "Roar"],
+  "sinks": ["Rest", "Wake"]
+}

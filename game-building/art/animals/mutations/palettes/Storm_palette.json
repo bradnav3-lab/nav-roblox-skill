@@ -1,0 +1,316 @@
+{
+ "_doc": "The Storm look's palette grid (art/animals/mutations/palettes.py). Every colour mutpat.py paints this look with is a strip here; mutpat reads it as PAL[\"Storm\"][index]. Edit a strip's rgb (0 to 1, as written to the look's pictures) and build the looks again: python3 art/animals/mutations/palettes.py redraws the picture.",
+ "look": "Storm",
+ "size": 256,
+ "cell": 32,
+ "cols": 8,
+ "inset": 4,
+ "strips": [
+  {
+   "name": "storm 1",
+   "group": "look",
+   "role": "col(0.17, 0.19, 0.30), col(0.36, 0.40, 0.56), col(0.70, 0.74, 0.86))",
+   "rgb": [
+    0.17,
+    0.19,
+    0.3
+   ],
+   "rect_px": [
+    0,
+    0,
+    32,
+    32
+   ],
+   "index": 0,
+   "hex": "#2B304C"
+  },
+  {
+   "name": "storm 2",
+   "group": "look",
+   "role": "col(0.17, 0.19, 0.30), col(0.36, 0.40, 0.56), col(0.70, 0.74, 0.86))",
+   "rgb": [
+    0.36,
+    0.4,
+    0.56
+   ],
+   "rect_px": [
+    32,
+    0,
+    64,
+    32
+   ],
+   "index": 1,
+   "hex": "#5C668F"
+  },
+  {
+   "name": "storm 3",
+   "group": "look",
+   "role": "col(0.17, 0.19, 0.30), col(0.36, 0.40, 0.56), col(0.70, 0.74, 0.86))",
+   "rgb": [
+    0.7,
+    0.74,
+    0.86
+   ],
+   "rect_px": [
+    64,
+    0,
+    96,
+    32
+   ],
+   "index": 2,
+   "hex": "#B2BDDB"
+  },
+  {
+   "name": "storm 4",
+   "group": "look",
+   "role": "base = mix(base, col(0.60, 0.66, 0.84), _near(T) * 0.75)",
+   "rgb": [
+    0.6,
+    0.66,
+    0.84
+   ],
+   "rect_px": [
+    96,
+    0,
+    128,
+    32
+   ],
+   "index": 3,
+   "hex": "#99A8D6"
+  },
+  {
+   "name": "storm 5",
+   "group": "look",
+   "role": "rgb = mix(base, col(0.32, 0.5, 1.0), glow * 0.75)",
+   "rgb": [
+    0.32,
+    0.5,
+    1.0
+   ],
+   "rect_px": [
+    128,
+    0,
+    160,
+    32
+   ],
+   "index": 4,
+   "hex": "#5280FF"
+  },
+  {
+   "name": "storm 6",
+   "group": "look",
+   "role": "rgb = mix(rgb, col(0.88, 0.96, 1.0), core)",
+   "rgb": [
+    0.88,
+    0.96,
+    1.0
+   ],
+   "rect_px": [
+    160,
+    0,
+    192,
+    32
+   ],
+   "index": 5,
+   "hex": "#E0F5FF"
+  },
+  {
+   "name": "storm 7",
+   "group": "look",
+   "role": "rgb = _blush(rgb, T, col(0.66, 0.50, 0.90), 0.5)",
+   "rgb": [
+    0.66,
+    0.5,
+    0.9
+   ],
+   "rect_px": [
+    192,
+    0,
+    224,
+    32
+   ],
+   "index": 6,
+   "hex": "#A880E6"
+  },
+  {
+   "name": "storm 8",
+   "group": "look",
+   "role": "rgb[s] = mix(col(0.24, 0.26, 0.37), col(0.62, 0.66, 0.79), np.clip(T[\"",
+   "rgb": [
+    0.24,
+    0.26,
+    0.37
+   ],
+   "rect_px": [
+    224,
+    0,
+    256,
+    32
+   ],
+   "index": 7,
+   "hex": "#3D425E"
+  },
+  {
+   "name": "storm 9",
+   "group": "look",
+   "role": "rgb[s] = mix(col(0.24, 0.26, 0.37), col(0.62, 0.66, 0.79), np.clip(T[\"",
+   "rgb": [
+    0.62,
+    0.66,
+    0.79
+   ],
+   "rect_px": [
+    0,
+    32,
+    32,
+    64
+   ],
+   "index": 8,
+   "hex": "#9EA8C9"
+  },
+  {
+   "name": "storm 10",
+   "group": "look",
+   "role": "rgb[b] = np.where(T[\"t\"][b][:, None] < -0.5, col(0.98, 0.60, 0.05), mi",
+   "rgb": [
+    0.98,
+    0.6,
+    0.05
+   ],
+   "rect_px": [
+    32,
+    32,
+    64,
+    64
+   ],
+   "index": 9,
+   "hex": "#FA990D"
+  },
+  {
+   "name": "storm 11",
+   "group": "look",
+   "role": "rgb[b] = np.where(T[\"t\"][b][:, None] < -0.5, col(0.98, 0.60, 0.05), mi",
+   "rgb": [
+    1.0,
+    0.8,
+    0.12
+   ],
+   "rect_px": [
+    64,
+    32,
+    96,
+    64
+   ],
+   "index": 10,
+   "hex": "#FFCC1F"
+  },
+  {
+   "name": "storm 12",
+   "group": "look",
+   "role": "rgb[b] = np.where(T[\"t\"][b][:, None] < -0.5, col(0.98, 0.60, 0.05), mi",
+   "rgb": [
+    1.0,
+    0.97,
+    0.66
+   ],
+   "rect_px": [
+    96,
+    32,
+    128,
+    64
+   ],
+   "index": 11,
+   "hex": "#FFF7A8"
+  },
+  {
+   "name": "storm lid light",
+   "group": "swatch",
+   "role": "a Meshy animal's lid light (mutpat.swatch)",
+   "rgb": [
+    0.55,
+    0.6,
+    0.76
+   ],
+   "rect_px": [
+    128,
+    32,
+    160,
+    64
+   ],
+   "index": 12,
+   "hex": "#8C99C2"
+  },
+  {
+   "name": "storm lid middle",
+   "group": "swatch",
+   "role": "a Meshy animal's lid middle (mutpat.swatch)",
+   "rgb": [
+    0.42,
+    0.46,
+    0.62
+   ],
+   "rect_px": [
+    160,
+    32,
+    192,
+    64
+   ],
+   "index": 13,
+   "hex": "#6B759E"
+  },
+  {
+   "name": "storm lid dark",
+   "group": "swatch",
+   "role": "a Meshy animal's lid dark (mutpat.swatch)",
+   "rgb": [
+    0.27,
+    0.3,
+    0.44
+   ],
+   "rect_px": [
+    192,
+    32,
+    224,
+    64
+   ],
+   "index": 14,
+   "hex": "#454C70"
+  },
+  {
+   "name": "storm eye rim",
+   "group": "swatch",
+   "role": "a Meshy animal's eye rim (mutpat.swatch)",
+   "rgb": [
+    0.3,
+    0.34,
+    0.5
+   ],
+   "rect_px": [
+    224,
+    32,
+    256,
+    64
+   ],
+   "index": 15,
+   "hex": "#4C5780"
+  },
+  {
+   "name": "storm eye rim inside",
+   "group": "swatch",
+   "role": "a Meshy animal's eye rim inside (mutpat.swatch)",
+   "rgb": [
+    0.17,
+    0.19,
+    0.3
+   ],
+   "rect_px": [
+    0,
+    64,
+    32,
+    96
+   ],
+   "index": 16,
+   "hex": "#2B304C"
+  }
+ ]
+}

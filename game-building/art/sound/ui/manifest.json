@@ -1,0 +1,77 @@
+{
+ "_doc": "The interface's ten sounds. Made with ElevenLabs for Unbox An Animal (its designer, 2026-11-29: ElevenLabs for every sound when opening or buying, 'so satisfying'), model eleven_text_to_sound_v3, ONE take each, 17 credits each (170 in all), then copied as finished files into Roll Up Animals and into this folder. A new game uploads the ten <id>.mp3 files again as its own (tools/ui_sound_upload.py): no credits. Never generate one again unless the user asks: change its prompt here first, then make that one take (tools/eleven_sfx.py --ui). cut: 'first' keeps only the first event (the model often repeats a click); 'whole' trims the silence at both ends. mean_db is the level art/sound/ui/fetch_and_level.py brings it to.",
+ "model": "eleven_text_to_sound_v3",
+ "credits_each": 17,
+ "sounds": [
+  {
+   "id": "open",
+   "use": "a window opens",
+   "prompt": "Game menu opening: a quick soft upward whoosh that lands on a bright bubbly pop with a tiny sparkle chime, toy-like, satisfying, very short, dry, no reverb tail",
+   "cut": "whole",
+   "mean_db": -17
+  },
+  {
+   "id": "close",
+   "use": "a window closes",
+   "prompt": "Game menu closing: a quick soft downward whoosh ending in a small muted plastic thup, toy-like, very short, dry",
+   "cut": "whole",
+   "mean_db": -19
+  },
+  {
+   "id": "press",
+   "use": "a button goes down",
+   "prompt": "A single chunky plastic toy button pressed down, one soft deep click thock, close-mic, dry, very short",
+   "cut": "first",
+   "mean_db": -20
+  },
+  {
+   "id": "release",
+   "use": "a button comes back up",
+   "prompt": "A single bright bubbly pop, like a toy button springing back up, cheerful, close-mic, dry, very short",
+   "cut": "first",
+   "mean_db": -19
+  },
+  {
+   "id": "hover",
+   "use": "the pointer lands on a button",
+   "prompt": "A single tiny soft high tick, like tapping a plastic toy brick with a fingernail, quiet, dry, extremely short",
+   "cut": "first",
+   "mean_db": -27
+  },
+  {
+   "id": "tab",
+   "use": "a tab, a chip, a switch between windows",
+   "prompt": "A single crisp light flip click, like snapping two plastic toy bricks together, dry, very short",
+   "cut": "first",
+   "mean_db": -20
+  },
+  {
+   "id": "buy",
+   "use": "a price is pressed",
+   "prompt": "A satisfying cartoon purchase sound: a bright cash register cha-ching, a handful of coins dropping, and a sparkly chime on top, cheerful, punchy, about one second, dry",
+   "cut": "whole",
+   "mean_db": -16
+  },
+  {
+   "id": "claim",
+   "use": "a reward is claimed, a crate is opened",
+   "prompt": "A reward claimed in a kids game: a quick rising three-note glockenspiel arpeggio ending in a sparkly pop, joyful, bright, about one second, dry",
+   "cut": "whole",
+   "mean_db": -16
+  },
+  {
+   "id": "refuse",
+   "use": "a disabled button, not enough cash",
+   "prompt": "A soft cartoon refusal: two low dull rubbery bonks going down in pitch, gentle not harsh, dry, short",
+   "cut": "whole",
+   "mean_db": -19
+  },
+  {
+   "id": "success",
+   "use": "the purchase pop-up",
+   "prompt": "A big satisfying success fanfare for a kids game purchase: a sparkly magical whoosh, a triumphant ta-da of bright bells with a brass stab, then a short shower of coins and glitter, joyful, punchy, two seconds",
+   "cut": "whole",
+   "mean_db": -15
+  }
+ ]
+}

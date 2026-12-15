@@ -1,0 +1,938 @@
+{
+ "_doc": "Every ElevenLabs game sound of Fight Bosses for Animals (the bosses, the punching bags, the win cutscene, the power reveal, the animals' calls), prompts only. The ids of the takes are left out (they belong to the owner's ElevenLabs account). Used by tools/sound/game_sounds/*.py: your own manifest gets node_id, session_id and generation_id filled in after each take.",
+ "flow_id": "",
+ "sounds": [
+  {
+   "id": "chicken_cluck",
+   "use": "the chicken now and then while it fights",
+   "prompt": "Big hen clucking low and grumpy, three short throaty clucks, close-mic, dry"
+  },
+  {
+   "id": "chicken_wake",
+   "use": "the chicken's wake: the fight starts",
+   "prompt": "Huge startled rooster squawk, loud angry rising screech with a burst of flapping wings, close-mic, dry"
+  },
+  {
+   "id": "chicken_peck",
+   "use": "each peck lands",
+   "prompt": "Heavy beak striking packed dirt, sharp woody thock with a dull thud and a spray of grit, punchy, short"
+  },
+  {
+   "id": "chicken_flap",
+   "use": "each wing gust",
+   "prompt": "Giant bird wings beating once, deep whoomp of air with rustling feathers, powerful, short"
+  },
+  {
+   "id": "chicken_stomp",
+   "use": "the stomp's slam",
+   "prompt": "Huge bird landing hard on the ground, deep earth-shaking thump with dirt and pebbles scattering"
+  },
+  {
+   "id": "chicken_hurt",
+   "use": "the chicken flinches",
+   "prompt": "Offended hen squawking in pain, one short sharp cartoonish squawk, close-mic, dry"
+  },
+  {
+   "id": "chicken_flop",
+   "use": "the chicken is beaten and flops over",
+   "prompt": "Big bird flopping onto the ground, soft heavy thud with a puff of feathers and a dazed little cluck"
+  },
+  {
+   "id": "chicken_shake",
+   "use": "the chicken shakes itself off",
+   "prompt": "Bird shaking itself off, rapid feather rustling and flapping for two seconds, ending in a quick ruffle"
+  },
+  {
+   "id": "fight_hitmarker",
+   "use": "every hit of yours on a boss or minion: the hit-marker's tick (the user: 'a hit marker sound to know you hit it')",
+   "prompt": "A crisp satisfying video game hit-marker tick: one short bright metallic click with a tiny high ping, like a dart hitting a steel plate, very short, dry, no reverb"
+  },
+  {
+   "id": "fight_hit_light",
+   "use": "a light hit landing on the boss's body (the user: 'a damage sound for when you hit the animal')",
+   "prompt": "A meaty cartoon punch landing on a big plush animal: a soft deep thump with a slap of feathers, punchy, very short, close-mic, dry"
+  },
+  {
+   "id": "fight_hit_heavy",
+   "use": "a heavy hit landing on the boss",
+   "prompt": "A huge heavy cartoon impact hitting a giant creature: a deep booming thwack with a crunch and a short rumble, powerful, short, dry"
+  },
+  {
+   "id": "fight_crit",
+   "use": "a critical or finishing hit",
+   "prompt": "A critical hit: a sharp bright smash with a glassy shatter sparkle on top, satisfying, punchy, short, dry"
+  },
+  {
+   "id": "fight_ko",
+   "use": "the boss knocked out: K.O.!",
+   "prompt": "Knockout finisher in a fighting game: a massive slow-motion boom with a deep bass drop, a rushing whoosh and a bright sparkly ring on top, epic, about one and a half seconds"
+  },
+  {
+   "id": "fight_win",
+   "use": "the win: rewards flying into the counters",
+   "prompt": "Short victory fanfare sting: a punchy brass chord and a drum hit, bright and triumphant, about two seconds, video game win"
+  },
+  {
+   "id": "fight_knocked",
+   "use": "you are knocked down",
+   "prompt": "A video game character knocked down: a heavy body thud with a dull ringing tone fading, short, dry"
+  },
+  {
+   "id": "fight_revive",
+   "use": "you are revived",
+   "prompt": "Being revived in a game: a warm rising magical swell ending in a bright healing chime, about one second, dry"
+  },
+  {
+   "id": "egg_tick",
+   "use": "each second of the egg countdown",
+   "prompt": "A countdown timer tick: one sharp wooden tock with a tiny bell ring, very short, dry"
+  },
+  {
+   "id": "egg_grab",
+   "use": "an egg grabbed from the nest",
+   "prompt": "Grabbing a magic egg: a bubbly upward pop with a sparkly chime, cheerful, satisfying, short, dry"
+  },
+  {
+   "id": "train_hit",
+   "use": "each punch on the punching bag",
+   "prompt": "Punching a heavy leather punching bag: a deep solid thud with a creak of the chain, punchy, close-mic, very short, dry"
+  },
+  {
+   "id": "spin_tick",
+   "use": "each tile running past the spin's marker",
+   "prompt": "A prize wheel ticking past a peg: one light plastic clack, very short, dry"
+  },
+  {
+   "id": "spin_start",
+   "use": "the spin starts",
+   "prompt": "A prize wheel spin starting: a quick rising whoosh with rattling clicks speeding up, short, dry"
+  },
+  {
+   "id": "spin_common",
+   "use": "a Common or Uncommon power lands",
+   "prompt": "A small reward chime: two light bright notes going up, cheerful, short, dry"
+  },
+  {
+   "id": "spin_rare",
+   "use": "a Rare power lands",
+   "prompt": "A rare reward reveal: a rising magical shimmer ending in a bright bell chord, exciting, about one second, dry"
+  },
+  {
+   "id": "spin_legendary",
+   "use": "a Legendary power lands",
+   "prompt": "A legendary reward reveal: a big triumphant brass stab with sparkling chimes and a deep boom, epic, about one and a half seconds"
+  },
+  {
+   "id": "spin_mythical",
+   "use": "a Mythic power lands",
+   "prompt": "A mythical jackpot reveal: an explosive choir-like swell, a massive boom and glittering chimes cascading down, euphoric, about two seconds"
+  },
+  {
+   "id": "gem_use",
+   "use": "a power gem's power taken in",
+   "prompt": "Absorbing a magic power: a deep whooshing inhale of energy rising into a bright magical burst, powerful, about one second, dry"
+  },
+  {
+   "id": "queen_bee_wake",
+   "use": "the Queen Bee woken: her roar",
+   "prompt": "A giant angry queen bee waking with a furious rising buzz and a loud shrill buzzing roar, short, dry, video game sound effect"
+  },
+  {
+   "id": "queen_bee_hurt",
+   "use": "the Queen Bee hit hard",
+   "prompt": "A big bee yelping in pain, a sharp startled buzzing squeak, short, dry, video game sound effect"
+  },
+  {
+   "id": "queen_bee_flop",
+   "use": "the Queen Bee knocked out, falling",
+   "prompt": "A big fuzzy bee dropping out of the air and thumping onto the ground, a dizzy fading buzz, short, dry, video game sound effect"
+  },
+  {
+   "id": "queen_bee_shake",
+   "use": "the Queen Bee shaking herself off",
+   "prompt": "A big bee shaking itself off, a rattling flutter of wings and a grumpy buzz, short, dry, video game sound effect"
+  },
+  {
+   "id": "queen_bee_dive",
+   "use": "her stinger dive",
+   "prompt": "A giant bee diving fast, a deep buzzing whoosh rushing past, short, dry, video game sound effect"
+  },
+  {
+   "id": "queen_bee_honey",
+   "use": "her honey blobs, thrown",
+   "prompt": "A thick sticky blob of honey flung out, a wet gloopy whoosh, short, dry, video game sound effect"
+  },
+  {
+   "id": "queen_bee_honey_hit",
+   "use": "a honey blob landing",
+   "prompt": "A heavy blob of honey splatting on the ground, sticky wet splat, short, dry, video game sound effect"
+  },
+  {
+   "id": "queen_bee_spin",
+   "use": "her buzzing spin",
+   "prompt": "A giant bee spinning in a fast circle, a loud whirring buzz sweeping round, short, dry, video game sound effect"
+  },
+  {
+   "id": "queen_bee_bees",
+   "use": "her call: the worker bees come",
+   "prompt": "A queen bee's high shrill buzzing call, a swarm of smaller bees buzzing in answer, short, dry, video game sound effect"
+  },
+  {
+   "id": "armadillo_wake",
+   "use": "the Armadillo woken: its roar",
+   "prompt": "A big armadillo waking grumpy, a deep snorting growl and a clack of armour plates, short, dry, video game sound effect"
+  },
+  {
+   "id": "armadillo_hurt",
+   "use": "the Armadillo hit hard",
+   "prompt": "A big animal grunting in pain with a hollow knock on its shell, short, dry, video game sound effect"
+  },
+  {
+   "id": "armadillo_flop",
+   "use": "the Armadillo flipped on its back",
+   "prompt": "A heavy armoured shell thudding onto its back on sand and rocking, a dazed groan, short, dry, video game sound effect"
+  },
+  {
+   "id": "armadillo_shake",
+   "use": "the Armadillo shaking itself off",
+   "prompt": "An armoured animal shaking off sand, rattling plates and a sprinkle of falling sand, short, dry, video game sound effect"
+  },
+  {
+   "id": "armadillo_roll",
+   "use": "its rolling charge",
+   "prompt": "A heavy armoured ball rolling fast over sand, a deep rumbling roll with grit, short, dry, video game sound effect"
+  },
+  {
+   "id": "armadillo_tailwhip",
+   "use": "its tail whip",
+   "prompt": "A thick tail whipping round in a fast swish ending in a sharp crack, short, dry, video game sound effect"
+  },
+  {
+   "id": "armadillo_dig",
+   "use": "it bursts up out of the sand",
+   "prompt": "Digging fast into sand then a sudden eruption of sand and a heavy thump, short, dry, video game sound effect"
+  },
+  {
+   "id": "armadillo_sand",
+   "use": "its sand scoops",
+   "prompt": "Sand flung forward in a hissing spray, gritty whoosh, short, dry, video game sound effect"
+  },
+  {
+   "id": "penguin_wake",
+   "use": "the Emperor Penguin woken: its roar",
+   "prompt": "A huge penguin waking with a loud angry honking squawk, short, dry, video game sound effect"
+  },
+  {
+   "id": "penguin_hurt",
+   "use": "the Emperor Penguin hit hard",
+   "prompt": "A big penguin squawking in pain, a short startled honk, short, dry, video game sound effect"
+  },
+  {
+   "id": "penguin_flop",
+   "use": "the Emperor Penguin knocked out, falling",
+   "prompt": "A heavy penguin flopping onto ice, a soft heavy thud and a dizzy honk, short, dry, video game sound effect"
+  },
+  {
+   "id": "penguin_shake",
+   "use": "the Emperor Penguin shaking itself off",
+   "prompt": "A penguin shaking off snow, a flappy feather ruffle and snow sprinkle, short, dry, video game sound effect"
+  },
+  {
+   "id": "penguin_slide",
+   "use": "its belly slide",
+   "prompt": "A heavy penguin sliding fast on its belly across ice, a smooth icy whoosh, short, dry, video game sound effect"
+  },
+  {
+   "id": "penguin_icicles",
+   "use": "its icicle screech",
+   "prompt": "A sharp penguin screech followed by a glassy icy shimmer, short, dry, video game sound effect"
+  },
+  {
+   "id": "penguin_slam",
+   "use": "its flipper slam: ice spikes",
+   "prompt": "Ice spikes bursting out of the ground in a quick row, sharp crackling ice crunches, short, dry, video game sound effect"
+  },
+  {
+   "id": "penguin_snowballs",
+   "use": "a snowball thrown",
+   "prompt": "A snowball thrown hard, a quick swoosh, short, dry, video game sound effect"
+  },
+  {
+   "id": "penguin_snowballs_hit",
+   "use": "a snowball landing",
+   "prompt": "A snowball smashing on the ground, a soft crunchy snow splat, short, dry, video game sound effect"
+  },
+  {
+   "id": "penguin_chicks",
+   "use": "its call: the penguin chicks come",
+   "prompt": "A big penguin's honking call answered by small squeaky penguin chirps, short, dry, video game sound effect"
+  },
+  {
+   "id": "crocodile_wake",
+   "use": "the Crocodile woken: its roar",
+   "prompt": "A giant crocodile waking with a deep rumbling hiss and a low growl, short, dry, video game sound effect"
+  },
+  {
+   "id": "crocodile_hurt",
+   "use": "the Crocodile hit hard",
+   "prompt": "A big crocodile grunting in pain, a short hissing snarl, short, dry, video game sound effect"
+  },
+  {
+   "id": "crocodile_flop",
+   "use": "the Crocodile flipped belly-up",
+   "prompt": "A heavy crocodile flopping onto its back in mud, a wet heavy splat, short, dry, video game sound effect"
+  },
+  {
+   "id": "crocodile_shake",
+   "use": "the Crocodile shaking itself off",
+   "prompt": "A crocodile shaking off mud and water, wet flicks and splatters, short, dry, video game sound effect"
+  },
+  {
+   "id": "crocodile_chomp",
+   "use": "its chomp",
+   "prompt": "Huge jaws snapping shut, a loud hard wooden chomp, short, dry, video game sound effect"
+  },
+  {
+   "id": "crocodile_roll",
+   "use": "its death roll",
+   "prompt": "A heavy crocodile rolling over in swamp water, a churning splash, short, dry, video game sound effect"
+  },
+  {
+   "id": "crocodile_tail",
+   "use": "its tail slam: a ring of mud",
+   "prompt": "A heavy tail slamming into mud, a deep wet thud and a spreading splash, short, dry, video game sound effect"
+  },
+  {
+   "id": "crocodile_geysers",
+   "use": "its mud bombs",
+   "prompt": "Thick mud bubbling and blorping up then splattering down, gloopy bursts, short, dry, video game sound effect"
+  },
+  {
+   "id": "gorilla_wake",
+   "use": "the Gorilla woken: its roar",
+   "prompt": "A huge gorilla roaring and beating its chest twice, deep and powerful, short, dry, video game sound effect"
+  },
+  {
+   "id": "gorilla_hurt",
+   "use": "the Gorilla hit hard",
+   "prompt": "A big gorilla grunting in pain, a short angry huff, short, dry, video game sound effect"
+  },
+  {
+   "id": "gorilla_flop",
+   "use": "the Gorilla knocked out, falling",
+   "prompt": "A huge gorilla falling onto the ground, a heavy thud and a dazed groan, short, dry, video game sound effect"
+  },
+  {
+   "id": "gorilla_shake",
+   "use": "the Gorilla shaking itself off",
+   "prompt": "A big ape shaking its head with a grumbling huff, short, dry, video game sound effect"
+  },
+  {
+   "id": "gorilla_pound",
+   "use": "its ground pound",
+   "prompt": "Two giant fists pounding the ground, a deep booming thud with a rumble, short, dry, video game sound effect"
+  },
+  {
+   "id": "gorilla_throw",
+   "use": "its boulder throw",
+   "prompt": "A heavy grunt heaving a boulder, a deep whoosh, short, dry, video game sound effect"
+  },
+  {
+   "id": "gorilla_throw_hit",
+   "use": "the boulder landing",
+   "prompt": "A big boulder crashing into the ground, a crunchy rock impact, short, dry, video game sound effect"
+  },
+  {
+   "id": "gorilla_charge",
+   "use": "its knuckle charge",
+   "prompt": "A huge gorilla charging on its knuckles, thundering thumps and an angry roar, short, dry, video game sound effect"
+  },
+  {
+   "id": "gorilla_monkeys",
+   "use": "its call: the monkeys come",
+   "prompt": "Chest beating drums and a roar answered by excited monkey hoots, short, dry, video game sound effect"
+  },
+  {
+   "id": "kangaroo_wake",
+   "use": "the Boxing Kangaroo woken",
+   "prompt": "A tough kangaroo snorting and smacking its boxing gloves together twice, short, dry, video game sound effect"
+  },
+  {
+   "id": "kangaroo_hurt",
+   "use": "the Boxing Kangaroo hit hard",
+   "prompt": "A kangaroo grunting from a hit, a short huff, short, dry, video game sound effect"
+  },
+  {
+   "id": "kangaroo_flop",
+   "use": "the Boxing Kangaroo knocked out",
+   "prompt": "A boxer dropping onto the canvas, a heavy thud and a dazed groan, short, dry, video game sound effect"
+  },
+  {
+   "id": "kangaroo_shake",
+   "use": "the Boxing Kangaroo shaking itself off",
+   "prompt": "A kangaroo shaking its head, ears flapping and a grunt, short, dry, video game sound effect"
+  },
+  {
+   "id": "kangaroo_combo",
+   "use": "its jab jab cross",
+   "prompt": "Three fast boxing punches, jab jab and a heavy cross, glove whooshes and smacks, short, dry, video game sound effect"
+  },
+  {
+   "id": "kangaroo_uppercut",
+   "use": "its uppercut",
+   "prompt": "A huge rising uppercut, a big whoosh and a heavy glove smack, short, dry, video game sound effect"
+  },
+  {
+   "id": "kangaroo_jumpkick",
+   "use": "its jump kick landing",
+   "prompt": "A big leap whoosh ending in a heavy two-footed stomp, short, dry, video game sound effect"
+  },
+  {
+   "id": "kangaroo_tailkick",
+   "use": "its tail-stand double kick",
+   "prompt": "Two powerful kicks, heavy thwack thwack, short, dry, video game sound effect"
+  },
+  {
+   "id": "eagle_wake",
+   "use": "the Storm Eagle woken: its screech",
+   "prompt": "A giant eagle's piercing screech with a rumble of thunder behind it, short, dry, video game sound effect"
+  },
+  {
+   "id": "eagle_hurt",
+   "use": "the Storm Eagle hit hard",
+   "prompt": "A big eagle squawking in pain, a sharp short cry, short, dry, video game sound effect"
+  },
+  {
+   "id": "eagle_flop",
+   "use": "the Storm Eagle knocked out, falling",
+   "prompt": "A big bird tumbling onto the ground, feathers rustling and a soft thud, short, dry, video game sound effect"
+  },
+  {
+   "id": "eagle_shake",
+   "use": "the Storm Eagle shaking itself off",
+   "prompt": "A big bird ruffling and shaking its feathers, short, dry, video game sound effect"
+  },
+  {
+   "id": "eagle_dive",
+   "use": "its dive bomb",
+   "prompt": "A giant eagle diving, a screaming rush of wind, short, dry, video game sound effect"
+  },
+  {
+   "id": "eagle_feathers",
+   "use": "its feather blades",
+   "prompt": "Sharp feathers whistling through the air like thrown blades, short, dry, video game sound effect"
+  },
+  {
+   "id": "eagle_tornado",
+   "use": "its tornado",
+   "prompt": "A swirling tornado of wind spinning up, whooshing and roaring, short, dry, video game sound effect"
+  },
+  {
+   "id": "eagle_screech",
+   "use": "its lightning screech",
+   "prompt": "An eagle screech followed by a sharp crack of lightning, short, dry, video game sound effect"
+  },
+  {
+   "id": "spider_wake",
+   "use": "the Crystal Spider woken: its hiss",
+   "prompt": "A giant spider waking with a chittering hiss and tinkling crystal chimes, short, dry, video game sound effect"
+  },
+  {
+   "id": "spider_hurt",
+   "use": "the Crystal Spider hit hard",
+   "prompt": "A giant spider screeching in pain, a short chittering squeal, short, dry, video game sound effect"
+  },
+  {
+   "id": "spider_flop",
+   "use": "the Crystal Spider flipped on its back",
+   "prompt": "A heavy spider flipping onto its back, crystals clinking and a thud, short, dry, video game sound effect"
+  },
+  {
+   "id": "spider_shake",
+   "use": "the Crystal Spider shaking itself off",
+   "prompt": "A spider shaking off, legs clicking and crystals jingling, short, dry, video game sound effect"
+  },
+  {
+   "id": "spider_shards",
+   "use": "its crystal shards",
+   "prompt": "A volley of crystal shards shattering out, glassy and sharp, short, dry, video game sound effect"
+  },
+  {
+   "id": "spider_spikes",
+   "use": "its crystal spikes",
+   "prompt": "Crystal spikes erupting from the ground in a row, glassy crackle, short, dry, video game sound effect"
+  },
+  {
+   "id": "spider_flurry",
+   "use": "its leg flurry",
+   "prompt": "Rapid spider leg stabs, fast sharp clicking strikes, short, dry, video game sound effect"
+  },
+  {
+   "id": "spider_pounce",
+   "use": "its pounce",
+   "prompt": "A spider leaping and landing heavily with a crystal crunch, short, dry, video game sound effect"
+  },
+  {
+   "id": "spider_spiderlings",
+   "use": "its call: the spiderlings come",
+   "prompt": "A big spider's chittering call answered by small skittering clicks, short, dry, video game sound effect"
+  },
+  {
+   "id": "rhino_wake",
+   "use": "the Lava Rhino woken: its roar",
+   "prompt": "A huge rhino made of lava rock roaring, deep and volcanic with a fiery rumble, short, dry, video game sound effect"
+  },
+  {
+   "id": "rhino_hurt",
+   "use": "the Lava Rhino hit hard",
+   "prompt": "A massive beast grunting in pain with a crack of rock, short, dry, video game sound effect"
+  },
+  {
+   "id": "rhino_flop",
+   "use": "the Lava Rhino knocked out, falling",
+   "prompt": "A huge rock beast crashing onto its side, heavy rumbling thud with crumbling stones, short, dry, video game sound effect"
+  },
+  {
+   "id": "rhino_shake",
+   "use": "the Lava Rhino shaking itself off",
+   "prompt": "A rock beast shaking off ash and pebbles, gravelly rattle, short, dry, video game sound effect"
+  },
+  {
+   "id": "rhino_charge",
+   "use": "its horn charge",
+   "prompt": "A huge rhino charging, thundering hooves and a roaring fire whoosh, short, dry, video game sound effect"
+  },
+  {
+   "id": "rhino_stomp",
+   "use": "its lava stomp",
+   "prompt": "Lava pillars bursting out of the ground in a row, fiery whooshing eruptions, short, dry, video game sound effect"
+  },
+  {
+   "id": "rhino_boulder",
+   "use": "its magma boulder, thrown",
+   "prompt": "A molten boulder hurled with a fiery whoosh, short, dry, video game sound effect"
+  },
+  {
+   "id": "rhino_boulder_hit",
+   "use": "the magma boulder landing",
+   "prompt": "A molten rock crashing into the ground, a heavy fiery crunch and sizzle, short, dry, video game sound effect"
+  },
+  {
+   "id": "rhino_meteors",
+   "use": "its meteor rain",
+   "prompt": "Meteors whistling down from the sky and slamming into the ground, fiery booms, short, dry, video game sound effect"
+  },
+  {
+   "id": "minion_pop",
+   "use": "a minion popping in or puffing away",
+   "prompt": "A quick cartoon pop and soft poof of smoke, short, dry, video game sound effect"
+  },
+  {
+   "id": "music_lobby",
+   "use": "the lobby's music (the user, 2026-12-03: in the spirit of Steal an Egg's, made new, never their track)",
+   "prompt": "Bright, bouncy, carefree video game lobby music for a cheerful farm-and-eggs adventure: plucky pizzicato strings, ukulele, glockenspiel melody, light hand claps and a soft boom-bap beat, medium-fast tempo, sunny and playful, loops smoothly, instrumental, about 90 seconds.",
+   "model": "eleven_music_v2_5"
+  },
+  {
+   "id": "music_fight",
+   "use": "boss fights' music (the user, 2026-12-03: 'make your own fighting music that is intense')",
+   "prompt": "Intense, high-energy video game boss battle music: driving fast drums and huge taiko hits, punchy distorted guitar riffs, heroic brass stabs and racing synth arpeggios, urgent and thrilling but fun, tension that keeps building, loops smoothly, instrumental, about 90 seconds.",
+   "model": "eleven_music_v2_5"
+  },
+  {
+   "id": "bag_wood",
+   "use": "each hit on the Wood Bag",
+   "prompt": "A fist hitting a canvas sack of sand hung on a rope: a soft dull thump with a little rustle of sand and a small creak of rope, close-mic, very short, dry"
+  },
+  {
+   "id": "bag_stone",
+   "use": "each hit on the Stone Bag",
+   "prompt": "A fist hitting a heavy sack armoured with slabs of stone: a hard stony knock with a gritty crunch of rock on rock, weighty, close-mic, very short, dry"
+  },
+  {
+   "id": "bag_iron",
+   "use": "each hit on the Iron Bag",
+   "prompt": "A hard punch on a heavy leather punching bag bound with iron bands: a deep solid thud with a short rattle of steel chain, punchy, close-mic, very short, dry"
+  },
+  {
+   "id": "bag_champion",
+   "use": "each hit on the Champion's Ring",
+   "prompt": "A boxing glove landing on a heavy leather punching bag in a prize ring: a fat snappy leather smack with one tiny bright ring-bell ding on top, crisp, close-mic, very short, dry"
+  },
+  {
+   "id": "bag_dojo",
+   "use": "each hit on the Dojo Gong",
+   "prompt": "A karate strike on a rope-wrapped training post: a tight woody thwack, with a small soft bronze gong ringing right behind it, close-mic, very short, dry"
+  },
+  {
+   "id": "bag_frost",
+   "use": "each hit on the Frostbite bag",
+   "prompt": "A punch on a punching bag frozen in ice: a hard thud with a sharp crack of ice and a few tiny tinkling shards falling, cold and glassy, close-mic, very short, dry"
+  },
+  {
+   "id": "bag_thunder",
+   "use": "each hit on the Thunder Drum",
+   "prompt": "A punch that lands with a crack of electricity: a heavy thud, a sharp electric zap and one deep boom of a big war drum, powerful, close-mic, very short, dry"
+  },
+  {
+   "id": "bag_magma",
+   "use": "each hit on the Magma Forge",
+   "prompt": "A punch on a block of hot volcanic rock: a heavy stony thud with a hiss of steam and a short burst of sizzling embers, fiery, close-mic, very short, dry"
+  },
+  {
+   "id": "bag_titan",
+   "use": "each hit on the Titan's Fist",
+   "prompt": "A huge fist striking ancient stone bound in bronze chains: a deep booming stone impact with a low magical hum and a clink of heavy chain, mighty, close-mic, very short, dry"
+  },
+  {
+   "id": "bag_supernova",
+   "use": "each hit on the Supernova",
+   "prompt": "A punch that lands with a burst of starlight: a deep soft bass thump with a bright sparkling cosmic shimmer on top, magical, close-mic, very short, dry"
+  },
+  {
+   "id": "bag_bought",
+   "use": "a new punching bag bought: it rises out of the ground",
+   "prompt": "A new piece of gym equipment rising out of the ground and locking into place: a quick rumbling whoosh upward, a heavy clunk, then a bright triumphant sparkle chime, satisfying, about one second, dry"
+  },
+  {
+   "id": "bag_start",
+   "use": "walking into the bag: training starts",
+   "prompt": "A fighter stepping up to a punching bag: two quick boxing glove taps together and one short sharp exhale, ready, close-mic, very short, dry"
+  },
+  {
+   "id": "pet_chick",
+   "use": "the Chick lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Tiny fluffy baby chick, two bright cheerful peeps, cute, close-mic"
+  },
+  {
+   "id": "pet_ladybug",
+   "use": "the Ladybug lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Tiny cartoon ladybug: a quick buzzy flutter of little wings and a happy squeak, cute, close-mic"
+  },
+  {
+   "id": "pet_garden_snail",
+   "use": "the Garden Snail lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Cartoon snail: a slow squishy slurp and a sleepy little hum, cute, close-mic"
+  },
+  {
+   "id": "pet_lamb",
+   "use": "the Lamb lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Little cartoon lamb, one soft happy baa, cute, close-mic"
+  },
+  {
+   "id": "pet_bloomwhale",
+   "use": "the Bloomwhale lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Giant gentle whale song, a deep warm hum with a soft magical chime of flowers, epic, dreamy, close-mic"
+  },
+  {
+   "id": "pet_scorpion",
+   "use": "the Glowtail Scorpion lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Big cartoon scorpion: claws snapping, a sharp tail whoosh and a glowing magical shimmer, close-mic"
+  },
+  {
+   "id": "pet_sunbeam_oryx",
+   "use": "the Sunbeam Oryx lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Majestic antelope bleat with a bright shimmering golden chime, magical, heroic, close-mic"
+  },
+  {
+   "id": "pet_sunroller_scarab",
+   "use": "the Sunroller Scarab lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Giant beetle buzz with a deep warm humming sun glow and a sparkling magical swell, epic, close-mic"
+  },
+  {
+   "id": "pet_snow_hare",
+   "use": "the Snow Hare lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Small cartoon hare: a quick sniffle and a soft cheerful squeak, cute, close-mic"
+  },
+  {
+   "id": "pet_firefly",
+   "use": "the Firefly lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Cartoon firefly: a soft electric buzz with a twinkly glowing chime, cute, close-mic"
+  },
+  {
+   "id": "pet_beaver",
+   "use": "the Beaver lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Cartoon beaver: three quick wooden teeth chomps and a happy chirp, cute, close-mic"
+  },
+  {
+   "id": "pet_moonpetal_koi",
+   "use": "the Moonpetal Koi lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Magical fish: a soft splash, a bubbly blub and a twinkling moonlit chime swell, epic, dreamy, close-mic"
+  },
+  {
+   "id": "pet_eaglet",
+   "use": "the Eaglet lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Young cartoon eagle chick, a squeaky little screech, proud, cute, close-mic"
+  },
+  {
+   "id": "pet_mountain_goat",
+   "use": "the Mountain Goat lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Cartoon mountain goat, a bouncy bleat and a hoof clop, cute, close-mic"
+  },
+  {
+   "id": "pet_flying_squirrel",
+   "use": "the Flying Squirrel lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Cartoon flying squirrel: a whooshing glide and a chattering chirp, cute, close-mic"
+  },
+  {
+   "id": "pet_mole",
+   "use": "the Mole lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Cartoon mole: quick scrapes of digging dirt and a squeaky pop, cute, close-mic"
+  },
+  {
+   "id": "pet_pill_bug",
+   "use": "the Pill Bug lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Cartoon pill bug: a tiny clicky rolling rattle and a little squeak, cute, close-mic"
+  },
+  {
+   "id": "pet_axolotl",
+   "use": "the Axolotl lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Cartoon axolotl: a bubbly underwater blub and a happy squeak, cute, close-mic"
+  },
+  {
+   "id": "pet_gem_beetle",
+   "use": "the Gem Beetle lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Cartoon jewel beetle: a crystal clink and a soft buzz of wings with a sparkle, cute, close-mic"
+  },
+  {
+   "id": "pet_geode_tortoise",
+   "use": "the Geode Tortoise lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Big cartoon tortoise: a slow sleepy grunt and crystals ringing like glass chimes, close-mic"
+  },
+  {
+   "id": "pet_ember_lizard",
+   "use": "the Ember Lizard lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Cartoon little lizard: a quick chirpy hiss and a match striking into a crackling flame, cute, close-mic"
+  },
+  {
+   "id": "pet_soot_mouse",
+   "use": "the Soot Mouse lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Cartoon mouse sneezing out a puff of soot: a tiny squeaky achoo, cute, close-mic"
+  },
+  {
+   "id": "pet_magma_crab",
+   "use": "the Magma Crab lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Cartoon crab clacking its claws: three quick hard clicks and a bubbly sizzle, cute, close-mic"
+  },
+  {
+   "id": "pet_obsidian_pangolin",
+   "use": "the Obsidian Pangolin lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Cartoon pangolin: glassy scales clinking as it rolls, then a happy snuffle, cute, close-mic"
+  },
+  {
+   "id": "pet_magma_boar",
+   "use": "the Magma Boar lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Cartoon boar: a big snort and a grunt with a hiss of steam, cute but tough, close-mic"
+  },
+  {
+   "id": "pet_basalt_bison",
+   "use": "the Basalt Bison lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Huge cartoon bison: a deep snorting bellow with rumbling rocks and a hiss of lava, powerful, close-mic"
+  },
+  {
+   "id": "pet_cinderpup",
+   "use": "the Cinderpup lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Big friendly cartoon puppy, two happy woofs with crackling embers, warm, close-mic"
+  },
+  {
+   "id": "pet_emberback",
+   "use": "the Emberback lands out of its egg (its call, as Unbox's animals have)",
+   "prompt": "Huge sleepy cartoon bear: a giant deep yawn and a rumbling volcano puff, epic, close-mic"
+  },
+  {
+   "id": "reset_warn",
+   "use": "a minute before the eggs reset",
+   "prompt": "Game alert: a bright two-tone chime, ding-dong, with a soft rising whoosh, friendly but urgent, short, dry"
+  },
+  {
+   "id": "reset_wall",
+   "use": "the wall rises in front of the first area",
+   "prompt": "A heavy stone wall grinding up out of the ground and slamming into place with a deep thud, short tail, dry"
+  },
+  {
+   "id": "reset_home",
+   "use": "sent back to the lobby at a reset",
+   "prompt": "Magical teleport: a quick sparkly swoosh that rushes away, short, dry"
+  },
+  {
+   "id": "eggs_refill",
+   "use": "every nest fills with new eggs",
+   "prompt": "New magic eggs appearing: a cascade of soft bubbly pops and sparkly chimes, bright, cheerful, about one and a half seconds, dry"
+  },
+  {
+   "id": "egg_ready",
+   "use": "an egg in your pen is ready to hatch",
+   "prompt": "An egg ready to hatch: a bright happy two-note ding with a little sparkle, cute, very short, dry"
+  },
+  {
+   "id": "hatch_skip",
+   "use": "an egg's hatching sped up",
+   "prompt": "Time speeding up: a fast rising zippy whoosh ending in a sparkly ping, cheerful, short, dry"
+  },
+  {
+   "id": "lucky_reset",
+   "use": "someone buys a Lucky Reset",
+   "prompt": "Lucky jackpot: a bright slot-machine jingle with coins and a sparkly fanfare chord, short, dry"
+  },
+  {
+   "id": "egg_wobble",
+   "use": "an egg starts to hatch: it rocks, and something knocks inside it (the user, 2026-12-05: 'more of like a crack and open')",
+   "prompt": "A small egg rocking on a wooden floor with two quick soft hollow knocks from inside the shell, cute, close-mic, dry, very short"
+  },
+  {
+   "id": "egg_crack_1",
+   "use": "the hatch's first knock: the shell cracks a little",
+   "prompt": "A single small eggshell crack: one short crisp thin crackle, sharp, close-mic, dry, very short, no reverb tail"
+  },
+  {
+   "id": "egg_crack_2",
+   "use": "the hatch's second knock: the crack runs further",
+   "prompt": "An eggshell cracking further: a sharp crack then a short crackle of splitting shell, crisp and brittle, close-mic, dry, short"
+  },
+  {
+   "id": "egg_crack_3",
+   "use": "the hatch's third knock: the shell splits wide",
+   "prompt": "A big eggshell crack: a loud sharp snap and a crunchy crackle as the shell splits wide, tiny bits falling, close-mic, dry, under one second"
+  },
+  {
+   "id": "egg_open",
+   "use": "the egg opens: the top half is thrown off and the shell's chips scatter",
+   "prompt": "An egg bursting open: a crunchy shell-splitting crack, the top popping off with a bright cartoon pop, small shell pieces scattering and clattering on the ground, satisfying, close-mic, dry, about one second"
+  },
+  {
+   "id": "tut_step",
+   "use": "a step of the tutorial is done",
+   "prompt": "Game tutorial step complete: one bright friendly rising two-note chime, clean, cheerful, very short, dry, no reverb tail"
+  },
+  {
+   "id": "tut_done",
+   "use": "the tutorial is over",
+   "prompt": "Tutorial complete fanfare: a short happy brass and bells flourish with a sparkly finish, triumphant, about one and a half seconds, dry"
+  },
+  {
+   "id": "gift_get",
+   "use": "a gift from another player arrives, or yours is sent",
+   "prompt": "Receiving a gift: a quick ribbon whoosh, a soft pop and a sparkly magical chime, delightful, short, dry"
+  },
+  {
+   "id": "reveal_rise",
+   "use": "the power reveal: the gem charging up before it bursts (Rare and rarer; pitched so it ends on the burst)",
+   "prompt": "A magical power charging up: a tense rising whoosh and shimmering tone that climbs steadily in pitch and intensity for about one and a half seconds and stops dead at its peak, no impact at the end, dry, video game sound effect"
+  },
+  {
+   "id": "reveal_slam",
+   "use": "the power reveal: the gem slams into the middle of the screen (every rarity, under the rarity's own sound)",
+   "prompt": "A heavy gemstone slamming down onto stone: one short punchy thud with a bright crystal ping on top, tight, dry, no reverb tail, video game sound effect"
+  },
+  {
+   "id": "spin_uncommon",
+   "use": "an Uncommon power lands (it shared the Common chime)",
+   "prompt": "An uncommon reward chime: three bright rising notes with a little sparkle on the last one, cheerful, a touch fuller than a basic chime, short, dry, video game sound effect"
+  },
+  {
+   "id": "reveal_boom",
+   "use": "the power reveal: the deep boom under a Legendary or Mythical burst",
+   "prompt": "A huge deep cinematic bass boom with a short shockwave rumble, powerful sub impact, about one second, dry, video game sound effect"
+  },
+  {
+   "id": "reveal_sparkle",
+   "use": "the power reveal: the shower of sparkles after the burst (Rare and rarer)",
+   "prompt": "A shower of magical sparkles: glittering chimes and twinkles raining down and fading away over about one and a half seconds, bright, airy, dry, video game sound effect"
+  },
+  {
+   "id": "reveal_mythic_tail",
+   "use": "the power reveal: a Mythical bursts a second time",
+   "prompt": "A second mythical shockwave: a bright explosive whoosh outward followed by a soaring angelic shimmer that fades, euphoric, about one and a half seconds, video game sound effect"
+  },
+  {
+   "id": "luck_slam",
+   "use": "the win's cutscene: LUCK x1 slams into the middle of the screen",
+   "prompt": "A heavy cartoon stamp slamming down with a bright lucky magical chime on the impact, punchy and satisfying, about half a second, dry, video game sound effect"
+  },
+  {
+   "id": "dice_in",
+   "use": "the cutscene: a die hops into its row (four to six in a row, pitched up each time)",
+   "prompt": "One small plastic die hopping onto a wooden table, a single light bouncy clack, cute, very short, dry, video game sound effect"
+  },
+  {
+   "id": "dice_roll",
+   "use": "the cutscene: a die leaps and tumbles in the air",
+   "prompt": "A single die tossed up and spinning in the air, a quick fluttering whirr rising in pitch, light and playful, about a third of a second, dry, video game sound effect"
+  },
+  {
+   "id": "dice_land",
+   "use": "the cutscene: a die lands on its number and the luck multiplies (pitched up die after die)",
+   "prompt": "A die landing with a crisp clack and one bright rewarding bell ding, sparkly and satisfying, short, dry, video game sound effect"
+  },
+  {
+   "id": "dice_dud",
+   "use": "the cutscene: a die lands on 1",
+   "prompt": "A die landing with a dull flat thud and a short low comedic blip, a little disappointing, short, dry, video game sound effect"
+  },
+  {
+   "id": "dice_bonus",
+   "use": "the cutscene: the LUCKY pass's die or a luck boost's die lands",
+   "prompt": "A golden die landing with a rich coin clink and a warm shimmering chime chord, premium and lucky, under one second, video game sound effect"
+  },
+  {
+   "id": "luck_total",
+   "use": "the cutscene: the luck's total fills the screen (pitched up with a better luck)",
+   "prompt": "A huge triumphant slam: a fast rising whoosh into a big punchy impact with a bright major chord and sparkles, jackpot feeling, about one second, video game sound effect"
+  },
+  {
+   "id": "boss_poof",
+   "use": "the cutscene: the beaten boss trembles white and poofs away",
+   "prompt": "A quick rising magical shimmer for a third of a second, then a big soft cartoon poof of smoke bursting with a puffy pop, light and funny, video game sound effect"
+  },
+  {
+   "id": "egg_pop",
+   "use": "the cutscene: the egg pops up where the boss lay",
+   "prompt": "A bouncy cartoon pop with a springy boing as something round jumps up out of the ground, cute and juicy, short, dry, video game sound effect"
+  },
+  {
+   "id": "egg_show",
+   "use": "the cutscene: a Common or Uncommon egg shows its colours (the rarer ones have their stings)",
+   "prompt": "A soft magical reveal chime, two gentle ascending bell notes with a little sparkle, pleasant, under one second, video game sound effect"
+  },
+  {
+   "id": "egg_grow",
+   "use": "the cutscene: the egg swells a size (BIG! HUGE!! ...), pitched up step after step",
+   "prompt": "A rubbery stretching inflate that swells up fast in pitch and ends in a deep bouncy thump, something growing bigger, cartoon, about half a second, video game sound effect"
+  },
+  {
+   "id": "scene_callout",
+   "use": "the cutscene: the size's word flies in from the side and stamps (also a mutation's word)",
+   "prompt": "A fast whoosh flying in from the side into a hard punchy stamp impact with a short bright brass stab, a hype moment, no voice, about half a second, video game sound effect"
+  },
+  {
+   "id": "odds_tick",
+   "use": "the cutscene: the 1 IN N counting up (many, quick, pitched up as it climbs)",
+   "prompt": "A single tiny crisp digital counter tick, bright and clean, extremely short, dry, video game sound effect"
+  },
+  {
+   "id": "void_in",
+   "use": "the cutscene: the camera dives into a rare egg's crack, into the pale void",
+   "prompt": "A deep suction whoosh pulling inward, all sound sucked into a vacuum and ending in muffled silence, tense, about one second, video game sound effect"
+  },
+  {
+   "id": "void_beat",
+   "use": "the cutscene: a heartbeat in the void while the animal's shape comes near",
+   "prompt": "One deep slow heartbeat thump, a heavy sub bass double pulse, tense and close, dry, video game sound effect"
+  },
+  {
+   "id": "hatch_burst",
+   "use": "the cutscene: the burst out of the void, the animal stands there",
+   "prompt": "A bright explosive shatter of an eggshell bursting open with a blast of light, glassy shards flying and a euphoric shimmering chord, about one second, video game sound effect"
+  },
+  {
+   "id": "name_tick",
+   "use": "the cutscene: a letter of the animal's name typed (pitched up letter after letter)",
+   "prompt": "A single soft bubbly typewriter blip, rounded and cute, one very short note, dry, video game sound effect"
+  },
+  {
+   "id": "income_ching",
+   "use": "the cutscene: what the animal earns pops up",
+   "prompt": "A classic cash register cha-ching with a bright bell and a few coins dropping, rich and satisfying, under one second, video game sound effect"
+  }
+ ]
+}

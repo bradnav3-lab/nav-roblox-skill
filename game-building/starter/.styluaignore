@@ -1,0 +1,6 @@
+src/shared/UIImages.luau
+src/shared/UISounds.luau
+src/shared/GameSounds.luau
+src/shared/EconomyConfig.luau
+src/shared/AnimalAssets.luau
+src/shared/ProductIds.luau

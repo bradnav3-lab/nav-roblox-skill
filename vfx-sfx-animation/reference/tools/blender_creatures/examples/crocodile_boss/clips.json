@@ -1,0 +1,14 @@
+{
+  "_doc": "The boss's clips beyond Idle and Walk: clip -> [loops, priority] (art/pets/roblox/to_roblox_pet.py). Hit frames the server times its hits by: Chomp leaps 0.50 to 0.80 s and snaps on 0.80 s; DeathRoll 0.67, 1.00 s; TailSlam 0.73 s; Geysers 0.67 s.",
+  "Rest": [true, "Idle"],
+  "Wake": [false, "Action"],
+  "Chomp": [false, "Action"],
+  "DeathRoll": [false, "Action"],
+  "TailSlam": [false, "Action"],
+  "Geysers": [false, "Action"],
+  "Roar": [false, "Action"],
+  "Hit": [false, "Action2"],
+  "Defeated": [false, "Action3"],
+  "Dizzy": [true, "Action3"],
+  "ShakeOff": [false, "Action3"]
+}

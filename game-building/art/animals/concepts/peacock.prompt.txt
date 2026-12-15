@@ -1,0 +1,19 @@
+Use case: stylized-concept
+Asset type: single image-to-3D creature reference for an original Roblox sunny farm game.
+Generate exactly ONE landscape image, about 1536 x 1024.
+
+Input image: the attached lion is a STYLE REFERENCE ONLY. Match its chunky low-poly carved 3D toy construction, large flat polygon planes and hard edges, matte saturated sunny colors, studio rendering and soft contact shadow. Invent a peacock, never a lion.
+
+Subject: ONE whole proud chunky friendly PEACOCK. Plump faceted rounded body, short neck, little round head. Exactly TWO sturdy legs set well apart, with both feet and all thick simplified toes fully visible. Plain light-grey background must show below the belly and between the legs. Three crest feather sticks on the head, each with one small round faceted blob tip. This is a natural peacock crest, not a crown.
+
+Its iconic feature is a HUGE TAIL FAN raised and spread behind it in a broad half circle, as tall as the body is long. Build the fan out of a few big, thick chunky emerald-green feather blocks with visible solid depth and beveled faceted edges, never thin paper. Each feather has one large simple painted round eye-spot: GOLD outer ring, TURQUOISE inner ring, NAVY center. These bold repeated eye-spots are the sole signature painted marking, readable at a distance. Keep the fan clearly visible around the body silhouette, with the entire half-circle unobstructed by framing and all its edges inside the image.
+
+Color palette: bright ELECTRIC ROYAL BLUE body, short neck and head; TURQUOISE-TEAL chest; small warm CHESTNUT-ORANGE folded wings at the sides, clearly readable; EMERALD GREEN tail fan, GOLD/TURQUOISE/NAVY eye-spots. Soft GREY-PINK legs and short beak, white cheek marks around the eyes. Use large simple flat color regions, with blue, green, turquoise and orange dominating; minimal accessory colors only where specified.
+
+Face: two big round bright eyes positioned on the open front of the head so BOTH eyes read in this view, GOLD-AMBER irises, simple dark pupils and small bright catchlights. White cheek marks round the eyes. Friendly cheeky storybook expression, no teeth. No overhanging brow, hair, feathers or any shape covering either eye.
+
+Style/medium: finished low-poly faceted 3D matte toy render, like a carved figure. Big planar surfaces meeting at hard edges throughout the body, face, feathers and feet. Match the reference's tangible chunky geometry and pleasant warm studio light. Not smooth, furry, realistic, or a drawing.
+
+Composition: one whole creature only, centered in a landscape 3:2 image, standing in a three-quarter front view with a mild turn so the face, body depth and whole wide fan all read simultaneously. Generous light-grey margin on every side, including above crest and fan and below feet. Entire fan, crest, wings, both legs and both feet inside the frame. Plain light-grey seamless studio floor and backdrop with only a soft contact shadow.
+
+Constraints: Original animal toy design, no resemblance to an existing film, show, game character, mascot, cereal box, toy line or brand. Peacock, not turkey or chicken. No extra creatures, no extra legs, no teeth, crown, jewels, props, ground objects, scenery, particles, rays, haze, text, letters, numbers, logos, borders or watermarks. Do not crop any part. Exactly one image.

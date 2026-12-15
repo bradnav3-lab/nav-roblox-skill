@@ -1,0 +1,316 @@
+{
+ "_doc": "The Lava look's palette grid (art/animals/mutations/palettes.py). Every colour mutpat.py paints this look with is a strip here; mutpat reads it as PAL[\"Lava\"][index]. Edit a strip's rgb (0 to 1, as written to the look's pictures) and build the looks again: python3 art/animals/mutations/palettes.py redraws the picture.",
+ "look": "Lava",
+ "size": 256,
+ "cell": 32,
+ "cols": 8,
+ "inset": 4,
+ "strips": [
+  {
+   "name": "lava 1",
+   "group": "look",
+   "role": "out = mix(col(0.55, 0.08, 0.02), col(1.0, 0.42, 0.04), sstep(0.15, 0.5",
+   "rgb": [
+    0.55,
+    0.08,
+    0.02
+   ],
+   "rect_px": [
+    0,
+    0,
+    32,
+    32
+   ],
+   "index": 0,
+   "hex": "#8C1405"
+  },
+  {
+   "name": "lava 2",
+   "group": "look",
+   "role": "out = mix(col(0.55, 0.08, 0.02), col(1.0, 0.42, 0.04), sstep(0.15, 0.5",
+   "rgb": [
+    1.0,
+    0.42,
+    0.04
+   ],
+   "rect_px": [
+    32,
+    0,
+    64,
+    32
+   ],
+   "index": 1,
+   "hex": "#FF6B0A"
+  },
+  {
+   "name": "lava 3",
+   "group": "look",
+   "role": "return mix(out, col(1.0, 0.92, 0.52), sstep(0.6, 0.98, c))",
+   "rgb": [
+    1.0,
+    0.92,
+    0.52
+   ],
+   "rect_px": [
+    64,
+    0,
+    96,
+    32
+   ],
+   "index": 2,
+   "hex": "#FFEB85"
+  },
+  {
+   "name": "lava 4",
+   "group": "look",
+   "role": "base = mix(col(0.06, 0.045, 0.045), col(0.21, 0.135, 0.11), sstep(-0.4",
+   "rgb": [
+    0.06,
+    0.045,
+    0.045
+   ],
+   "rect_px": [
+    96,
+    0,
+    128,
+    32
+   ],
+   "index": 3,
+   "hex": "#0F0B0B"
+  },
+  {
+   "name": "lava 5",
+   "group": "look",
+   "role": "base = mix(col(0.06, 0.045, 0.045), col(0.21, 0.135, 0.11), sstep(-0.4",
+   "rgb": [
+    0.21,
+    0.135,
+    0.11
+   ],
+   "rect_px": [
+    128,
+    0,
+    160,
+    32
+   ],
+   "index": 4,
+   "hex": "#36221C"
+  },
+  {
+   "name": "lava 6",
+   "group": "look",
+   "role": "pale parts glow like embers",
+   "rgb": [
+    0.46,
+    0.13,
+    0.05
+   ],
+   "rect_px": [
+    160,
+    0,
+    192,
+    32
+   ],
+   "index": 5,
+   "hex": "#75210D"
+  },
+  {
+   "name": "lava 7",
+   "group": "look",
+   "role": "base = mix(base, col(0.40, 0.10, 0.045), red * 0.60)",
+   "rgb": [
+    0.4,
+    0.1,
+    0.045
+   ],
+   "rect_px": [
+    192,
+    0,
+    224,
+    32
+   ],
+   "index": 6,
+   "hex": "#661A0B"
+  },
+  {
+   "name": "lava 8",
+   "group": "look",
+   "role": "base = mix(base, col(0.62, 0.19, 0.06), _near(T) * 0.8)",
+   "rgb": [
+    0.62,
+    0.19,
+    0.06
+   ],
+   "rect_px": [
+    224,
+    0,
+    256,
+    32
+   ],
+   "index": 7,
+   "hex": "#9E300F"
+  },
+  {
+   "name": "lava 9",
+   "group": "look",
+   "role": "rgb = mix(base, col(0.42, 0.07, 0.03), heat * 0.6)",
+   "rgb": [
+    0.42,
+    0.07,
+    0.03
+   ],
+   "rect_px": [
+    0,
+    32,
+    32,
+    64
+   ],
+   "index": 8,
+   "hex": "#6B1208"
+  },
+  {
+   "name": "lava 10",
+   "group": "look",
+   "role": "rgb = _blush(rgb, T, col(0.95, 0.30, 0.06), 0.55)",
+   "rgb": [
+    0.95,
+    0.3,
+    0.06
+   ],
+   "rect_px": [
+    32,
+    32,
+    64,
+    64
+   ],
+   "index": 9,
+   "hex": "#F24C0F"
+  },
+  {
+   "name": "lava 11",
+   "group": "look",
+   "role": "ob = mix(col(0.05, 0.04, 0.06), col(0.13, 0.1, 0.14), T[\"t\"][s] * 0.5)",
+   "rgb": [
+    0.05,
+    0.04,
+    0.06
+   ],
+   "rect_px": [
+    64,
+    32,
+    96,
+    64
+   ],
+   "index": 10,
+   "hex": "#0D0A0F"
+  },
+  {
+   "name": "lava 12",
+   "group": "look",
+   "role": "ob = mix(col(0.05, 0.04, 0.06), col(0.13, 0.1, 0.14), T[\"t\"][s] * 0.5)",
+   "rgb": [
+    0.13,
+    0.1,
+    0.14
+   ],
+   "rect_px": [
+    96,
+    32,
+    128,
+    64
+   ],
+   "index": 11,
+   "hex": "#211A24"
+  },
+  {
+   "name": "lava lid light",
+   "group": "swatch",
+   "role": "a Meshy animal's lid light (mutpat.swatch)",
+   "rgb": [
+    0.24,
+    0.15,
+    0.12
+   ],
+   "rect_px": [
+    128,
+    32,
+    160,
+    64
+   ],
+   "index": 12,
+   "hex": "#3D261F"
+  },
+  {
+   "name": "lava lid middle",
+   "group": "swatch",
+   "role": "a Meshy animal's lid middle (mutpat.swatch)",
+   "rgb": [
+    0.15,
+    0.09,
+    0.08
+   ],
+   "rect_px": [
+    160,
+    32,
+    192,
+    64
+   ],
+   "index": 13,
+   "hex": "#261714"
+  },
+  {
+   "name": "lava lid dark",
+   "group": "swatch",
+   "role": "a Meshy animal's lid dark (mutpat.swatch)",
+   "rgb": [
+    0.08,
+    0.05,
+    0.05
+   ],
+   "rect_px": [
+    192,
+    32,
+    224,
+    64
+   ],
+   "index": 14,
+   "hex": "#140D0D"
+  },
+  {
+   "name": "lava eye rim",
+   "group": "swatch",
+   "role": "a Meshy animal's eye rim (mutpat.swatch)",
+   "rgb": [
+    0.95,
+    0.36,
+    0.04
+   ],
+   "rect_px": [
+    224,
+    32,
+    256,
+    64
+   ],
+   "index": 15,
+   "hex": "#F25C0A"
+  },
+  {
+   "name": "lava eye rim inside",
+   "group": "swatch",
+   "role": "a Meshy animal's eye rim inside (mutpat.swatch)",
+   "rgb": [
+    0.45,
+    0.1,
+    0.03
+   ],
+   "rect_px": [
+    0,
+    64,
+    32,
+    96
+   ],
+   "index": 16,
+   "hex": "#731A08"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "_doc": "Every sound and song of this game that is not a button's: the one file to edit. Write a sound here (its prompt, duration, pack, level and volume) before any take is made; then python3 tools/eleven_sfx.py list, make (one take each), /usr/bin/python3 art/sound/game/level.py, python3 art/sound/game/upload.py. references/sound/manifest.example.json in the skill folder is Roll Up Animals' whole list in this format, with every field explained in its _fields. manual/19-sound-and-music.md says how. The packs below match the starter's Client/Sfx GROUPS (World, Rewards) and its Settings sliders; add a pack, a group in Sfx GROUPS and a 'vol'..group slider together.",
+ "model": "eleven_text_to_sound_v3",
+ "music_model": "eleven_music_v2_5",
+ "packs": {
+  "world": {"group": "World", "first": true},
+  "rewards": {"group": "Rewards", "first": true}
+ },
+ "sounds": [],
+ "music": [],
+ "licensed": [],
+ "_example_sound": {"id": "collect_1", "pack": "world", "use": "a COLLECT press pays", "prompt": "Bright soft coin pickup, one cheerful metallic plink with a tiny sparkle, close-mic, dry, short, no reverb tail", "duration": 1.0, "db": -15, "v": 0.6},
+ "_example_loop": {"id": "wind", "group": "World", "use": "the wind on the map", "prompt": "Gentle outdoor breeze through grass, steady and constant, no start and no end, close-mic, dry", "duration": 8, "loop": {"fade": 0.5, "db": -20, "flatten": [0.6, 0.5]}, "v": 0.4},
+ "_example_music": {"id": "lobby", "use": "at home", "prompt": "Bouncy upbeat cartoon game music, playful marimba and plucked strings over a light drum groove, cheerful, medium-fast, instrumental, loops evenly with no ending", "duration": 60, "v": 0.5},
+ "_example_licensed": {"id": "lobby", "asset": 0, "name": "a track from Roblox's licensed music library", "v": 0.4, "group": "Music", "use": "only after the user said yes to a licensed song; its id is read from the Creator Store, never uploaded"}
+}

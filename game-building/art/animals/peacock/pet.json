@@ -1,0 +1,219 @@
+{
+ "_skill": "EXAMPLE copied from Roll Up Animals (the Peacock, a Legendary Meshy animal). Its model art/animals/peacock/peacock_meshy.glb is not included: make your own animal's with tools/codex_concept.py and Meshy (manual/15-models-meshy.md), then copy these files and change them.",
+ "name": "Peacock",
+ "rarity": "Legendary",
+ "stands": 7.5,
+ "studs_tall": 8,
+ "res": 1024,
+ "tris": 2300,
+ "bird": true,
+ "reveal": "fan",
+ "note": "The Sunny Farm's rare four, ball size 4, Legendary, the Farm's rarest (BIBLE.md 5.5, the rare four; round four, 2026-12-14). Concept art/animals/concepts/peacock.png (Codex). Meshy image-to-3D task (its id is kept in the game, not here; meshy-t2.5 smart topology, 5,500 faces asked, meshy-n1 texture, 15 credits). Meshy's model whole, its colours sorted into a palette grid (palette.json), studs baked over it, Meshy's painted eye discs dropped for modelled gold eyes, soft bones. The raised fan (nine feathers and their eye-spot discs, all loose pieces) rides one rigid Fan bone that only the Reveal moves; the wings and the crest are rigid on their own bones; the blue thighs stay with the body and the pink legs swing below them.",
+ "neck": [
+  [
+   6,
+   -16,
+   49
+  ],
+  [
+   0,
+   -0.349,
+   0.937
+  ]
+ ],
+ "neck_band": 12,
+ "legs": [
+  [
+   13,
+   -3
+  ],
+  [
+   -19,
+   -6
+  ]
+ ],
+ "drop_pieces": [
+  [
+   [
+    9,
+    -27,
+    54
+   ],
+   [
+    18,
+    -19,
+    63
+   ]
+  ],
+  [
+   [
+    -2,
+    -29,
+    53
+   ],
+   [
+    7,
+    -21,
+    62
+   ]
+  ]
+ ],
+ "extra": [
+  {
+   "name": "WingL",
+   "parent": "Chest",
+   "p": [
+    15,
+    -8,
+    40
+   ],
+   "n": [
+    1,
+    0,
+    0
+   ],
+   "piece": true,
+   "box": [
+    [
+     6,
+     -22,
+     24
+    ],
+    [
+     32,
+     32,
+     46
+    ]
+   ]
+  },
+  {
+   "name": "WingR",
+   "parent": "Chest",
+   "p": [
+    -16,
+    -12,
+    40
+   ],
+   "n": [
+    -1,
+    0,
+    0
+   ],
+   "piece": true,
+   "box": [
+    [
+     -34,
+     -28,
+     24
+    ],
+    [
+     -4,
+     16,
+     46
+    ]
+   ]
+  },
+  {
+   "name": "Crest",
+   "parent": "Head",
+   "p": [
+    6,
+    -17,
+    64
+   ],
+   "n": [
+    0,
+    0,
+    1
+   ],
+   "piece": true,
+   "box": [
+    [
+     -6,
+     -24,
+     62
+    ],
+    [
+     16,
+     -10,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Fan",
+   "parent": "Root",
+   "p": [
+    0,
+    19,
+    24
+   ],
+   "n": [
+    0,
+    1,
+    0
+   ],
+   "piece": true,
+   "box": [
+    [
+     -70,
+     11,
+     4
+    ],
+    [
+     70,
+     27,
+     102
+    ]
+   ]
+  }
+ ],
+ "eyes": [
+  {
+   "side": "L",
+   "c": [
+    12.9,
+    -23.1,
+    58.6
+   ],
+   "n": [
+    0.62,
+    -0.76,
+    0.2
+   ],
+   "a": 3.2,
+   "w": 0.95
+  },
+  {
+   "side": "R",
+   "c": [
+    2.75,
+    -24.95,
+    57.4
+   ],
+   "n": [
+    -0.2,
+    -0.95,
+    0.25
+   ],
+   "a": 3.2,
+   "w": 0.95
+  }
+ ],
+ "eye": {
+  "iris": "#FFB21E",
+  "iris_deep": "#C86A00",
+  "pupil": "#1A0E06",
+  "ring": "#5A2E08",
+  "lash": "#14206A",
+  "lid": "#2F5BFF",
+  "rim": "#DDE4F5",
+  "flicks": 2,
+  "lash_size": 9,
+  "rim_size": 0.72,
+  "skin": [
+   "blue",
+   "white"
+  ]
+ }
+}

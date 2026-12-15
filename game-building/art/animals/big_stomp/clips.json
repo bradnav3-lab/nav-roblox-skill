@@ -1,0 +1,20 @@
+{
+ "_skill": "EXAMPLE copied from Roll Up Animals: copy and change for your own animal.",
+ "_doc": "Big Stomp's clips beyond Idle, Idle 2, Walk, Stuck and Reveal (to_roblox_pet.py): clip -> [loops, priority]. Wake, Warn, Kick and Flee are the alpha's (BIBLE.md 5.6), timed as Big Cluck's (config alphas.clips).",
+ "Wake": [
+  false,
+  "Action"
+ ],
+ "Warn": [
+  false,
+  "Action"
+ ],
+ "Kick": [
+  false,
+  "Action"
+ ],
+ "Flee": [
+  true,
+  "Movement"
+ ]
+}

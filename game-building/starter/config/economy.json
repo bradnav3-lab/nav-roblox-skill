@@ -1,0 +1,50 @@
+{
+  "_doc": "Every number of the game, and nowhere else. python3 tools/gen_config.py writes src/shared/EconomyConfig.luau from this file (never edit that by hand); python3 tools/sim_economy.py must print ALL TARGETS OK after every change. Keys starting with _ are notes and are dropped; the groups sim and targets are read only by the tools. The numbers are the starter's sample loop: press COLLECT for cash, buy the next upgrade, earn more a press and a second.",
+  "money": {
+    "_doc": "max: the ceiling every cash value is clamped to (Data's mend).",
+    "start_cash": 0,
+    "max": 1e30
+  },
+  "collect": {
+    "_doc": "One COLLECT press pays cash x the owned upgrade's click. cooldown_s: the server refuses a press sooner than this after the last one paid. bonus_chance: the chance a press pays bonus_mult times; the screen shows it as 1 IN N, worked out by gen_config (derived.bonusOneIn), never typed.",
+    "cash": 1,
+    "cooldown_s": 0.25,
+    "bonus_chance": 0.05,
+    "bonus_mult": 10
+  },
+  "upgrades": {
+    "_doc": "The upgrade ladder, bought in order. price: cash; click: the COLLECT multiplier while it is the best owned; income: cash a second paid by the server while it is the best owned. The first is free and owned from the start.",
+    "list": [
+      { "id": "bare_hands", "price": 0, "click": 1, "income": 0 },
+      { "id": "gloves", "price": 20, "click": 2, "income": 1 },
+      { "id": "bucket", "price": 90, "click": 4, "income": 4 },
+      { "id": "cart", "price": 600, "click": 8, "income": 12 },
+      { "id": "tractor", "price": 1600, "click": 16, "income": 40 },
+      { "id": "barn", "price": 7000, "click": 32, "income": 140 },
+      { "id": "silo", "price": 50000, "click": 64, "income": 480 },
+      { "id": "farm", "price": 300000, "click": 128, "income": 1600 }
+    ]
+  },
+  "robux": {
+    "_doc": "What Robux products give (the products themselves are Shared/Products). cash_pack_minutes: minutes of the player's income a cash pack pays, at least cash_pack_floor. vip_cash_mult: the VIP pass's multiplier on all cash earned.",
+    "cash_pack_minutes": [10],
+    "cash_pack_floor": 500,
+    "vip_cash_mult": 1.2
+  },
+  "targets": {
+    "_doc": "Minutes of REAL play (the simulator divides by sim.real_over_sim) at which the median simulated player reaches each step. A target passes within sim.tolerance either way.",
+    "first_upgrade": 0.25,
+    "third_upgrade": 2.0,
+    "fifth_upgrade": 6.0,
+    "every_upgrade": 25.0
+  },
+  "sim": {
+    "_doc": "players: seeded simulated players (the median is judged). presses_per_s: how fast a simulated player presses COLLECT while playing. idle_share: the share of seconds a real player is not pressing (reading, walking). real_over_sim: real play takes this many times the simulated time (Unbox An Animal's first rebirth was designed for 4 minutes and took about 8.5 live; Roll Up Animals uses 1.5). tolerance: how far from a target still passes.",
+    "players": 32,
+    "presses_per_s": 3.0,
+    "idle_share": 0.35,
+    "real_over_sim": 1.5,
+    "tolerance": 0.15,
+    "max_minutes": 120
+  }
+}

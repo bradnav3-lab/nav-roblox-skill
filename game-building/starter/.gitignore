@@ -1,0 +1,6 @@
+.lint/
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+.DS_Store
+__pycache__/

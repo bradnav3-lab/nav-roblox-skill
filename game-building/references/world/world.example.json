@@ -1,0 +1,297 @@
+{
+ "_example": "An example config/world.json, trimmed from Roll Up Animals: every id is 0 and two of its eight zones are kept (SunnyFarm, zone 1, and Savanna, zone 2). The other six repeat the Savanna's shape: each origin is 48 studs higher and 340 further back than the last ([0, 96, -680], [0, 144, -1020] ... [0, 336, -2380]); each zone's pieces carry its own prefix (jun_, fro_, des_, din_, sto_, vol_), its pipes are pipe_z<k>_mouth1..3 for zone k, cliff_w is 132, wall_len 9. A zone listed here must also be in config/economy.json \"zones\" (gen_world.py reads the order from there), and curves.py reads config/economy.json \"field\" (width 180, length 240, cliff 48, chute_mouths 3, mouth_across 40, front_clear_studs 12, wall_studs 20 in the reference game). Delete every key that starts with an underscore and is not used by a tool (_example, _packs) when you make your own, or leave them: no tool reads them.",
+ "_doc": "The world's packs: one Model asset per pack, uploaded by art/world/upload.py. art/world/install_kit.py reads these ids; nothing else does. Never another game's ids.",
+ "_packs": "Every id starts at 0. art/world/upload.py fills each one when it uploads that pack (and its sha1 under _sha); install_kit.py skips a pack still at 0.",
+ "packs": {
+  "balls": 0,
+  "farm": 0,
+  "fences": 0,
+  "lobby": 0,
+  "pipes": 0,
+  "plot": 0,
+  "wheels": 0,
+  "savanna": 0,
+  "guide": 0,
+  "jungle": 0,
+  "frozen": 0,
+  "desert": 0,
+  "dino": 0,
+  "storybook": 0,
+  "volcano": 0,
+  "walls": 0,
+  "cannon": 0,
+  "sell": 0
+ },
+ "_sha": {},
+ "_zones": "Each zone's field in the world (build step 11a): where its top-front-middle... its origin is (the middle of its field's top: x, y, z in world studs; the field's own size is config/economy.json field), the colour of its ground, and which world-kit pieces dress it: wall (between the chute mouths, wall_len long), mouth, cliff (a tile 24 wide under its front edge, cliff_w either side; plain rock beyond), den (the alpha's den, a horseshoe of them), pipes (the chute's pieces, built in place in world studs), prop (the roll-up prop: its piece, its height as built, and its words on the HUD), props (piece, x, z, yaw: x and z from the field's origin), cliffwalls (build step 22b: the looks of its huge walls up both sides, one picked for each piece from edge.seed; the fences are gone) and edge (build step 22b: in the strip between the field and each wall, `big` pieces against the wall every big_gap studs at big_scale, `small` ones in front every small_gap at small_scale, from seed). A zone in this list has a field and can be fired to; tools/gen_world.py writes src/shared/WorldZones.luau from it. Adding a zone is data and art: nothing in the code names one.",
+ "zones": {
+  "SunnyFarm": {
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "ground": [
+    104,
+    196,
+    72
+   ],
+   "wall": "hay_wall",
+   "wall_len": 9,
+   "mouth": "mouth",
+   "cliff": "cliff",
+   "cliff_w": 264,
+   "rock": [
+    128,
+    126,
+    124
+   ],
+   "den": "hay_bale",
+   "pipes": [
+    "pipe_mouth1",
+    "pipe_mouth2",
+    "pipe_mouth3",
+    "pipe_collector",
+    "pipe_plot1",
+    "pipe_plot2",
+    "pipe_plot3",
+    "pipe_plot4",
+    "pipe_plot5",
+    "pipe_caps"
+   ],
+   "prop": {
+    "piece": "prop_bale",
+    "built": 2.6,
+    "words": "HAY BALES"
+   },
+   "props": [
+    [
+     "barn",
+     0,
+     -160,
+     0
+    ],
+    [
+     "silo",
+     34,
+     -162,
+     0
+    ],
+    [
+     "windmill",
+     -44,
+     -166,
+     15
+    ],
+    [
+     "hay_stack",
+     -22,
+     -142,
+     0
+    ],
+    [
+     "hay_stack",
+     22,
+     -140,
+     -10
+    ],
+    [
+     "pumpkins",
+     -60,
+     -136,
+     0
+    ],
+    [
+     "pumpkins",
+     64,
+     -146,
+     40
+    ],
+    [
+     "sunflowers",
+     -76,
+     -132,
+     0
+    ],
+    [
+     "sunflowers",
+     78,
+     -132,
+     0
+    ],
+    [
+     "hill_a",
+     -240,
+     -40,
+     70
+    ],
+    [
+     "hill_b",
+     250,
+     0,
+     20
+    ]
+   ],
+   "cliffwalls": [
+    "farm_cliffwall_a",
+    "farm_cliffwall_b",
+    "farm_cliffwall_c"
+   ],
+   "edge": {
+    "seed": 6,
+    "big": [
+     "farm_crag_a",
+     "farm_crag_b",
+     "tree_a",
+     "tree_c",
+     "tree_b",
+     "hay_stack"
+    ],
+    "big_scale": [
+     1.2,
+     1.6
+    ],
+    "big_gap": [
+     22,
+     32
+    ],
+    "small": [
+     "hay_bale",
+     "bush",
+     "rock",
+     "bush",
+     "hay_bale",
+     "rock"
+    ],
+    "small_scale": [
+     1.2,
+     1.9
+    ],
+    "small_gap": [
+     12,
+     20
+    ]
+   }
+  },
+  "Savanna": {
+   "origin": [
+    0,
+    48,
+    -340
+   ],
+   "ground": [
+    226,
+    190,
+    98
+   ],
+   "wall": "sav_wall",
+   "wall_len": 9,
+   "mouth": "sav_mouth",
+   "cliff": "sav_cliff",
+   "cliff_w": 132,
+   "rock": [
+    196,
+    128,
+    86
+   ],
+   "den": "sav_boulder",
+   "pipes": [
+    "pipe_z2_mouth1",
+    "pipe_z2_mouth2",
+    "pipe_z2_mouth3"
+   ],
+   "prop": {
+    "piece": "prop_shrub",
+    "built": 2.6,
+    "words": "SHRUBS"
+   },
+   "props": [
+    [
+     "baobab",
+     0,
+     -168,
+     0
+    ],
+    [
+     "watering_hole",
+     -46,
+     -150,
+     0
+    ],
+    [
+     "termite_mound",
+     40,
+     -146,
+     20
+    ],
+    [
+     "termite_mound",
+     58,
+     -160,
+     70
+    ],
+    [
+     "acacia_a",
+     -82,
+     -176,
+     30
+    ],
+    [
+     "acacia_b",
+     84,
+     -180,
+     0
+    ],
+    [
+     "sav_hill_a",
+     -230,
+     -60,
+     40
+    ],
+    [
+     "sav_hill_b",
+     240,
+     20,
+     10
+    ]
+   ],
+   "cliffwalls": [
+    "sav_cliffwall_a",
+    "sav_cliffwall_b",
+    "sav_cliffwall_c"
+   ],
+   "edge": {
+    "seed": 11,
+    "big": [
+     "sav_crag_a",
+     "sav_crag_b",
+     "acacia_a",
+     "acacia_b",
+     "termite_mound"
+    ],
+    "big_scale": [
+     1.2,
+     1.6
+    ],
+    "big_gap": [
+     22,
+     32
+    ],
+    "small": [
+     "tall_grass",
+     "sav_rock",
+     "sav_boulder",
+     "tall_grass"
+    ],
+    "small_scale": [
+     1.2,
+     1.9
+    ],
+    "small_gap": [
+     12,
+     20
+    ]
+   }
+  }
+ }
+}

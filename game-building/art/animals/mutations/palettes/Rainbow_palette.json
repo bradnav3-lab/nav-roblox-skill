@@ -1,0 +1,46 @@
+{
+ "_doc": "The Rainbow look's palette grid (art/animals/mutations/palettes.py). Every colour mutpat.py paints this look with is a strip here; mutpat reads it as PAL[\"Rainbow\"][index]. Edit a strip's rgb (0 to 1, as written to the look's pictures) and build the looks again: python3 art/animals/mutations/palettes.py redraws the picture.",
+ "look": "Rainbow",
+ "size": 256,
+ "cell": 32,
+ "cols": 8,
+ "inset": 4,
+ "strips": [
+  {
+   "name": "rainbow 1",
+   "group": "look",
+   "role": "rgb = mix(rgb, col(1, 1, 1), sheen * 0.22)",
+   "rgb": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rect_px": [
+    0,
+    0,
+    32,
+    32
+   ],
+   "index": 0,
+   "hex": "#FFFFFF"
+  },
+  {
+   "name": "rainbow 2",
+   "group": "look",
+   "role": "rgb = _blush(rgb, T, col(1.0, 0.30, 0.62), 0.75)",
+   "rgb": [
+    1.0,
+    0.3,
+    0.62
+   ],
+   "rect_px": [
+    32,
+    0,
+    64,
+    32
+   ],
+   "index": 1,
+   "hex": "#FF4C9E"
+  }
+ ]
+}

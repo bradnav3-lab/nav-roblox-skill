@@ -1,0 +1,13 @@
+{
+  "_doc": "The boss's clips beyond Idle and Walk: clip -> [loops, priority] (art/pets/roblox/to_roblox_pet.py). Hit frames the server times its hits by: Peck 0.70 s; Peck3 0.47, 0.80, 1.13 s; Flap 0.73, 1.00, 1.27 s; Stomp 1.13 s.",
+  "Rest": [true, "Idle"],
+  "Wake": [false, "Action"],
+  "Peck": [false, "Action"],
+  "Peck3": [false, "Action"],
+  "Flap": [false, "Action"],
+  "Stomp": [false, "Action"],
+  "Hit": [false, "Action2"],
+  "Defeated": [false, "Action3"],
+  "Dizzy": [true, "Action3"],
+  "ShakeOff": [false, "Action3"]
+}
