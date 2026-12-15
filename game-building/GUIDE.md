@@ -16,6 +16,7 @@ references, then this folder's rules, then this folder's look) decides every cho
 | `starter/` | A Rojo starter project: the UI kit, saves, remotes, purchases, analytics, settings and a tiny sample loop. It lints clean. A new game starts as a copy of it |
 | `tools/` | Scripts a game project runs from its own `tools/` folder: uploads, Studio sync, config and economy, Codex pictures, world and animal generation, sounds |
 | `art/` | Blender and picture scripts a game project runs from its own `art/` folder: block and Meshy animal builders, the stud kit, world pieces and walls, picture processing, sound levels |
+| `games/` | Two more games built this way: **Steal a Ride** (the whole game, its one-line map, the spawn-yard lobby and the pens) and **Unbox An Animal** (its beach plot row, one plot front to back, and the seven fences rebirths build). Start at `games/README.md` |
 | `templates/` | A game's `BIBLE.md`, `CLAUDE.md`, `PROGRESS.md` and build-step plan, ready to fill |
 | `new_game.sh` | Makes a new game folder from `starter/`, `tools/`, `art/` and `templates/` |
 

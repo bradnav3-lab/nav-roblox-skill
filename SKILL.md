@@ -30,6 +30,8 @@ It has three parts. Read the entry of the part you need before you start.
 | Settings, key bindings, phone vibration | `game-building/manual/11-settings-keys-haptics.md` |
 | An animal or any model | `game-building/manual/14-models-block.md` or `15-models-meshy.md`, with `16-studs-color-texture.md` |
 | A map, zone, lobby, walls, plot or props | `game-building/manual/17-world-and-maps.md` |
+| A steal game, or anything "like Steal a Ride": a line of areas, a spawn yard of pens, a bench press, a chase home | `game-building/games/steal-a-ride.md` |
+| A base or plot "like the crates game" (Unbox An Animal, Collect Animal Crates): the plot layout, the pen, signs, fences that upgrade | `game-building/games/unbox-an-animal.md` |
 | Lighting, sky, the look of the air | `game-building/manual/18-lighting-and-sky.md` |
 | Music, interface sounds, game sounds | `game-building/manual/19-sound-and-music.md` |
 | An effect, an attack, a hit, a sound for a move, any animation | `vfx-sfx-animation/SKILL.md` |

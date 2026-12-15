@@ -348,6 +348,13 @@ The ones this chapter leans on:
   `pieces-plot-sheet.jpg`, `pieces-cannon-sheet.jpg`
 - data and code: `world.example.json`, `code/WorldKit.luau`, `code/World.example.luau`
 
+Two other layouts built this way, in words and coordinates:
+
+- **One straight line of areas** north from a walled spawn yard of five pens, every chase ending at one Safe Line:
+  [`../games/steal-a-ride.md`](../games/steal-a-ride.md) sections 3 to 5.
+- **A plot row on a beach**, one plot front to back (line, bench, signs, pen), crates stacked in the pen, and seven
+  fences that rebirths build: [`../games/unbox-an-animal.md`](../games/unbox-an-animal.md) sections 2 to 6.
+
 ## Before calling it done
 
 - [ ] The plan is in the bible in studs, and the world matches it.

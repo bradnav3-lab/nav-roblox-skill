@@ -16,7 +16,17 @@ a starter project, templates, and pictures of the finished game to aim for.
 
 ## How to give it to Claude
 
-**As a skill (best).** Link the folder into Claude Code's skills folder once:
+**Install or update (for friends).** Paste this one line in a terminal. The first time it installs the skill; every
+time after, the same line pulls the newest version:
+
+```bash
+git -C ~/.claude/skills/nav-roblox pull 2>/dev/null || git clone https://github.com/bradnav3-lab/nav-roblox-skill.git ~/.claude/skills/nav-roblox
+```
+
+Then start a new Claude Code session so it loads the new version. Don't edit files inside
+`~/.claude/skills/nav-roblox`, or the update can't pull over them.
+
+**As a skill, from your own copy.** If you keep the folder somewhere else, link it into Claude Code's skills folder once:
 
 ```bash
 ln -s ~/"Nav Roblox Skill" ~/.claude/skills/nav-roblox
