@@ -199,6 +199,74 @@ or the **refundable Kids & Select fee of 1,000 Robux**. Both are the user's call
 6. If a change must reach running servers (a timed event), the user restarts them from Creator Hub (Migrate To Latest
    Update).
 
+### 9. After release: the page, the community, events and updates
+
+Everything here is public: each post, event, rename and setting waits for the user's yes, and anything that costs
+Robux is theirs to pay.
+
+**The page.**
+
+- The name and text go through Roblox's filter ("players help choose" was refused on another game). Search the name
+  for clashes before release.
+- Nothing misleading: no repeated keywords, no other game's names, and a scary game shows its real scares. The island
+  horror game replaced paintings of realistic people with captures of its real blocky game before launch.
+- The credits say which voices and pictures were made with AI tools; Roblox's terms ask for clear disclosure.
+- No calls to outside advertising or measurement services: analytics are Roblox's own.
+- A game with its own preset call-outs keeps them to 12 at most, filtered on the server, one a player every 10 s, no
+  end punctuation, labelled as presets. Roblox moves presets to Quick Words (Creator Hub > Configure > Chat) by May
+  2027: enter them there.
+
+**The community** (Roblox's own group for the game):
+
+- Making one costs 100 Robux; a rename costs 100 Robux and is allowed once every 90 days.
+- The emblem is 512 × 512 and is judged at 48 px (a burning fist became an orange blob, a tower of crates a thin
+  stick); the cover is 1440 × 456.
+- The description promises only what the game has, with numbers from the config, kept up to date. A reward is never
+  advertised before it is live in a published game.
+- Roles: one for every member, a moderator (remove, lock and pin posts, nothing else) and a manager (announcements and
+  analytics). No role ever gets publishing, money, DataStores or roles; the owner keeps those. A member's permissions
+  add up across their roles. Block phrases such as "free robux", and use slow mode on forums.
+- Announcements take a title of 120 characters, 1,000 of text, one picture (shown at 930 × 480) and a poll of up to
+  4 answers. Only one draft is kept, and a saved draft came back without its text and picture: write and publish in
+  one go, with "notify all members" off unless asked. Two useful posts a week is a start (Steal a Ride); never a
+  placeholder, never "live" for something unfinished.
+- **Moving the game into the community** (so its page says "By <community>"): Creator Hub > the game > Publish
+  Settings > ownership transfer. Ids, saves and the URL stay; the game goes private and its servers close during the
+  move; a request lasts 7 days, and a moved game cannot move again for 30. Models loaded with `InsertService` at run
+  time must be uploaded again as the community ("User is not authorized to access Asset"), and animations and sounds
+  need grants ([03](03-uploads-open-cloud.md), section 6). Check every pass and product after the move, and test on a
+  private server before releasing it.
+- **The join reward** ([09](09-monetization.md)): `IsInGroupAsync` keeps its first answer for the whole visit, so
+  the server asks `GetGroupsAsync` fresh when it is claimed. Roblox's join box first (`GroupService:PromptJoinAsync`),
+  a toast if they still aren't in, a card when paid. A "like the game" step in the same window reads as a reward for
+  likes: keep it apart.
+
+**A picture into a roblox.com form.** The browser pane has no file chooser, and the site refuses files fetched from
+the Mac. Upload the picture through Open Cloud as a Decal no wider than 1024 px (cut a wider one into halves or
+quarters); on the page, fetch `assetdelivery.roblox.com/v2/assetId/<decal>`, which names the image, then the image;
+join the pieces on a canvas; set the form's file input through a `DataTransfer` and fire `change`. It shows a
+placeholder until Roblox's moderators pass it.
+
+**Roblox Events** (Creator Hub > the experience > Events): a 16:9 picture, a name and a subtitle of 25 characters
+each, a description of up to 1,000, a start and an end (an end is required); Private is the draft. A public event's
+times cannot be changed, so check the browser pane's time zone before typing one. The update is live by the start.
+In the game, Unbox An Animal opens Roblox's own RSVP window (`PromptRsvpToEventAsync`) once per event per save, from
+150 s after joining at a quiet moment, tutorial done, only while the event is public and not begun; the owner sets the
+next event from the admin panel through one DataStore record.
+
+**Discord, if the user wants one** (Unbox An Animal's, with no bots): Community mode and text only (no voice, so
+AutoMod reads everything); verification High and rules screening before anyone talks; members post no links, files or
+`@everyone`; forums for suggestions and bug reports with a required tag. Six AutoMod rules alert a staff channel:
+flagged words; spam; mention spam (over 5, a 10-minute timeout); links and scam phrases ("free robux"); personal
+questions and details ("how old are you", "what school", phone numbers); bad words in names. The owner's role is not
+Administrator, and two-factor login is required for moderator actions once the owner has it. Discord is for 13 and
+over; Roblox shows its link only to the players it allows.
+
+**Updates.** After a funnel read, write an update plan: each choice the user makes numbered, with your pick, approved
+before building; an outside reviewer's notes taken item by item into a fix table; then build in phases, each tested
+and saved, not published (Unbox An Animal). Codes work once per player, in any letter case, and a wrong one gets a
+kind answer.
+
 ## References
 
 - [05](05-saves-remotes-security.md): fake receipts, the stand-in store, forged requests.
@@ -240,4 +308,7 @@ Before a publish:
 | A playtest frame rate was judged with Studio behind other windows | Judge frame time only with Studio in front |
 | The last-pass audit (Roll Up Animals, step 20) found: early events queued on remotes that only go to screens; analytics state kept after a player left; a save on leaving that said "saved" when it was not; a load over a save still locked elsewhere; a double pass grant; a reward's grant not saved before its show; dev commands that wipe saves working live; a failed badge lookup retried without a growing wait | Each fixed and shown in a playtest ([05](05-saves-remotes-security.md)) |
 | A "1 IN 1" under every common reveal read as broken to the main session's check | Show the odds only when N is 2 or more ([06](06-economy-and-numbers.md)) |
+| Fight for Animals' dev command that ends a fight wrote a hit of its own first, and hid for a day that a boss beaten in one blow gave no egg | Try every reward once through the real path (a real hit, a real press, a real stop and Play for a leave); a shortcut proves only the steps after it |
+| A two-player test started fights with nobody in them (Fight for Animals) | Studio's test players have negative UserIds: no code treats only ids above 0 as real players |
+| A two-player test launched on top of one still closing gave a server that never opened the place | Wait until all three processes are gone before launching again; stop one with `kill`, never `kill -9` |
 | Fight for Animals' place had 133 saved versions and none published ("Your game has not been published"): the MCP's `save_place` never publishes | Publish separately, from Studio's File > Publish, on the user's yes; write the live version in `PROGRESS.md` |

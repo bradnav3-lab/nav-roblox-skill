@@ -29,6 +29,8 @@ Settings window looks is in [GUI and HUD](10-gui-and-hud.md).
 9. **Only what happens to you buzzes,** never another player's actions; a buzz never repeats faster than its own
    gap; a keyboard and mouse feel nothing; one switch (Settings > Controls > Vibration) turns all of it off.
 10. **Camera and movement settings are Roblox's own.** Don't copy them; a note in Controls says where they are.
+11. **Colour is never the only difference.** A rarity also has a shape and a letter, and two buttons always differ
+    by an icon or a word as well (Roll Up Animals, Off Cliffs), so a colour-blind player loses nothing.
 
 ## The look (default, a reference overrides it)
 
@@ -169,6 +171,8 @@ picked, `Windows.setKeysEnabled(false)` stops the old key from opening a window.
 - `Input.name(action)` gives the player's own key or pad button for a hint.
 - `Input.tap(button, fn)`: a button that lies over the thumbstick lets a thumb through and only counts a quick tap.
 - `Input.typing()` is true while a box or the chat bar has focus, and `Input.typed()` for 0.1 s after.
+- **The thumbstick hides during the key action.** Off Cliffs sets `GuiService.TouchControlsEnabled = false` for a
+  dive, so the stick doesn't cover the view on a phone, and turns it back on when the dive ends.
 - The gamepad selection ring is white, 4 px; text is at least 18 px on a 1080p TV.
 
 ### Reduced motion

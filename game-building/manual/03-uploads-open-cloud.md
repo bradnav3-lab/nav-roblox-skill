@@ -26,6 +26,10 @@ first upload of a game, and whenever an asset won't load. The key and its scopes
    placed, a sound before its moment.
 8. **Store art, badges and anything public wait for the user's yes** ([Store art](13-store-art.md),
    [Monetization](09-monetization.md)).
+9. **Look at every file before it goes up.** Roblox judges each upload on its own, more strictly than the game's
+   rating, and an account that uploads breaking files is warned, then timed out, then suspended (section 8). Open
+   every picture and listen to every sound before its upload; reading a script or a prompt is not enough. A
+   refusal or a "moderated" answer stops every upload until the user says go.
 
 ## The look (default, a reference overrides it)
 
@@ -102,6 +106,13 @@ one shows in a texture property before switching every tool.
   load it again. Try every new model in the lab place first ([Studio and sync](02-studio-and-sync.md)).
 - Check what is in the file before sending it (its clips list, its textures): a model sent without them is a wasted
   upload and a second id.
+- **Roblox's limits for a mesh:** at most 20,000 triangles a MeshPart and 2,048 studs on its longest side (a bigger
+  one is squeezed to fit). Cut a big world piece into parts before export.
+- **A glTF comes in turned half round** about the up axis: turn the MeshParts back after import (the tuna fishing
+  game's harbour). One Blender unit is one stud in a glTF; the FBX recipe for animals is in
+  [Block animals](14-models-block.md).
+- **The importer drops material colours.** A world piece coloured by material arrives grey: name each MeshPart for
+  its palette colour and colour it from the palette config when the piece is installed.
 
 ### 5. Sounds
 
@@ -137,11 +148,37 @@ The owner of an asset can always use it in their own games without any grant.
 | HTTP 429, or 502/503 before any operation id | nothing was made | wait 20 s or more, send the same file again; give up after a few tries |
 | "Unknown Error" or INTERNAL from the create call | nothing was made, as far as the reference games saw | the world and VFX uploaders send it again up to three times, 12 s apart; then stop |
 | 401 or 403 | the key, a scope, the experience or the community role | stop and report it ([Setup and keys](01-setup-and-keys.md)) |
-| the operation's `error` | the file was refused (format, size, moderation) | read the message; fix the file; this is a new upload |
+| the operation's `error` | the file was refused (format, size, moderation) | read the message. Format or size: fix the file; this is a new upload. Moderation: stop every upload (section 8) |
 | an id that loads nothing in the game | permission, moderation still running, or a decal id used as an image | read the output for "doesn't have access permission"; wait for moderation; check the id kind |
 
 An Audio upload refused for the month's count is a 403 too: the run stops and says so; the rest waits for next month
 or a verified account.
+
+### 8. Moderation: Roblox looks at every file
+
+Roblox checks every picture, mesh and sound, by machine and by people, usually within a few hours of the upload. It
+judges the file alone: a horror game's rating does not cover a gory picture. It also looks for re-uploads of what it
+took down, and repeats make it harsher: a warning, then a timeout, then a suspension. A suspended account uploads
+nothing, so every game of your user's stops.
+
+Before a batch:
+
+- **Pictures:** no blood, red liquid, pools, stains, wounds, bodies, remains or skulls. A dark blot on a plain
+  background reads as a pool. Prompts for Codex say so ([Pictures with Codex](12-pictures-with-codex.md)).
+- **Sounds and voices:** no swearing in any language; no line that wishes for, accepts or chooses death, even in
+  character ("let me die", "make it stop", "this won't hurt for long", "stay here forever"). Listen to every voice
+  file, or transcribe it and read every word; the script is not what was uploaded.
+- **Names:** plain (`<Game> img axe`). A name with a word a filter stops on is refused or worse.
+- **Slow and few:** a few seconds between uploads, never the same bytes twice, and only what the game uses.
+
+When a file is moderated:
+
+1. Stop every upload and tell the user exactly which asset and what Roblox said.
+2. Never upload it again, or a re-cut or anything like it. Make the thing again from a new brief, and look at it
+   first.
+3. Never upload from another account while one is suspended: that is itself a violation.
+4. An appeal is the account owner's, within 30 days, and it can be sent only once: the user decides it, after
+   looking at the file again.
 
 ## References
 
@@ -160,6 +197,7 @@ or a verified account.
 - [ ] Each new asset was seen working in a play: the model loads, the clip plays, the sound is heard, the picture
       shows. The output has no "doesn't have access permission".
 - [ ] Nothing was sent twice; every timeout was polled to its id.
+- [ ] Every picture was looked at and every sound listened to before it went up; nothing was moderated.
 - [ ] The upload counts (audio especially) and any refusal are in `PROGRESS.md`.
 
 ## Mistakes that already happened
@@ -175,3 +213,5 @@ or a verified account.
 | Three Meshy animals went up without their clips | their `clips.json` was missing, so the build made none | check the clips list before the model upload ([Models from Meshy](15-models-meshy.md)) |
 | Freshly uploaded models answered "Asset content representation is being generated" in Studio | Roblox prepares a new model for a while | wait, then load again; never upload again because of it |
 | Open Cloud answered "Unknown Error" to some uploads | a passing fault on Roblox's side | the uploaders send the same file again a few times with a pause, then stop |
+| The designer's account was suspended for three days for one picture: a red pool on a plain background, made for a horror island game | Roblox judges an upload alone ("excessive use of blood"), whatever the game's rating | no blood in any picture; every file looked at before it goes up; every upload stops at a refusal |
+| A voice file of 123 lines was removed under "Suicide and Self Harm", though no line was about it; a sister file with like lines passed | most likely an automatic check read pleas such as "let me die" and "this won't hurt for long" as wanting death | rewrite such lines; transcribe every voice file and read every word before it goes up; never re-cut a removed file |

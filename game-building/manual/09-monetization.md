@@ -11,7 +11,8 @@ them. The shop window itself is built from the kit ([10](10-gui-and-hud.md)); re
 
 1. **Every product and price is shown to the user before any is created.** Until their yes, every id is 0, the shop
    says SOON on each price, and no purchase window can open. Products are created only by the tool, which refuses any
-   other universe.
+   other universe. If the user says "make what the research supports and tell me after", take it with a ceiling
+   (about 15 items, inside the prices already used), then list every item and price (Fight for Animals).
 2. **No Robux window opens unless the player pressed a button with a price on it.** Never on a wall, a heavy item, a
    loss, a timer or a join. (Unbox An Animal opened one when a crate was too heavy: 8,327 windows in 7 days for 18
    sales, and 745 visits ended on closing one.)
@@ -22,17 +23,29 @@ them. The shop window itself is built from the kit ([10](10-gui-and-hud.md)); re
    Sell speed-ups, luck, slots, time and looks.
 5. **Odds are shown beside the price** of anything that changes a roll (one press away, an ODDS window), as
    percentages, before the purchase. Where Roblox restricts paid random items for the player
-   (`PolicyService:GetPolicyInfoForPlayerAsync(...).ArePaidRandomItemsRestricted`), those items are hidden.
+   (`PolicyService:GetPolicyInfoForPlayerAsync(...).ArePaidRandomItemsRestricted`), those items are hidden; an answer
+   that is missing or unknown counts as restricted (`~= false`). The fuller rule, from BreedASlime's research:
+   - a roll bought with a currency that Robux can buy counts as paid too;
+   - the odds sit behind a button that says ODDS (an (i) alone is not enough), add up to exactly 100%, and every
+     outcome gives something;
+   - a restricted player gets a plain, non-random way to the same value (pick 1 of 3 shown items is not random);
+   - a game pass is also sold in the Store on the game's page, outside the game, where the game cannot hide it: an
+     item that changes a roll is a developer product, or a pass the user marks Unlisted in the Creator Dashboard;
+   - luck bought for the whole server reaches restricted players' rolls too: decide with the user whether it skips
+     them.
 6. **Granted only in `ProcessReceipt`,** through the save module's one way to change a save, with the receipt's
    purchase id recorded in the same change (a receipt seen twice grants once). The save is written before
    `PurchaseGranted` is returned; if it can't be, return `NotProcessedYet` and Roblox sends it again.
 7. **Passes are Roblox's word.** Ask `UserOwnsGamePassAsync` at join (cached) and after a purchase window says one was
    bought (the screen's report only starts the asking). With free-trial passes, a permanent grant checks
-   `GetPassOwnershipAsync(...).Owned`.
+   `GetPassOwnershipAsync(...).Owned`. A pass that needs another pass is checked only inside the game; one bought in
+   the Store on the game's page skips the check, so owning it alone must still do something (BreedASlime).
 8. **Prices are read at run time** (regional pricing is on). The number in the product list is only what a product is
    created with.
 9. **Fair to kids:** no fake countdowns, no tricking a tap, no "last chance" that isn't. A real countdown (the Starter
-   Pack's three days) is fine.
+   Pack's three days) is fine, and so is a sale ribbon ("20% OFF", the old price struck through) for 7 days after a
+   real price cut. Never sell the last piece of a set (complete-the-set draws are against the law in Japan), and never
+   charge to trade.
 10. **Likes and favourites are never rewarded,** and nothing a player buys is announced to other servers.
 11. **No gambling and no simulated gambling.** Nothing is bet; a dice roll is a show over the server's roll.
 12. **Tested with a fake receipt, never a real prompt.** The creator owns every pass, so the owner's own save never
@@ -72,6 +85,21 @@ Roblox Premium members get +10% cash, free.
 | Cash packs | 29, 79, 199, 499, 999 | 10 min, 30 min, 2 h, 6 h, 12 h of the player's own income (so they never break the economy) |
 | Sixth Hamster | 199 | one more hamster and one more night ball (once) |
 | Looks-only trails and pop effects | 49 to 149 | in the list but hidden until their effects are built |
+
+**The shop's order** (an outside reviewer's, for Unbox An Animal): the cheap strong offer first, with the starter
+pack; then passes (owned ones at the end, still giftable); random crates; server luck; cash; boosts; a FREE "join the
+community" card last. A card for random items shows each prize's picture with its chance under it and an ODDS
+button, and sells x1, x3 (save 10%) and x10 (save 20%, BEST VALUE); what was bought opens on screen at once, rarest
+last, TAP TO SKIP, each rolled and saved in the receipt first. A mixed crate never makes the top rarity cheaper than
+its own crate. A bundle of passes is offered only to a player who owns none of them (Fight for Animals' MEGA PACK).
+A priced button needs no "are you sure": Roblox's purchase box already asks.
+
+**One offer at a time, in one place** (Unbox An Animal's plan, with BreedASlime's limits). One slot in a fixed HUD
+place shows an offer picked by what the player just did, for 25 to 60 s with a shrinking ring: NOT ENOUGH CASH shows
+the smallest cash pack that covers the gap; a full pen, a slot; right after a rebirth, 2x Cash; back after 30 minutes
+or more, the away pass. At most one new offer every 3 minutes, except one answering a press; never in the tutorial,
+an opening, a reveal or an open window; never a pass already owned. Offers follow progress, never what a player
+spent. Count `OfferShown` and `OfferBought` with the offer as a field, and drop the ones that don't earn.
 
 **Where offers sit:** where the feeling is. FAST LAPS at the wheel, luck beside the POP pad, Pen +4 on the BIGGER PEN
 sign, everything in one SHOP window (a HUD button). A boost running shows its minutes left over the cash counter.
@@ -167,8 +195,9 @@ say the cost before any that isn't free.
 
 | Way | Note |
 |---|---|
-| Subscription | one tier, at least 49 Robux a month; made by hand in the Creator Dashboard (Open Cloud can't) |
-| Rewarded video ads | need about 2,000 monthly visitors; a fixed reward |
+| Subscription | one tier, at least 49 Robux a month; made by hand in the Creator Dashboard (Open Cloud can't). Only one: stacked memberships drew boycotts. Ask its status at join, when it changes, 2 s after its window closes and every 15 minutes |
+| Rewarded video ads | need about 2,000 monthly visitors; a fixed reward, through `ProcessReceipt` on its own product that the game's shop refuses to sell; 3 a day; a player who leaves mid-ad gets it next visit; a day's ads give less than a day of the subscription |
+| Creator Rewards | Roblox pays for being a spender's first game of the day, so a welcome back and a streak at join help |
 | Private servers | for example 99 a month |
 | Price optimization | Roblox's own tests, once there are about 60,000 transactions a month |
 | Group join reward | allowed (never for a like or a favourite); the server checks membership when it is claimed, once per save |
@@ -179,7 +208,9 @@ say the cost before any that isn't free.
 
 At release ([20](20-testing-and-release.md)), in the Creator Dashboard's Maturity and Compliance questions: yes to
 **digital purchases**, and yes to **paid random items** if any product changes a roll (luck boosts, Server Luck,
-Weather in a Bottle). The odds must be printed in the game before purchase.
+Weather in a Bottle). The odds must be printed in the game before purchase. Paid random items alone raise the age
+rating in some countries (Fight for Animals' preview: Brazil 18 with them, 14 without; Australia Mature): tell the
+user when spins or luck for Robux are being decided.
 
 ## References
 
@@ -210,4 +241,5 @@ extras are its `docs/MONETIZATION.md`.
 | A comment inside a product entry broke the product tool, which reads the list line by line | One line per entry, no comment inside it |
 | The owner's own save always looked like a buyer's, because the creator owns every pass | Test with a fake receipt and a test switch, or a second account |
 | Moving a game to a community broke models uploaded by the owner's personal account | Upload as whoever owns the game from the start (`creator_group_id` in `config/roblox.json`) |
+| Unbox An Animal's cash packs stayed flagged "random" after cash stopped buying rolls, so restricted players saw no packs and the cash "+" opened nothing | Check the flags whenever what a currency buys changes; a "+" falls back to the top of the shop |
 | VIP's third perk was a die on the Daily Ball, and the Daily Ball was removed | When a feature goes, check every pass and product that touched it, and ask the user what replaces it |

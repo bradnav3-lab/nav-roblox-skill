@@ -301,6 +301,18 @@ The recipe Roll Up Animals' server and screens use (write it in the game's own c
 - In the field, clips play only on the 12 animals nearest the camera within 75 studs; the rest stand in rest pose
   (ask [17](17-world-and-maps.md) and the VFX part for the frame budget).
 
+- **A model reaches a screen before all its parts do** (with streaming on, or in a big model). Anything done to a
+  model as it arrives (hide another crew's boss, colour it, collect its parts) is done to each part as it arrives
+  too, through `DescendantAdded`: Fight for Animals hid a boss when its model came, missed its late parts, and the
+  boss flashed onto other crews' screens.
+- **Fetch what a reveal could show before it starts.** Fight for Animals asks for the area's animals at the start of
+  a fight, the likeliest first, and holds the rolled one the moment the roll arrives. A reveal still waiting holds on
+  a moment that can loop (the luck total throbbing), capped on the real clock (20 s there), never on the scene's.
+  Its first fallback cracked the egg again every 0.45 s for 12 s of scene time, which at Studio's 15 frames a second
+  ran a whole minute.
+- **Test the late path with a switch:** Workspace `SlowLoad` (seconds, read on the client) keeps every model "not
+  here yet" that long.
+
 The round-four play loaded all 89 animals and their looks, 617 models, in 3 seconds.
 
 ### Eggs and other props from another game
@@ -309,6 +321,15 @@ Roll Up Animals reused another of its designer's games' built eggs because the d
 script copied each egg's GLB and textures out of that game's folder (only read), and another uploaded them again as
 this game's models. Never copy that game's asset ids, and never write in its folder. A game without such a request
 builds its eggs and props as kit pieces ([17](17-world-and-maps.md)) or as a block spec here.
+
+**Props are joined like animals** (Rox World's rule for every model): each piece grows out of, or sinks into, the
+piece under it; nothing floats a hair above a surface or just rests on it, small pieces included. Details are centred
+by measuring, never by eye, and a script measures how deep each joint sinks before close-ups are rendered from all
+round. A tool held in the hand has its head in the swing's plane, turned about 30 degrees toward the camera so its
+shape reads from behind the player.
+
+A picture of a thing that exists as a model (an egg in a shop window) is a render of that model, not a painting, so
+the window and the world match exactly (Fight for Animals' eggs).
 
 ## References
 
@@ -352,6 +373,7 @@ All in [`../references/models/`](../references/models/README.md):
   height, the check's limit.
 - **The Sunroller's smooth dome was 5,700 triangles:** the shell became stepped tiers. Rounded boxes also cost fewer
   triangles than true balls (the Snowball Yak's coat).
+- **A piece left hidden in Blender came into Roblox at the origin** (BreedASlime): unhide every object before export.
 - **Clones put in by hand showed grey for a few seconds:** the game preloads; a test that clones by hand must wait too.
 - **Glow masks were built but never uploaded,** so the glowing marks never showed. Either upload the mask and set
   `SurfaceAppearance` emissive in Edit, or leave glow out of the spec.

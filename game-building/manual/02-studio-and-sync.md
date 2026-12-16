@@ -79,7 +79,9 @@ it with the MCP's `open_place` (its `file_path`). The art tools find it by its n
 `python3 tools/studio_mcp.py ...` reaches it with `STUDIO_LAB=1`. Try every new model, clip and effect there:
 load it, read its bones and size, play its clips, picture it. Only then install it in the real place. The lab is
 never published and never given ids. If the lab will not open, `READ_IN_PLACE=1` lets the animal tools read a model
-in the real place without ever parenting it ([Block animals](14-models-block.md)).
+in the real place without ever parenting it ([Block animals](14-models-block.md)). From the shell, a place file
+opens with `RobloxStudio -task EditFile -localPlaceFile <absolute path>` (inside the app bundle's `Contents/MacOS`);
+`open -a` only reaches Studio's home page.
 
 ### 4. Playtest
 
@@ -93,6 +95,12 @@ in the real place without ever parenting it ([Block animals](14-models-block.md)
     `HttpService:JSONDecode(qa:Invoke("<Module>", "<key>", ...)).v` gives that module's value, or calls it;
   - server: `ServerStorage.GAME_DataQA` (saves), `GAME_RobuxQA` (purchases and fake receipts), `GAME_AnalyticsQA`.
   (`new_game.sh` renames `GAME_` to your prefix.) Every bridge is made in Studio only.
+- **`execute_luau` sets the camera type back to what it was when the call began.** A call that runs past the end
+  of a scripted camera scene leaves the camera Scriptable, stuck. Never let one call span the end of a scene: release
+  the scene's hold from a `task.delay` in the game, and read the result in a later call.
+- **Roblox's own boxes act on the real account.** A test never presses Yes or No in the favourite box, the join
+  box of a community or a purchase box: stop the play to close one, and read it from `CoreGui` (Fight for Animals
+  read its favourite box from `AvatarEditorPromptsApp`). Purchases go through a fake receipt instead.
 - **Waits:** a call that waits much over a minute times out. Poll in short calls instead.
 - **The console:** read it after every play (`get_console_output`). A clip or sound that fails to load says nothing
   in a script: look for "doesn't have access permission" ([Uploads](03-uploads-open-cloud.md)).
@@ -185,4 +193,5 @@ Mac drops the network, and Team Create closes the place.
 | A frame-rate study read 15 frames a second | Studio was behind other windows and Roblox throttled it | never judge frame rate with Studio in the background |
 | A 1920-wide custom device still behaved as touch | a custom device is a phone unless `DeviceForm` is `Desktop`, and touch stays on once a phone size was used in that play | give `DeviceForm.Desktop` for computer sizes, or use the built-in `hd_1080` in a fresh play |
 | Saves could not be tried in Studio ("Studio access to APIs is not allowed"), and a DataStore call once answered 502 there | the place had no API access in Studio, and Studio's store calls fail now and then | use the stand-in store in Studio; prove saves live, before release |
+| Fight for Animals' win scene left the camera stuck after a test | one `execute_luau` call spanned the end of the scene, and the tool set the camera type back to Scriptable when it returned | release a scene's hold from a `task.delay` in the game; read it in a second call |
 | A model would not open in the lab, so its bones had to be read in the real place | the lab place failed to open that day | `READ_IN_PLACE=1` reads the copy without parenting it; nothing is left in the real place |

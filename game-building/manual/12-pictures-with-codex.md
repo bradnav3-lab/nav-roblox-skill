@@ -10,8 +10,9 @@ are [Uploads with Open Cloud](03-uploads-open-cloud.md).
 
 ## Rules (always)
 
-1. **2D pictures are Codex's job,** except the five textures drawn by `tools/gen_ui_textures.py`. Never draw a game
-   picture by hand or in another tool.
+1. **2D pictures are Codex's job,** except the five textures drawn by `tools/gen_ui_textures.py` and tiling
+   textures a script can draw exactly (water ripples, uploaded as `Image`). Never draw a game picture by hand or in
+   another tool.
 2. **Codex never draws a word, a letter or a digit.** A script sets every word and number (the kit at run time, or
    `tools/store_art_pack.py` and `tools/badge_art.py` for files). A ladder of upgrades reads by how many things are
    drawn (one bolt, two bolts, three), never by digits.
@@ -33,6 +34,10 @@ are [Uploads with Open Cloud](03-uploads-open-cloud.md).
 10. **Original work only.** No character, logo or style lifted from a film, show, game or brand. A reference
     picture from your user gives the *finish* (line weight, shading, colour), never the objects in it.
 11. **Store art and badges stay files** until your user says yes to each upload. See [Store art](13-store-art.md).
+12. **Nothing Roblox would moderate, even for a scary game.** No blood, red pools, stains, wounds, bodies or skulls,
+    and no dark blot on a plain background (it reads as a pool). Look at every picture before it is uploaded: one
+    picture of a red pool cost the designer's account a three-day suspension ([Uploads](03-uploads-open-cloud.md),
+    section 8).
 
 ## The look (default, a reference overrides it)
 

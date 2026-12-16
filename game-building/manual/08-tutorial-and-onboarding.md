@@ -102,6 +102,11 @@ visit home, then waits for the next. Once its window is open, the pointer stays 
 | Bigger Pen | cash for a bigger pen | TAP THE BIGGER PEN SIGN! | the sign |
 | Ball Bought | cash for the second ball | BUY A LUCKIER BALL!, then TAP THE PRICE TO BUY! | the BALLS shop's ring, then the price |
 
+After the firsts, BreedASlime plans a chain of quests: one line and one reward a step, each pointing at the next new
+thing, and more than 70% of players should reach the last step. A place testers never found gets a line that comes
+back on every visit until the player has stood there once (Unbox An Animal). Gifts, offers and HUD chips stay hidden
+until the tutorial is done; everything not yet taught is dimmed, not hidden.
+
 ### 4. The first-time lessons
 
 After the first minute, one at a time, at least 6 seconds apart, each once, at the moment it matters. A lesson whose
@@ -230,7 +235,8 @@ original is its `docs/TUTORIAL.md`.
 
 | What went wrong | The fix |
 |---|---|
-| Unbox An Animal lost 8% of new players before their first crate | The first action can't fail and comes in 3 seconds; the first reward inside 30 |
+| Unbox An Animal lost 8% of new players before their first crate: 1,374 visits ended waiting for the first crate to ride in, and 274 more never finished loading | The first action can't fail and comes in 3 seconds; the first reward inside 30. The first thing to take is already in the world when it loads, and the load is timed on a phone |
+| A player whose screen never reported in was stuck before the tutorial | The server starts the tutorial itself after 45 s (Unbox An Animal) |
 | Walking past the SELL shop with an empty backpack saved the sell lesson as learned | A lesson counts only when the player could act on it (here: with something to sell) |
 | The sell lesson took the full pen's moment, so the swap was never taught | Order matters: the swap first, then selling |
 | Long lines were hidden behind the top buttons on a 749-point-wide phone | Lines of about 22 letters (the backpack's 15), checked on the narrowest phone |

@@ -326,6 +326,13 @@ tools/lint.sh        # luau-lsp analyze (strict, with the Rojo sourcemap), selen
 Roblox's type definitions into `.lint/`. If luau-lsp says nothing at all, prove it runs: add a file with
 `local x: number = "a"`, see the error, and delete the file.
 
+**A storm test for what touches Robux or saves** (Unbox An Animal's way). A Lune script (`lune` is in `rokit.toml`)
+runs the real server modules, as they are, against a pretend Roblox that goes wrong on purpose: a store that fails
+before and after it writes, servers that crash or close, receipts late or twice, players who leave, lie or die. It
+runs a few hundred checks, then random storms, and prints one line (`EVERY PURCHASE IS ONE CRATE`). Run it after any
+change to those modules, and make it fail once on purpose to prove it can. It found the late-receipt bug in
+[05](05-saves-remotes-security.md) that no playtest showed.
+
 ### 9. The sample loop
 
 The starter runs as it is, so the first playtest shows the kit working before any game is written:
@@ -379,3 +386,5 @@ the `collect` and `upgrades` groups in `config/economy.json`; rewrite `tools/sim
 | `execute_luau` read a module's state and got a fresh copy, not the game's (its own `require` cache) | Read attributes and interface text, or go through the `GAME_Qa` bridge |
 | A RemoteEvent that only goes to screens queued requests fired at it until Roblox warned (step 20's server review) | `Remotes` gives every remote an empty `OnServerEvent` listener from the start, so stray requests are dropped |
 | A paid ball stayed on the field when paying it threw on a damaged save, and could be paid again (step 4's review) | The ball leaves before it is paid; `Data.update` marks the save to be written even when an edit fails part way; `mend()` rebuilds damaged fields |
+| Every fight in Fight for Animals was impossible to lose | Roblox's default `Health` script heals a player 1% a second, and nothing had switched it off. In any game where players take damage, remove it (an empty `Health` script in `StarterCharacterScripts`) or count it in |
+| Steal a Ride's places all went live with the baseplate over the map and the spawn at 0, 0, 0 | In a `*.project.json` a part's place is `"CFrame": [x, y, z, 1,0,0, 0,1,0, 0,0,1]`, never `"Position"`: Rojo writes Position into the file and Roblox ignores it |

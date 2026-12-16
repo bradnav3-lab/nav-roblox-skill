@@ -29,11 +29,19 @@ economy. Design targets come from the bible ([07](07-game-design.md)); Robux pri
 7. **A target passes within 15%** (`sim.tolerance = 0.15`) of the median of many seeded players (32 in both the
    starter and Roll Up Animals). A median, not a mean: one lucky player must not hide a slow loop.
 8. **Prices are set by the simulator, not by hand**, wherever there are many of them (Roll Up Animals'
-   `--solve`). A price set by hand is noted in the JSON with the reason.
+   `--solve`). A price set by hand is noted in the JSON with the reason. To make the game harder or easier, change
+   the target the solver reads (minutes to a rebirth, seconds a fight should last), never a number it wrote (Fight
+   for Animals: `lastSeconds`, never `damageScale`).
 9. **Robux prices are not in this file.** They are in `src/shared/Products.luau`, and only after the user's yes
    ([09](09-monetization.md)). What a pass does (its multiplier) is in the JSON.
 10. **Every change to a number is written down**: in the JSON's `_` note beside it, in the bible if the bible states
     it, and in `PROGRESS.md`.
+11. **After release, a new price never lands on a life already begun.** When Unbox An Animal stopped taking the
+    animals at rebirth, it raised the rebirth prices to keep the game as long; a life begun under the old rule plays
+    out at its old prices (the old table kept beside the new one, the save saying which rule its life began under).
+    Only the cash prices were solved again, so the median player still reached every milestone at the same minute;
+    odds, timers and Robux prices stayed as they were. Moving an item players own to another zone or rarity changes
+    what they earn too: say who gains and who loses before it ships.
 
 ## The look (default, a reference overrides it)
 
@@ -235,6 +243,22 @@ for it, and that a FULL ball pays about a minute of the pen. Put each such promi
 What the simulator does not model is written at its top (real players' mistakes, other players, a lag spike).
 Measure those live with analytics.
 
+Things a simulator gets wrong unless it is told:
+
+- **A purchase happens only at a payout.** A target that falls between two payouts can't be hit by tuning a price:
+  move the target or the payouts (Roll Up Animals).
+- **It must save for a rebirth the way a person does.** An upgrade priced close to the next rebirth made the median
+  player flip between buying orders, and the target jumped from run to run. Keep upgrades clearly cheaper than the
+  next rebirth, or model the choice.
+- **Other players take what they share.** Unbox An Animal added four rivals taking crates, and its third rebirth
+  moved from 17.2 to 22.5 minutes.
+- **Its speeds come from a test, not a guess.** A pace bot in Studio plays a fresh save's first half hour at walking
+  pace and logs each purchase and rebirth. Unbox An Animal's bot reached its first three rebirths at 3:37, 7:34 and
+  15:51; the simulator said 3.8, 9.2 and 17.2 minutes. Run it after any change to the early numbers.
+- **A late life still needs the small things.** Once the pen held the best animals, cheap crates were worthless:
+  only 3% of late runs found one worth carrying, against 11% before. Give each late life a reason for small loot to
+  matter again (Unbox An Animal).
+
 ## References
 
 - `starter/config/economy.json`, `starter/tools/gen_config.py`, `starter/tools/sim_economy.py`,
@@ -264,3 +288,4 @@ Measure those live with analytics.
 | Removing the ROLL FASTER sign took away a cash sink and the speed it gave (step 22a) | Speed came from Roll Power instead, with numbers set so the median player's speed stays within 2 of the old sign's at every mark, a check in the simulator |
 | The starter's first prices failed every target (first upgrade 0.39 min against 0.25, every upgrade 68 against 25) | The gaps between prices were reworked until the median landed inside 15% |
 | A zone placed just before a rebirth with its gate above that life's top Roll Power slipped past the rebirth and opened 15 to 20% late | Lower the gate under the life's peak; a few percent on a wall can move a zone by a whole life |
+| Fight for Animals' rebirth 5 asked for a Legendary animal. The simulated player got one at 193 minutes, not 130, and the solver priced the cash from that late arrival: $110B, out of reach for real players | An ask that waits on luck must arrive on time in the simulator before any price is solved from it. It became two Epics, and rebirth 5 dropped to $17B. Run the checks for every way to play too (Fight for Animals' `--power`: a player who fights with powers, not the swords the prices were solved for) |
