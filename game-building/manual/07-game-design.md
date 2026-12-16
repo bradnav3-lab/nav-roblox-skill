@@ -210,6 +210,9 @@ What to take from the hits, and what to leave:
   added 32 more, the "rare four" of each zone. More come with each update.
 - **Originality for creatures:** real animals or invented ones, never a character from anything; no plain dragon,
   unicorn, griffin or phoenix. Nothing taller than 45 studs in the pen.
+- **Nothing a player owns is taken away.** When Fight for Animals had too many top rarities, each zone kept a window
+  of four; the animals cut moved to a LIMITED tab of the index ("UPDATE 1"). Their owners keep them and what they
+  earn; they leave the eggs and the zone's counts.
 
 #### Luck and "1 IN N"
 
@@ -220,6 +223,8 @@ What to take from the hits, and what to leave:
 - **One "1 IN N" for the whole result** (size and mutation together), from the config, shown only when N is 2 or
   more.
 - **Pity:** a Big or better at least every 25 pops, a mutation at least every 60.
+- **Show what counts.** A luck card shows the total after its cap. BreedASlime shows pity as a meter that works as a
+  floor (a rarer roll is kept). Free luck (pity, mastery stars) is never sold, filled or skipped with Robux.
 
 | Size | Pays | Chance (one try) |
 |---|---|---|
@@ -256,6 +261,12 @@ What to take from the hits, and what to leave:
 - Roll Up Animals' zones and their walls: Sunny Farm (free), Savanna 8K, Jungle 350K, Frozen Peaks 7M, Desert 100M,
   Dino Valley 2B, Storybook Woods 30B, Volcano 500B. Inside a zone, each animal size has its own wall.
 - Plan two more as COMING SOON on the board: they promise the next update.
+- **Say how hard a zone is, and never gate it twice.** Fight for Animals put a sign in every area: a tick (ready), a
+  warning (really hard) or a cross (nearly impossible), from the player's stat against the area's recommendation,
+  with the meaning in words. A rebirth sends the player home: their stat is gone, and the zone they stand in could
+  now flatten them.
+- **A no explains itself where it happens:** a red outline on the thing, a short line naming what is missing ("NEEDS
+  PICK POWER 3"), never a silent no (Rox World).
 
 #### Live moments (something is always about to happen)
 
@@ -270,6 +281,15 @@ What to take from the hits, and what to leave:
 A **prize** (an alpha, a visitor, a leader) glows while you carry it, slows you 15%, and a ball as big or bigger can
 ram it loose. It is yours when it's home.
 
+**Moments on a clock need nobody.** An event the owner starts needs the owner online. BreedASlime plans its own on
+a UTC clock instead: a featured day each month (x10 luck for 3 hours) and a weekly storm at a fixed hour (a free drop
+to everyone online every 30 s for 15 minutes; a missed drop is missed). Times are shown in the player's own clock
+(`DateTime:FormatLocalTime`), a HUD chip counts down from the day before, and a Studio switch starts one.
+
+**Most players join after a moment began.** Try a late joiner for every server-wide switch: Unbox An Animal's snow
+was built before the fences were drawn, and most players saw bare pens. A big moment is not replayed for someone who
+joined more than about 20 s after it started; they get the after state (Roll Up Animals).
+
 #### Other players
 
 - **Slapstick for everybody, robbery only for prizes.** A much bigger ball rolls up a smaller rider for 2.5 seconds,
@@ -278,6 +298,14 @@ ram it loose. It is yours when it's home.
 - **Safe places:** the chute, the cannon's flight, the plots, a new player's first 5 minutes; 3 seconds immune after
   a fling.
 - **Team up:** two friends ride one ball (Team Ball): one size past the better limit, and each rider gets a full pop.
+- **A shared win pays everyone in it,** each with their own roll, whoever's hits landed. Decide the winners after the
+  last blow is counted: Fight for Animals decided inside the blow, so a boss beaten in one hit paid nobody, and a
+  crewmate of a strong friend got nothing. Put a shared target back for everyone else at once.
+- **New players can't be robbed.** In Unbox An Animal a new player's low-rarity crates cannot be taken for their first
+  5 minutes; a soft boop and a shield flash tell both players why. While one player's purchase window is open at a
+  shared spot, everyone else sees BEING BOUGHT.
+- **No farming one opponent.** BreedASlime counts a battle only when it is played to the end, and pays 100%, 50%,
+  25%, then nothing for the same opponent within a day.
 - **The server decides every touch.** Only a ball on the ground, not flagged as too fast, may catch, hold, ram or be
   paid.
 
@@ -286,7 +314,8 @@ ram it loose. It is yours when it's home.
 The new animal goes into your hands, not straight into the pen. Only a placed animal earns. Small ones are held
 overhead on one hand, big ones in both, always at their pen size. Tap the pen's floor to place it; a full pen says
 YOUR PEN IS FULL! and a tap on a placed animal swaps. Unplaced animals wait in a backpack (100), the newest three on
-a hotbar; selling happens only at a SELL shop in the lobby, never from a menu.
+a hotbar; selling happens only at a SELL shop in the lobby, never from a menu. A carry limit is what makes "go back
+and sell" a choice: when it is full, say FULL! and pulse the way back (Mine A Diamond).
 
 ### 5. Coming back
 
@@ -298,7 +327,7 @@ and the collection wiped at rebirth. So plan these before the build:
 |---|---|
 | Work while away | hamsters (at rebirths 1, 2, 4, 6, 8) roll night balls: one each, the first after 2 hours, then one an hour; cash while away at half income for up to 8 hours |
 | The welcome back | a board at the plot: "WHILE YOU ARE AWAY: 2 NIGHT BALLS, UP TO $1.2M, TOMORROW: NEW QUESTS"; several pops in a row on return; a welcome-back ball after 24 hours |
-| Playtime gifts | at 1, 3, 5, 10, 15, 20, 30, 40, 50 and 60 minutes of a day's play; the 60-minute one is the best |
+| Playtime gifts | at 1, 3, 5, 10, 15, 20, 30, 40, 50 and 60 minutes of a day's play, added up across visits; the 60-minute one is the best; the day is the player's own (midnight where they are) |
 | Quests | 3 a day |
 | The index | +5% cash for each finished page; a RARE page; the rare four on each zone's page |
 | Leaderboards | 4 (rebirths, cash a second, biggest ball, rarest "1 IN N"), top 10, read every 2 minutes; the owner never on them |
@@ -308,6 +337,13 @@ and the collection wiped at rebirth. So plan these before the build:
 | Notifications | opt-in, after the first rebirth, one a day at most, never fake urgency |
 | Live events | the owner starts them from an admin panel; one saved record every server reads every 15 seconds; no broadcast |
 | Updates | weekly, with the owner live in a server for a while |
+
+A number promised to players is never changed once they have seen it, and none is kept back for anybody: Unbox An
+Animal's OG tag is for the first 500, ever, first come first served.
+
+**Show what waits before they leave.** About ten minutes in, and on the pause menu, show the cash that builds while
+away and tomorrow's reward: Unbox An Animal kept 8 hours of offline cash and never said so. A daily reward that
+starts at Common is worthless after ten minutes; it grows with rebirths and shows a streak.
 
 Round three of the reference build removed the Daily Ball (the designer: *"get rid of daily ball ... don't need two
 gift buttons"*). One gift button, playtime gifts, is enough.
@@ -332,6 +368,25 @@ animation part: [`../../vfx-sfx-animation/SKILL.md`](../../vfx-sfx-animation/SKI
 - **The camera shakes for four things only:** a kick, a size-up, a pop, the cannon. Settings can turn shake off;
   phones also buzz ([11](11-settings-keys-haptics.md)).
 - **Losing is funny, short and public,** never costly.
+
+**A win as one scene** (Fight for Animals, after a boss falls; its effects and sounds are made in the VFX part):
+
+| Act | What the player sees |
+|---|---|
+| the knockout | the boss falls, K.O.!, the win's cash and stat (1.55 s) |
+| the luck | the screen darkens; the dice land one by one, each popping its ×N, while the LUCK banner multiplies (about 5 s) |
+| the poof | the beaten boss goes white and bursts away (0.5 s) |
+| the egg | the rolled rarity's egg pops up where the boss lay, with its odds over it and its name under it |
+| the growth | one growth for each size step of the animal inside: a shake, a swell, the size's word flies in (BIG! HUGE!! COLOSSAL!!!), the odds count up, the camera falls back; the biggest nearly fills the area |
+| the hatch | three quick cracks, then it breaks open; a rare one first takes the camera into the crack |
+| the animal | its name typed out, NEW! the first time, its odds and what it earns, then a mutated one turns into its look in front of you |
+| the end | it hops over the player's head, the camera goes home, the HUD comes back |
+
+A Common took 9.8 s and the rarest 19 s (it was 40, cut on the designer's word: "fast and constantly"). A fountain of
+confetti runs from the egg's pop to the end, thicker for each rarity, size and mutation; the Effects setting thins it
+and a phone gets 60%. The first two scenes play whole; after that a corner line says a tap skips it. The scene is one
+director whose act lengths are numbers at its top, and it writes when each act began into an attribute ("luck@0.00
+poof@5.16 egg@5.70 ...") so a test reads the timing instead of guessing it.
 
 ### 7. Pacing and what is measured
 
@@ -360,6 +415,40 @@ Players, Stampede. Every cash change names its source; the pen's income is summe
 SessionEnd event says where the player was and what stood between them and the next rebirth, in plain words (a comma
 and a slash once blanked a field). The code lives in one module, `src/server/Game/Systems/Analytics.luau`.
 
+**Analytics never stops the game.** Every call is in `pcall`, and a module that fails to load is swapped for one
+that does nothing. A server may send 120 events a minute plus 20 for each player: funnel steps and SessionEnd go
+first, the rest only while half of that room is left (Unbox An Animal). What Roblox does with them:
+
+- A funnel step counts once per player, and a later step fills in the ones before it, so a skipped step reads as
+  done: send a skip as its own event (Fight for Animals).
+- A field with more than 8,000 combinations of values is lumped into "Other": keep each field to a short fixed list.
+- A retired event name still counts toward the 100.
+- Charts show published play only, about a day later. Don't send what Roblox already shows: sessions, daily players,
+  day 1, 7 and 30 retention, Robux by product.
+- The most useful SessionEnd field is what the player did in their last two minutes ("In a cutscene", "Nothing for
+  2 min"). Read it in Creator Hub's Explore, through the browser pane: SessionEnd, Count, split by that field. After
+  fixing a field, look a day later to see that its values arrive.
+- For the economy, every change to a save is counted and each system only names why; an unnamed change shows as
+  "Other", which flags a new system that forgot.
+
+A leaderboard tie goes to whoever got there first: store `n * 1e10 + (1e10 - 1 - t)` (t the time it was reached).
+
+**Is it addictive? Steal a Ride's audit.** Before release, a fresh reviewer (an agent that did not build the game)
+fills in three tables, each line with its evidence (a simulator run, a log, a test, or the user's word):
+
+- **The hooks:** each must exist, work and feel good. Something new every 2 to 3 minutes for the first 20; numbers
+  floating all the time; wealth you can see in the world; other players' bases and prizes in view; a slow reveal
+  with fake-outs; mutations tied to weather; two or three push-your-luck choices; a funny failure; a moment you want
+  to film; a giant everyone can see; rebirth that makes the next run faster; a stat you grind on a machine with a
+  named goal on every gate; timed server events; come-back timers; a collection; leaderboards; pity; a one-minute
+  loop with 30 hours of goals; three goals always on screen.
+- **Feel**, graded 1 to 5, every line 4 or more: every press has a sound and a motion; a common reward satisfies and
+  a rare one gives chills; failure is funny; the phone screen reads well; the next action is plain within 3 seconds
+  from anywhere.
+- **Against two or three hits of the genre**, row by row: time to the first reward, loop length, greed choices,
+  timed come-back hooks, the spectacle, being seen by others. A lost row is fixed, then the audit runs again until
+  the reviewer says they would keep playing.
+
 ### 8. Writing the bible
 
 Start from `../templates/BIBLE.template.md`. It begins from the game-ideas brief and says which brief heading feeds
@@ -368,7 +457,7 @@ which section; with no brief, start from the user's own words, quoted at the top
 | # | Section | What it holds |
 |---|---|---|
 | 1 | The game in one line | the one line, the kid's sentence, players a server, run length, hours to the end |
-| 2 | Where it comes from | the hits compared, what is ours, what we keep, stay away |
+| 2 | Where it comes from | the hits compared, what is ours, what we keep, stay away; for a game about a real activity (fishing, mining), what the real thing is like, each finding matched to a feature in a table (the tuna fishing game's research) |
 | 3 | The core loop | the diagram, each part's job, the short, middle and long goals |
 | 4 | The world | the zones table, the plot, the lobby, what can be run through |
 | 5 | Systems | one subsection each: the ball or tool, the stat, the walls, the reveal, luck, rarities, sizes, mutations, the pen, alphas, live moments, other players, coming back, rebirth, shops |
@@ -445,3 +534,5 @@ works, with sources), `docs/FOR_THE_USER.md` (the Robux and badge lists), `docs/
 | Several rare animals hatching at once glitched together | One by one: the rarest gets the dice and the full show, each other rare one hatches after it from its own egg |
 | The designer saw the stampede lag (in Studio) | Round four: everything loaded before it is shown, models pooled, far ones simple; judged in a live-like test, not only in Studio ([17](17-world-and-maps.md)) |
 | Unbox's analytics ran past Roblox's limit of 100 event names | Ten funnels, fixed names, never a number or a rarity in a name |
+| Fight for Animals' playtime gifts started over in the middle of an evening's play, and leaving lost the minutes. The day was Roblox's UTC day, which turns over in the afternoon in America, and the minutes were saved only now and then | The day is the player's own (the screen sends its clock's offset); every save write holds the minutes played to the second; a clock set forward brings tomorrow's gifts once, never a day's twice. Test a leave with a real stop and Play |
+| Fight for Animals' mutated animals stood still for eight seconds at the end of the win scene | The scene waited on a flag that only stopping the transform set; a scene waits on its own clock (a second and a half of the transform), never on a flag another module may never set |

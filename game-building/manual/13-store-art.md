@@ -106,7 +106,7 @@ Roblox allows up to 10 thumbnails on a game's page.
 |---|---|
 | `style_game.png` | your user's reference thumbnails on one sheet (style only). Leave it out if there are none: the prompt describes the style in words |
 | `player_roblox.png` | Roblox's real default avatar, front and three-quarter, faces A and D |
-| `game.png` | a real screenshot of the core action |
+| `game.png` | a real screenshot of the core action. Off Cliffs gave Codex four Studio screenshots of its world as backgrounds and reference, so the art's world is the game's |
 | one sheet per group of models | e.g. `herd.png`, `alphas.png`, `rares.png`, `balls_wheels.png`: renders of your own models |
 
 Name them in `REF_FILES` at the top of `tools/codex_thumbnails.py`. A missing file is skipped.
@@ -119,7 +119,9 @@ of. Then write `ITEMS` in `tools/codex_thumbnails.py`: one `(id, brief)` per pic
 says, in order: the idea in capitals, the ground and sky, what is left, middle and right (each model named by its
 reference sheet), the player's face (A or D), the marks, and **the empty corner**. Write five to ten, each a
 different reason to click (a chase, growth, a lucky prize, training, a rare one, a mystery); thumbnails that look
-alike teach a test nothing.
+alike teach a test nothing. Off Cliffs gave each picture two colours that fight, a different pair each, and one
+card a warm golden-hour sky so it stood apart on a page of blue cards; a first-person idea ("your toes on the edge")
+puts the viewer inside the moment.
 
 ### 3. Draw
 
@@ -193,6 +195,39 @@ folder has no tool that uploads or switches on store art. Then, to test:
 - Rough yardsticks from developers' posts, not Roblox: ad click rates of 1% to 3%; Home qualified play-through of
   about 2% typical and about 3.6% for top games. Use them only to tell "normal" from "something is wrong".
 - **Refresh with every update:** a new creature or event gets its own thumbnail.
+- **Rounds, after the first test** (Off Cliffs): start with five different ideas; keep the winner and replace the two
+  weakest with untried ones; try changes to an idea only once it has won, one change at a time.
+- **Roblox doesn't test icons.** Make about five, start with the one that reads best at 75 px, swap it after a few
+  weeks and compare plays a day before and after (Off Cliffs, Fight for Animals). Fight for Animals' crew of five
+  avatars became specks at 75 px.
+
+### 7. Videos: the page video and short clips
+
+**Shoot it, don't screen-capture a busy desktop.** Off Cliffs' short (1080 × 1920, 60 frames a second) was one
+real-time take:
+
+1. A Studio-only film mode, switched on by a Workspace switch, hides every ScreenGui and CoreGui, the pointer, name
+   tags, signs and prompts, sets the cameras, and puts everything back when it ends.
+2. Studio in front (behind another window it draws 15 frames a second), the test save noted first.
+3. `ffmpeg -f avfoundation -framerate 60 -capture_cursor 0 -i "Capture screen 0:none"` with a hardware H.264
+   encoder at a high bitrate, then the take.
+4. A tall frame from a wide screen: roll the camera 90 degrees with the field of view to match, then turn it back
+   in the cut (`transpose`).
+5. The game draws about 59.8 frames a second and the recorder takes 60, so drop every frame that is the same as the
+   one before while everything else moves.
+6. Put the test save back and stop Play: playtests use the live save.
+
+A stills tool that freezes the film at chosen seconds checks every camera without recording. The fall was timed to
+the reference by its length, never sped up or slowed down. The sound is only the game's own, mixed quiet (about
+-26 LUFS, no music) so a trend's sound sits on top. A reference clip is downloaded once to measure, then never kept
+or posted again.
+
+**The video on the game's page** (Fight for Animals' plan, from its research; check Roblox's current limits first):
+16:9 up to 1920 × 1080, about 30 s, a few uploads a month, under 100 MB, put up through Creator Hub on the user's
+yes. Step the effects one sixtieth of a second at a time and capture each frame, so nothing lags. The biggest hit
+lands on the music's biggest beat in the first 3 s, every cut sits on a beat, then the rarest reveal, then the name.
+Only the game's own made sounds: a licensed library song is licensed for use inside experiences, not in a video.
+About -13 LUFS, true peak -0.3 dB. Hits staged with numbers set by hand are said to be staged.
 
 ## References
 
@@ -210,7 +245,7 @@ In `references/gui/` (see its `README.md`):
 - [ ] No letter or digit drawn by Codex; every word set by script and every number read from the config.
 - [ ] The player is the real default avatar in every picture.
 - [ ] Nothing that matters in the bottom-left, the top 80 or the bottom 180 px of the drawing.
-- [ ] Looked at on the dark and light sheets at card size, and the icon at 150 px.
+- [ ] Looked at on the dark and light sheets at card size, and the icon at 150 px and 75 px.
 - [ ] Two tries at most each; raws and prompts kept.
 - [ ] Nothing uploaded or switched on; your user has the files and the question.
 

@@ -97,6 +97,20 @@ any change they make into the game's `CLAUDE.md`.
 - **Model and effort:** the reference build ran its main session at the highest effort, and build sessions at high,
   with the hardest steps (the economy, the loop, saves, the tutorial) at the highest. A step that fails its check
   twice runs again one level higher.
+- **Two at once, by track** (Rox World's way, when the user wants it faster): the code track (`src/`, config,
+  Studio, uploads) is one session at a time; a model track (Blender models and clips) may run beside it, touching
+  only its own folders under `art/`. The model track never opens Studio and never uploads: the code track's step
+  that brings a model in uploads it. Both add their `PROGRESS.md` lines with an edit, never by rewriting the file.
+- **No time estimates.** Never tell the user how long a build or a step will take (the designer's standing wish);
+  say what is done and what is next.
+- **Ask ahead, stop cleanly** (Rox World): ask an open question a few steps before the step that needs it, so the
+  build never waits on the user. When the user says "stop after X", finish and check the steps already running,
+  then hold. A choice the user turned down stays one switch away, so going back costs nothing. Keep a list of the
+  names already used (zones, items, sounds) and check it before naming anything.
+- **No Studio yet** (BreedASlime's way, when the account or Studio isn't ready): build and test what can be run
+  locally (the config check, Lune tests, lint, the simulator, a Rojo build), mark each file written that way
+  "written offline: type-checked, never run", keep a list of what waits to upload, and let the tools refuse while
+  ids are 0. Then one ordered day brings it all into Studio, starting with a first-playtest checklist.
 - **The user tries the game when the build is done.** Their notes come back as a message. Each message becomes a
   round: write their words into `CLAUDE.md` first, ask only what can't be read from their words, cut the round into
   steps, and run them the same way.

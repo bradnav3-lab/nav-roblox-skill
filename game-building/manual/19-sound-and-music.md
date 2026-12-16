@@ -30,6 +30,10 @@ move sounds for powers, attacks and bosses are in [`../../vfx-sfx-animation/SKIL
    crate) plays with no music under it.
 9. **Listen before calling it done.** Levels on paper are not enough: a person (your user, if no one else) hears the
    loop once with the game's music on.
+10. **A voice file is heard, or transcribed and read word by word, before it goes up.** Roblox's checks read the
+    words, in character or not. No swearing, and no line that wishes for, accepts or chooses death: a file of
+    pleas like "let me die" was removed under "Suicide and Self Harm" ([Uploads](03-uploads-open-cloud.md),
+    section 8). A voice is designed as an original, never cloned from a real person.
 
 ## The look (default, a reference overrides it)
 
@@ -53,6 +57,12 @@ Roll Up Animals' sound, the default for a bright toy game:
   whole run, louder during FEVER (1.35 times); during a stampede its own drum song with the herd's rumble under it;
   **nothing** from the ball landing through the dice and the hatch, then the lobby song fades back. Songs crossfade
   over 1.2 s, cut in 0.3 s for a reveal, and a song left pauses where it was.
+- **How big games play music** (Unbox An Animal's research): several songs for the plain moments, shuffled, each
+  played twice through before the next; a song of its own for each tense moment (carrying a prize, a chase, an
+  event); the same song ducked under a reveal or an announcer, and muffled (a low-pass) while a window is open or the
+  player is knocked down.
+- **Tonal sounds share one scale.** BreedASlime retunes every reward ting to G major pentatonic, so any two played
+  together agree; a generator will not hit a pitch when asked.
 - **When silence is better:** under a reveal (the dice, the egg cracking, the hatch), whose own sounds and the "1 IN
   N" carry it; and for the moment between landing and the reveal. A sting (a mutation, a rarity) plays over the
   song instead of a second song.
@@ -194,7 +204,8 @@ from `from` to `to` of its pack.
 - **A made song** (the original route): one ElevenLabs music take, instrumental, written like an effect's prompt
   ("Bouncy upbeat cartoon game music, playful marimba and plucked strings over a light bouncy drum groove, cheerful and
   catchy, steady medium-fast tempo, instrumental, loops evenly with no ending"). 30 to 60 seconds is enough, since
-  `level.py` finds its loop: about 225 to 450 credits a song. A fever song can be 15 seconds (about 112).
+  `level.py` finds its loop: about 225 to 450 credits a song. A fever song can be 15 seconds (about 112). Check
+  each "instrumental" take with a transcription: it must have no words.
 - Never a song from another game, a film or a chart, and never a copy of a known tune "in the style of".
 
 ## References

@@ -302,6 +302,8 @@ Copy `references/world/code/WorldKit.luau` into `src/shared/`. Write the builder
 - **`StreamingEnabled` on** (the reference game: on, target radius 1024; it lives only in the place's `Workspace`
   properties, so set it there). The hill is about 2,900 studs long, so far zones stream out; any client code that
   needs a world part must wait for it, and per-player signs are cloned from `ReplicatedStorage`, which never streams.
+  Client code that collects parts (gates, rings, signs) listens to `DescendantAdded` for as long as it runs, never
+  one scan at start: Mine A Diamond's barrier that streamed in late stayed shut for good.
 - **Measure triangles** with `Stats.SceneTriangleCount` (and `SceneDrawcallCount`) in a playtest at 844 x 390, with
   animals taken out, from: spawn, a plot, the lobby from a plot, each field looking forward, toward a wall, and down the
   hill. Or sum each on-screen kit model's `Tris` attribute within 1,100 studs plus 12 per plain part (an upper bound).
@@ -323,6 +325,14 @@ Copy `references/world/code/WorldKit.luau` into `src/shared/`. Write the builder
   frame instead of 650, the herd's code 2.4 to 3.1 ms a frame.
 - **Frame rate is judged only with Studio in front.** Behind other windows Studio throttles to 15 fps and every reading
   is wrong. The real 60 fps check is a play on a phone ([20](20-testing-and-release.md)).
+
+- **The world's edges.** Set `Workspace.FallenPartsDestroyHeight` far below the deepest pit, or players and parts
+  down there are deleted (Mine A Diamond's dig shaft). Keep the world within about 20,000 to 40,000 studs of the
+  origin: far out, positions start to jitter (Rox World). Look at the horizon from the highest place a player
+  reaches: Off Cliffs' far sea showed its square edge 1,280 studs out from the top ledges. After every change to the
+  map, walk the edge and try to jump out (BreedASlime).
+- **A gate between areas** (Mine A Diamond): an unseen collider that each player's own screen switches off once they
+  qualify, a server check of where the player is behind it, and two posts with caution tape (never a bar on top).
 
 ### 7. Check the flights and the camera
 

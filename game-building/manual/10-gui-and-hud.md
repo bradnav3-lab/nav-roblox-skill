@@ -270,7 +270,8 @@ B or by any window opening. See `references/gui/backpack-desktop.jpg`.
 ### The order of work
 
 1. **A sample sheet first:** one bar, one square, one window, one tile, one pill, in two families, at 844 × 390 and
-   1920 × 1080. Show it to your user before building more.
+   1920 × 1080. Show it to your user before building more. Off Cliffs showed its sheet in Studio over the real game
+   view, each open choice as two or three versions side by side for the user to pick.
 2. **The kit** is already in `starter/`. Change its constants (families, canvas, font) only if a reference demands
    it, and only there.
 3. **The HUD** (it shows in every picture of the game).
@@ -464,3 +465,16 @@ Pictures in `references/gui/` (its `README.md` says what to look at in each):
 | "NumberSequence: all keypoints must be ordered by time" | a gradient fill at 100% put two keypoints at the same time | the fill is held under 99.8% |
 | An unfound rare said "???" and its "how to get it" was cut off | placeholder text; a short note box | it shows its rarity, as on WORLD; shorter words, a taller note |
 | The frame rate read 15 fps in a check | Studio was behind other windows, and Roblox throttles a background window to 15 | never judge frame rate while Studio isn't in front |
+| Fight for Animals' windows were too small on a phone until the first fight, and its power reel stopped on Meteor but gave Tide | the first layer the kit made was switched off and still 800 × 600, and every window took its limit from it; the reel worked a tile's place out from an `AbsoluteSize` divided by `UIKit.scale()`, the scale of another layer | nothing is measured from a layer that is off (the starter's `UIKit` fits it as its like that is on); count places in the frame's own pixels; spin a reel at a phone size and check it rests on what the server gave |
+| A shaking button's words and picture spilled out of it (Roll Up Animals, Unbox An Animal) | Roblox does not clip inside a rotated frame | shake by position, and rotate only a leaf (the icon) |
+| Shrink-to-fit words came out too big on a small phone (the tuna fishing game, Unbox An Animal) | a `UITextSizeConstraint`'s size cap ignores `UIScale` | the cap is the design size times the canvas's scale, set again when the scale changes; the kit does this, and words made outside it must too |
+| A purchase's celebration played under Roblox's "Purchase completed" box (Unbox An Animal) | the box stays up for a few seconds after the receipt | effects after a purchase wait for the box to close, 12 s at most |
+| Words pinned over a 3D thing sat a notch off on phones (Unbox An Animal) | `WorldToViewportPoint` ignores the top inset | place it at `WorldToScreenPoint` minus the layer's `AbsolutePosition` |
+| Fight for Animals' DEV button sat on the jump button, and its fight buttons touched on a phone | extras were placed by hand, and the kit's outline is drawn outside each cell | extras follow the safe places too; leave the outline's width between cells |
+| A window's pictures stayed solid while the window faded (BreedASlime) | a picture follows `ImageTransparency`, not `BackgroundTransparency` | fade pictures and words through one helper |
+| A button's pop-in and its press fought, and it ended the wrong size (BreedASlime) | both tweened one `UIScale` | one `UIScale` for each job |
+| A texture laid over a panel washed out its words (BreedASlime) | the texture had a higher ZIndex than its siblings | a texture layer sits at ZIndex 0, under the content |
+| Closed windows kept their rays and pulses running (BreedASlime) | the loops started when the window was built at join | a closed window parks its idle loops and starts them when it opens |
+| Some outlines stopped drawing in a busy scene (BreedASlime) | Roblox draws at most 31 `Highlight`s at once, and none inside a ViewportFrame | keep 24 or fewer; outline a ViewportFrame's model another way |
+| Labels over the world ended about 30% smaller than in the first build (Roll Up Animals) | the first ones were sized for a computer | start in-world labels smaller and judge them at 844 × 390 |
+| An index "page done" card gave a reveal away (Roll Up Animals) | the card came the moment the animal was rolled | a card about a result waits until its reveal has finished |

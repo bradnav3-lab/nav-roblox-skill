@@ -33,7 +33,11 @@ starter: `starter/src/server/Game/Systems/Data.luau`, `Actions.luau` and `Robux.
    bounds). A save from a newer version is never written by an older server: the lock is let go and the player is
    asked to rejoin.
 9. **The DataStore's name is the game's own** (`STORE_NAME = "<Project>_Save_1"`) and never changes once the game
-   is live: a new name is an empty store, and every player starts again.
+   is live: a new name is an empty store, and every player starts again. A store belongs to one experience: if
+   anything should ever carry into a later game, both must be places of the same experience, decided before launch.
+   A save holds no names and no chat. When Roblox passes on a player's request to be forgotten, deleting their data
+   is the game's job: register the key templates (`p_{UserId}`, and the test profiles' `prof_{UserId}`) under the
+   game's Right to Erasure settings in Creator Hub so Roblox does it (the island horror game's way).
 
 **Requests (remotes)**
 
@@ -43,7 +47,10 @@ starter: `starter/src/server/Game/Systems/Data.luau`, `Actions.luau` and `Robux.
 11. **Every request is rate-limited twice:** its kind's own bucket (default 4 a second, burst 8) and the player's
     bucket for everything (30 a second, burst 60). A request over either is dropped before any system sees it.
 12. **Every field is checked:** its type, that a number is whole and not NaN or infinite, its range, a string's
-    length and that it is one of a known set. A malformed request is dropped without an answer.
+    length, that a string is whole UTF-8 (`utf8.len` is not nil), and that it is one of a known set. A malformed
+    request is dropped without an answer. One value the DataStore refuses makes every later save of that player
+    fail, so a player who could plant one could undo their losses (Unbox An Animal): `mend()` also scrubs the whole
+    save before each write.
 13. **The client never sends an amount.** It sends what the player chose (which item, which slot, which animal), and
     the server works out the price, the pay and the result from the config and the save. A field called `amount`,
     `price`, `worth` or `cash` from a screen is ignored.
@@ -118,7 +125,8 @@ server, whose copy is newer.
 3. Bound it in `mend()` (a number clamped, a list trimmed, a string's length capped). `mend` already fills any field
    that is missing or of the wrong type from `fresh()`.
 4. Only if an old field **changes meaning** (a rename, a new unit): add a step to `MIGRATIONS` and bump
-   `Data.VERSION`. Never edit a step that has shipped; add the next one.
+   `Data.VERSION`. Never edit a step that has shipped; add the next one. Never change what a saved id means once
+   the game is live (an animal, an item, a rarity): add a new id instead.
 
 ```lua
 -- version 2 renames "gold" to "cash":
@@ -130,6 +138,15 @@ local MIGRATIONS: { [number]: (any) -> () } = {
 }
 Data.VERSION = 2
 ```
+
+**A timer is a timestamp.** Save when a thing is done (`doneAt = os.time() + seconds`), and for income the time it
+was last collected and its rate; work out what is owed when someone asks. Nothing ticks on the server for each
+object, and offline time comes out right by itself (BreedASlime).
+
+**Test the biggest save a player can reach.** Build it in a test (every item, every index page, the longest lists)
+and fail it far below Roblox's 4 MB for one entry: BreedASlime's measured about 176 KB, and its test fails above
+410 KB. A world players can edit outgrows one entry: compress it and split it across keys, planned before the
+first save (Rox World).
 
 ### 3. A request, checked
 
@@ -174,7 +191,13 @@ For a list, cap its count before looping over it. For a player named in a reques
 | "1 IN N" | from the config's derived table, never typed ([06](06-economy-and-numbers.md)) |
 | touches | the server's own reading of positions and distances (`(a - b).Magnitude <= reach`), never a "I touched it" from a screen |
 | ownership | who holds an item is a field the server sets; a request to use, sell or place it names its id, and the server checks it is theirs |
-| movement | Roll Up Animals read every rider's position on the server each frame and flagged a speed or height no honest player can reach; a flagged player could not catch, hold or be paid for that second. A 194-stud teleport was flagged and caught nothing; a lag spike raises the same flag, so a flag costs a second, never a run |
+| a reveal | the result never reaches a screen before its show: the screen's copy of the save shows an unopened egg as a stub, with no animal, size or mutation in it (BreedASlime) |
+| a show the prize waits for | when the server waits for the screen to say a show is over, it bounds that both ways: a "done" before the show's shortest length is not believed, and after the longest the server carries on alone (Fight for Animals: 6 s and 80 s) |
+| "buy the next level" | the request carries `at`, the level the sign showed; the server refuses with `changed` when the next level is another, so a double tap or lag never buys two (Unbox An Animal) |
+| a once-only claim | a daily gift or an event present writes its claim mark before the grant, and takes it off if the grant throws: never given twice, never lost (Unbox An Animal) |
+| a numbered tag ("first 500") | one `UpdateAsync` ledger hands out the numbers and keeps each player's own, so a crash or a wiped save gets the same number back; bump its key before launch so testing used none (Unbox An Animal's OG tag) |
+| trading, if the game has it | items only, never cash; any change takes both players' "ready" off, then a 5 s locked countdown shows the whole offer; the server checks both still own everything at the swap and saves both before telling them; a hold before an item can be traded again, a daily cap, and a warning when one side is worth under a tenth of the other (BreedASlime's plan) |
+| movement | Roll Up Animals read every rider's position on the server each frame and flagged a speed or height no honest player can reach; a flagged player could not catch, hold or be paid for that second. A 194-stud teleport was flagged and caught nothing; a lag spike raises the same flag, so a flag costs a second, never a run. The game's own teleports reset the check, or the player is pulled back (Mine A Diamond) |
 
 ### 5. Robux purchases
 
@@ -193,6 +216,10 @@ The flow in `Robux.luau`:
 Passes are Roblox's word: `UserOwnsGamePassAsync` at every join (cached), and again when a purchase window reports a
 pass bought (that report comes from the buyer's own screen, so it only starts the asking). A check already running
 for a player and pass is not started twice. A pass owned is written into `save.passes`, which every system reads.
+
+A choice made before a purchase (which animal of three, which friend for a gift) is written into the save before
+the window opens: the receipt may only come next visit. A pass bought from the game's page during a visit sends the
+game no event, so a game asks again every few minutes as well (BreedASlime).
 
 A "once" product the player already has when its receipt arrives (two bought in a race) is paid back in cash. A pass
 given as a gift goes to the friend if they are on this server and do not own it; otherwise the buyer is paid back.
@@ -283,4 +310,6 @@ must change nothing.
 | A ball's pop could be shown before its save was written (step 4 review) | Three save tries in the pipe; the pop waits for one to succeed |
 | An analytics field with a comma and a slash in it arrived blank | Plain words only in event fields |
 | Event names carrying a rarity (one name per rarity) ran Unbox An Animal past Roblox's limit of 100 event names | Fixed names; a number is spelled as a word ("Pressed One") and a rarity is never part of a name |
+| A window the screen said closed "not bought" had been bought. Its late receipt was taken for the next window of that product, opened a second later on another crate, so the player got that crate's look (Unbox An Animal, found by the storm test) | What the screen says about a window is never proof. For 5 s after such a close, and 60 s after a window nothing was said of, or until its receipt comes, no window of that product opens on an item that looks different |
+| A Studio test load with saving off wrote the migrated save back to the test profile (Unbox An Animal) | A test load migrates a copy and leaves the stored save as it was |
 | A comment line inside a `Products.luau` entry broke the product tool, which reads the file line by line | No comments inside an entry |
